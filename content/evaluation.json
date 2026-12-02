@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "mission_id": "control-outpost-01",
+  "datum_id": "SAO_DATUM_LOCAL_V1",
+  "references": [
+    {
+      "mark_id": "check-a",
+      "enu_m": [
+        500020.0,
+        7400030.0,
+        101.0
+      ]
+    },
+    {
+      "mark_id": "check-b",
+      "enu_m": [
+        500080.0,
+        7400100.0,
+        103.0
+      ]
+    },
+    {
+      "mark_id": "check-c",
+      "enu_m": [
+        500180.0,
+        7400200.0,
+        106.0
+      ]
+    }
+  ]
+}

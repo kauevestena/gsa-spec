@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "portable-rtk-01",
+  "capabilities": [
+    "known_base",
+    "rtk_rover"
+  ],
+  "rate_hz": 5,
+  "max_horizontal_baseline_m": 2000,
+  "unavailable_below": 0.1,
+  "float_min_openness": 0.4,
+  "fix_min_openness": 0.7,
+  "fix_ticks": 600,
+  "float_sigma_m": 0.15,
+  "fix_sigma_m": 0.03,
+  "autonomous_sigma_m": 3.0
+}

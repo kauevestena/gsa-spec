@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*$"
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "known_base",
+          "rtk_rover"
+        ]
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "uniqueItems": true
+    },
+    "rate_hz": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "max_horizontal_baseline_m": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "unavailable_below": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "float_min_openness": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "fix_min_openness": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "fix_ticks": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "float_sigma_m": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "fix_sigma_m": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "autonomous_sigma_m": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "capabilities",
+    "rate_hz",
+    "max_horizontal_baseline_m",
+    "unavailable_below",
+    "float_min_openness",
+    "fix_min_openness",
+    "fix_ticks",
+    "float_sigma_m",
+    "fix_sigma_m",
+    "autonomous_sigma_m"
+  ],
+  "additionalProperties": false
+}

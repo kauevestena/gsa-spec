@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "spec_version": "0.1.0",
+  "cases": {
+    "frame-heights": {
+      "round_trip": {
+        "enu_m": [
+          500200.25,
+          7400120.5,
+          130.75
+        ],
+        "local_enu_offset_m": [
+          200.25,
+          120.5,
+          30.75
+        ],
+        "geoid_m": 10.2605,
+        "orthometric_height_m": 120.4895
+      }
+    },
+    "lever-and-yaw": {
+      "sample-0": {
+        "enu_m": [
+          500000.0,
+          7400001.1,
+          100.0
+        ],
+        "valid": true
+      }
+    },
+    "boresight": {
+      "sample-0": {
+        "enu_m": [
+          500099.99995,
+          7400000.099999984,
+          100.0
+        ],
+        "valid": true
+      }
+    },
+    "timing-and-range": {
+      "sample-0": {
+        "enu_m": [
+          500000.2,
+          7400000.0,
+          100.0
+        ],
+        "valid": true
+      },
+      "sample-1": {
+        "enu_m": [
+          500010.0,
+          7400000.0,
+          100.0
+        ],
+        "valid": true
+      },
+      "sample-2": {
+        "enu_m": null,
+        "valid": false
+      }
+    },
+    "interpolated-attitude": {
+      "sample-0": {
+        "enu_m": [
+          500000.5,
+          7399999.133974596,
+          100.0
+        ],
+        "valid": true
+      }
+    },
+    "rtk-boundaries": {
+      "tick-0": {
+        "solution": "unavailable",
+        "dop": null,
+        "sigma_m": null
+      },
+      "tick-1": {
+        "solution": "autonomous",
+        "dop": 4.6,
+        "sigma_m": 3.0
+      },
+      "tick-2": {
+        "solution": "autonomous",
+        "dop": 3.404,
+        "sigma_m": 3.0
+      },
+      "tick-3": {
+        "solution": "rtk_float",
+        "dop": 3.4,
+        "sigma_m": 0.15
+      },
+      "tick-4": {
+        "solution": "rtk_float",
+        "dop": 2.2,
+        "sigma_m": 0.15
+      },
+      "tick-603": {
+        "solution": "rtk_float",
+        "dop": 2.2,
+        "sigma_m": 0.15
+      },
+      "tick-604": {
+        "solution": "rtk_fix",
+        "dop": 2.2,
+        "sigma_m": 0.03
+      },
+      "tick-605": {
+        "solution": "rtk_float",
+        "dop": 2.24,
+        "sigma_m": 0.15
+      },
+      "tick-606": {
+        "solution": "rtk_float",
+        "dop": 2.2,
+        "sigma_m": 0.15
+      },
+      "tick-1206": {
+        "solution": "rtk_fix",
+        "dop": 2.2,
+        "sigma_m": 0.03
+      },
+      "tick-1207": {
+        "solution": "autonomous",
+        "dop": 2.2,
+        "sigma_m": 3.0
+      },
+      "tick-1208": {
+        "solution": "autonomous",
+        "dop": 2.2,
+        "sigma_m": 3.0
+      },
+      "tick-1209": {
+        "solution": "autonomous",
+        "dop": 2.2,
+        "sigma_m": 3.0
+      },
+      "tick-1210": {
+        "solution": "autonomous",
+        "dop": 2.2,
+        "sigma_m": 3.0
+      },
+      "tick-1211": {
+        "solution": "unavailable",
+        "dop": null,
+        "sigma_m": null
+      },
+      "tick-1212": {
+        "solution": "unavailable",
+        "dop": null,
+        "sigma_m": null
+      }
+    },
+    "base-correction": {
+      "corrected": {
+        "correction_enu_m": [
+          2.0,
+          -1.0,
+          0.5
+        ],
+        "mark_enu_m": [
+          500020.12,
+          7400029.94,
+          101.05
+        ]
+      },
+      "correction_missing": {
+        "correction_enu_m": null,
+        "mark_enu_m": [
+          500022.12,
+          7400028.94,
+          101.55
+        ]
+      }
+    },
+    "rtk-applied-precision": {
+      "autonomous": {
+        "mark_enu_m": [
+          500025.12,
+          7400022.94,
+          101.55
+        ]
+      },
+      "rtk-float": {
+        "mark_enu_m": [
+          500020.27,
+          7400029.64,
+          101.05
+        ]
+      },
+      "rtk-fix": {
+        "mark_enu_m": [
+          500020.15,
+          7400029.88,
+          101.05
+        ]
+      }
+    },
+    "base-occupation": {
+      "start-exposed": {
+        "state": "idle",
+        "reason": "unsafe_zone"
+      },
+      "start-missing-kit": {
+        "state": "idle",
+        "reason": "equipment_missing"
+      },
+      "start-no-sun": {
+        "state": "idle",
+        "reason": "no_sunlight"
+      },
+      "start-too-far": {
+        "state": "idle",
+        "reason": "outside_mark"
+      },
+      "start-mounted": {
+        "state": "idle",
+        "reason": "on_foot_required"
+      },
+      "start-eligible": {
+        "state": "setting_up",
+        "reason": null
+      },
+      "light-lost": {
+        "state": "idle",
+        "reason": "no_sunlight"
+      },
+      "start-retry": {
+        "state": "setting_up",
+        "reason": null
+      },
+      "before-ready": {
+        "state": "setting_up",
+        "reason": null
+      },
+      "ready": {
+        "state": "active",
+        "reason": null
+      }
+    },
+    "checkpoint-quality": {
+      "missing": {
+        "status": "insufficient",
+        "completeness": 0.6666666666666666,
+        "rmse_3d_m": null,
+        "reason": "missing_checkpoints"
+      },
+      "pass": {
+        "status": "approved",
+        "completeness": 1.0,
+        "rmse_3d_m": 0.05773502691896258,
+        "reason": null
+      },
+      "fail": {
+        "status": "rejected",
+        "completeness": 1.0,
+        "rmse_3d_m": 0.18257418583505536,
+        "reason": "rmse_limit"
+      },
+      "contaminated": {
+        "status": "invalid",
+        "completeness": 1.0,
+        "rmse_3d_m": null,
+        "reason": "checkpoint_used_as_control"
+      }
+    },
+    "mission-hazardous": {
+      "first": {
+        "accepted_mark_ids": [
+          "check-a"
+        ]
+      },
+      "hazard_response": {
+        "interrupted": true,
+        "base_active": true
+      },
+      "exposed_attempt": {
+        "accepted_mark_ids": [
+          "check-a"
+        ],
+        "reason": "occupation_interrupted"
+      },
+      "early": {
+        "status": "insufficient",
+        "unlock_count": 0
+      },
+      "restored": {
+        "accepted_mark_ids": [
+          "check-a",
+          "check-b",
+          "check-c"
+        ],
+        "base_log_preserved": true,
+        "unlock_count": 0
+      },
+      "settled": {
+        "status": "approved",
+        "unlock_id": "control-outpost-02",
+        "unlock_count": 1,
+        "rmse_3d_m": 0.05773502691896258
+      },
+      "repeated": {
+        "status": "already_settled",
+        "unlock_id": "control-outpost-02",
+        "unlock_count": 1
+      }
+    },
+    "mission-calm": {
+      "first": {
+        "accepted_mark_ids": [
+          "check-a"
+        ]
+      },
+      "hazard_response": {
+        "interrupted": false,
+        "base_active": true
+      },
+      "exposed_attempt": {
+        "accepted_mark_ids": [
+          "check-a",
+          "check-b"
+        ],
+        "reason": null
+      },
+      "early": {
+        "status": "insufficient",
+        "unlock_count": 0
+      },
+      "restored": {
+        "accepted_mark_ids": [
+          "check-a",
+          "check-b",
+          "check-c"
+        ],
+        "base_log_preserved": true,
+        "unlock_count": 0
+      },
+      "settled": {
+        "status": "approved",
+        "unlock_id": "control-outpost-02",
+        "unlock_count": 1,
+        "rmse_3d_m": 0.05773502691896258
+      },
+      "repeated": {
+        "status": "already_settled",
+        "unlock_id": "control-outpost-02",
+        "unlock_count": 1
+      }
+    },
+    "facades-payment": {
+      "quote": {
+        "status": "approved",
+        "quality_margin": 0.5,
+        "stars": 4,
+        "payment_coords": 360
+      }
+    }
+  }
+}

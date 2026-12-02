@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*$"
+    },
+    "profile_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*$"
+    },
+    "datum_id": {
+      "const": "SAO_DATUM_LOCAL_V1"
+    },
+    "safe_zone_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*$"
+    },
+    "base_mark_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*$"
+    },
+    "base_mark_enu_m": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "base_radius_m": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "checkpoint_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "minItems": 3,
+      "uniqueItems": true
+    },
+    "exposed_checkpoint_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "hazardous",
+          "calm"
+        ]
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "uniqueItems": true
+    },
+    "setup_ticks": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "occupation_ticks": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "max_rmse_3d_m": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "unlock_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "profile_id",
+    "datum_id",
+    "safe_zone_id",
+    "base_mark_id",
+    "base_mark_enu_m",
+    "base_radius_m",
+    "checkpoint_ids",
+    "exposed_checkpoint_ids",
+    "prerequisites",
+    "variants",
+    "setup_ticks",
+    "occupation_ticks",
+    "max_rmse_3d_m",
+    "unlock_id"
+  ],
+  "additionalProperties": false
+}
