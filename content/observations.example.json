@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "datum_id": "SAO_DATUM_LOCAL_V1",
+  "profile_id": "portable-rtk-01",
+  "base_log": {
+    "base_id": "outpost-base",
+    "mark_id": "base-01",
+    "mark_enu_m": [
+      500000.0,
+      7400000.0,
+      100.0
+    ],
+    "antenna_height_m": 2.0,
+    "entries": [
+      {
+        "tick": 1800,
+        "antenna_enu_m": [
+          500002.0,
+          7399999.0,
+          102.5
+        ],
+        "available": true
+      },
+      {
+        "tick": 2400,
+        "antenna_enu_m": [
+          500002.0,
+          7399999.0,
+          102.5
+        ],
+        "available": true
+      }
+    ]
+  },
+  "rover_observations": [
+    {
+      "id": "obs-01",
+      "mark_id": "check-a",
+      "tick": 2400,
+      "solution": "rtk_fix",
+      "base_id": "outpost-base",
+      "antenna_height_m": 1.5,
+      "antenna_enu_m": [
+        500020.06,
+        7400030.0,
+        102.5
+      ],
+      "mark_enu_m": [
+        500020.06,
+        7400030.0,
+        101.0
+      ],
+      "sigma_m": 0.03,
+      "reason": null
+    }
+  ]
+}

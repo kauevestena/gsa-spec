@@ -1,0 +1,1040 @@
+{
+  "schema_version": 1,
+  "spec_version": "0.1.0",
+  "cases": [
+    {
+      "id": "frame-heights",
+      "kind": "frame",
+      "gate": "required",
+      "probes": [
+        "round_trip"
+      ],
+      "input": {
+        "enu_m": [
+          500200.25,
+          7400120.5,
+          130.75
+        ]
+      }
+    },
+    {
+      "id": "lever-and-yaw",
+      "kind": "transform",
+      "gate": "required",
+      "probes": [
+        "sample-0"
+      ],
+      "input": {
+        "trajectory": [
+          {
+            "time_s": 0,
+            "position_enu_m": [
+              500000.0,
+              7400000.0,
+              100.0
+            ],
+            "body_to_map_xyzw": [
+              0.0,
+              0.0,
+              0.7071067811865476,
+              0.7071067811865476
+            ]
+          }
+        ],
+        "sensor_point_m": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "lever_arm_body_m": [
+          0.1,
+          0.0,
+          0.0
+        ],
+        "sensor_to_body_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "estimated_time_offset_s": 0.0,
+        "sensor_times_s": [
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "boresight",
+      "kind": "transform",
+      "gate": "required",
+      "probes": [
+        "sample-0"
+      ],
+      "input": {
+        "trajectory": [
+          {
+            "time_s": 0,
+            "position_enu_m": [
+              500000.0,
+              7400000.0,
+              100.0
+            ],
+            "body_to_map_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "sensor_point_m": [
+          100.0,
+          0.0,
+          0.0
+        ],
+        "lever_arm_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_to_body_xyzw": [
+          0.0,
+          0.0,
+          0.0004999999791666669,
+          0.9999998750000026
+        ],
+        "estimated_time_offset_s": 0.0,
+        "sensor_times_s": [
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "timing-and-range",
+      "kind": "transform",
+      "gate": "required",
+      "probes": [
+        "sample-0",
+        "sample-1",
+        "sample-2"
+      ],
+      "input": {
+        "trajectory": [
+          {
+            "time_s": 0,
+            "position_enu_m": [
+              500000.0,
+              7400000.0,
+              100.0
+            ],
+            "body_to_map_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "time_s": 1,
+            "position_enu_m": [
+              500010.0,
+              7400000.0,
+              100.0
+            ],
+            "body_to_map_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "sensor_point_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lever_arm_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_to_body_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "estimated_time_offset_s": 0.02,
+        "sensor_times_s": [
+          0.0,
+          0.98,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "interpolated-attitude",
+      "kind": "transform",
+      "gate": "required",
+      "probes": [
+        "sample-0"
+      ],
+      "input": {
+        "trajectory": [
+          {
+            "time_s": 0,
+            "position_enu_m": [
+              500000.0,
+              7400000.0,
+              100.0
+            ],
+            "body_to_map_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "time_s": 2,
+            "position_enu_m": [
+              500000.0,
+              7400000.0,
+              100.0
+            ],
+            "body_to_map_xyzw": [
+              0.0,
+              0.0,
+              -0.8660254037844386,
+              0.5
+            ]
+          }
+        ],
+        "sensor_point_m": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "lever_arm_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sensor_to_body_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "estimated_time_offset_s": 0.0,
+        "sensor_times_s": [
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "rtk-boundaries",
+      "kind": "rtk_epochs",
+      "gate": "required",
+      "probes": [
+        "tick-0",
+        "tick-1",
+        "tick-2",
+        "tick-3",
+        "tick-4",
+        "tick-603",
+        "tick-604",
+        "tick-605",
+        "tick-606",
+        "tick-1206",
+        "tick-1207",
+        "tick-1208",
+        "tick-1209",
+        "tick-1210",
+        "tick-1211",
+        "tick-1212"
+      ],
+      "input": {
+        "profile_id": "portable-rtk-01",
+        "epochs": [
+          {
+            "tick": 0,
+            "openness": 0.099,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 1,
+            "openness": 0.1,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 2,
+            "openness": 0.399,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 3,
+            "openness": 0.4,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 4,
+            "openness": 0.7,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 603,
+            "openness": 0.7,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 604,
+            "openness": 0.7,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 605,
+            "openness": 0.69,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 606,
+            "openness": 0.7,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 1206,
+            "openness": 0.7,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 1207,
+            "openness": 0.7,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.001
+          },
+          {
+            "tick": 1208,
+            "openness": 0.7,
+            "base_active": true,
+            "correction_valid": false,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 1209,
+            "openness": 0.7,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": false,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 1210,
+            "openness": 0.7,
+            "base_active": false,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 1211,
+            "openness": null,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": true,
+            "horizontal_baseline_m": 2000.0
+          },
+          {
+            "tick": 1212,
+            "openness": 0.7,
+            "base_active": true,
+            "correction_valid": true,
+            "rover_compatible": true,
+            "signal_available": false,
+            "horizontal_baseline_m": 2000.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "base-correction",
+      "kind": "correction",
+      "gate": "required",
+      "probes": [
+        "corrected",
+        "correction_missing"
+      ],
+      "input": {
+        "base_mark_enu_m": [
+          500000.0,
+          7400000.0,
+          100.0
+        ],
+        "base_antenna_height_m": 2.0,
+        "rover_antenna_height_m": 1.5,
+        "base_antenna_observed_enu_m": [
+          500002.0,
+          7399999.0,
+          102.5
+        ],
+        "rover_antenna_observed_enu_m": [
+          500022.12,
+          7400028.94,
+          103.05
+        ]
+      }
+    },
+    {
+      "id": "rtk-applied-precision",
+      "kind": "applied_precision",
+      "gate": "required",
+      "probes": [
+        "autonomous",
+        "rtk-float",
+        "rtk-fix"
+      ],
+      "input": {
+        "profile_id": "portable-rtk-01",
+        "rover_true_mark_enu_m": [
+          500020.0,
+          7400030.0,
+          101.0
+        ],
+        "rover_antenna_height_m": 1.5,
+        "shared_error_enu_m": [
+          2.0,
+          -1.0,
+          0.5
+        ],
+        "local_multipath_enu_m": [
+          0.12,
+          -0.06,
+          0.05
+        ],
+        "standard_normal_enu": [
+          1.0,
+          -2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "base-occupation",
+      "kind": "setup",
+      "gate": "required",
+      "probes": [
+        "start-exposed",
+        "start-missing-kit",
+        "start-no-sun",
+        "start-too-far",
+        "start-mounted",
+        "start-eligible",
+        "light-lost",
+        "start-retry",
+        "before-ready",
+        "ready"
+      ],
+      "input": {
+        "mission_id": "control-outpost-01",
+        "events": [
+          {
+            "tick": 0,
+            "label": "start-exposed",
+            "command": "start",
+            "safe_zone": false,
+            "sunlit": true,
+            "on_foot": true,
+            "have_kit": true,
+            "distance_m": 2.0
+          },
+          {
+            "tick": 1,
+            "label": "start-missing-kit",
+            "command": "start",
+            "safe_zone": true,
+            "sunlit": true,
+            "on_foot": true,
+            "have_kit": false,
+            "distance_m": 2.0
+          },
+          {
+            "tick": 2,
+            "label": "start-no-sun",
+            "command": "start",
+            "safe_zone": true,
+            "sunlit": false,
+            "on_foot": true,
+            "have_kit": true,
+            "distance_m": 2.0
+          },
+          {
+            "tick": 3,
+            "label": "start-too-far",
+            "command": "start",
+            "safe_zone": true,
+            "sunlit": true,
+            "on_foot": true,
+            "have_kit": true,
+            "distance_m": 2.001
+          },
+          {
+            "tick": 4,
+            "label": "start-mounted",
+            "command": "start",
+            "safe_zone": true,
+            "sunlit": true,
+            "on_foot": false,
+            "have_kit": true,
+            "distance_m": 2.0
+          },
+          {
+            "tick": 5,
+            "label": "start-eligible",
+            "command": "start",
+            "safe_zone": true,
+            "sunlit": true,
+            "on_foot": true,
+            "have_kit": true,
+            "distance_m": 2.0
+          },
+          {
+            "tick": 905,
+            "label": "light-lost",
+            "command": "advance",
+            "safe_zone": true,
+            "sunlit": false,
+            "on_foot": true,
+            "have_kit": true,
+            "distance_m": 2.0
+          },
+          {
+            "tick": 906,
+            "label": "start-retry",
+            "command": "start",
+            "safe_zone": true,
+            "sunlit": true,
+            "on_foot": true,
+            "have_kit": true,
+            "distance_m": 2.0
+          },
+          {
+            "tick": 2705,
+            "label": "before-ready",
+            "command": "advance",
+            "safe_zone": true,
+            "sunlit": true,
+            "on_foot": true,
+            "have_kit": true,
+            "distance_m": 2.0
+          },
+          {
+            "tick": 2706,
+            "label": "ready",
+            "command": "advance",
+            "safe_zone": true,
+            "sunlit": true,
+            "on_foot": true,
+            "have_kit": true,
+            "distance_m": 2.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "checkpoint-quality",
+      "kind": "qc",
+      "gate": "required",
+      "probes": [
+        "missing",
+        "pass",
+        "fail",
+        "contaminated"
+      ],
+      "input": {
+        "mission_id": "control-outpost-01",
+        "submissions": [
+          {
+            "label": "missing",
+            "shots": [
+              {
+                "shot_id": "shot-a",
+                "mark_id": "check-a",
+                "mark_enu_m": [
+                  500020.06,
+                  7400030.0,
+                  101.0
+                ]
+              },
+              {
+                "shot_id": "shot-b",
+                "mark_id": "check-b",
+                "mark_enu_m": [
+                  500080.08,
+                  7400100.0,
+                  103.0
+                ]
+              },
+              {
+                "shot_id": "shot-a",
+                "mark_id": "check-a",
+                "mark_enu_m": [
+                  500020.06,
+                  7400030.0,
+                  101.0
+                ]
+              }
+            ],
+            "controls_used": [
+              "base-01"
+            ]
+          },
+          {
+            "label": "pass",
+            "shots": [
+              {
+                "shot_id": "shot-a",
+                "mark_id": "check-a",
+                "mark_enu_m": [
+                  500020.06,
+                  7400030.0,
+                  101.0
+                ]
+              },
+              {
+                "shot_id": "shot-b",
+                "mark_id": "check-b",
+                "mark_enu_m": [
+                  500080.08,
+                  7400100.0,
+                  103.0
+                ]
+              },
+              {
+                "shot_id": "shot-c",
+                "mark_id": "check-c",
+                "mark_enu_m": [
+                  500180.0,
+                  7400200.0,
+                  106.0
+                ]
+              }
+            ],
+            "controls_used": [
+              "base-01"
+            ]
+          },
+          {
+            "label": "fail",
+            "shots": [
+              {
+                "shot_id": "shot-a",
+                "mark_id": "check-a",
+                "mark_enu_m": [
+                  500020.06,
+                  7400030.0,
+                  101.0
+                ]
+              },
+              {
+                "shot_id": "shot-b",
+                "mark_id": "check-b",
+                "mark_enu_m": [
+                  500080.08,
+                  7400100.0,
+                  103.0
+                ]
+              },
+              {
+                "shot_id": "shot-c",
+                "mark_id": "check-c",
+                "mark_enu_m": [
+                  500180.3,
+                  7400200.0,
+                  106.0
+                ]
+              }
+            ],
+            "controls_used": [
+              "base-01"
+            ]
+          },
+          {
+            "label": "contaminated",
+            "shots": [
+              {
+                "shot_id": "shot-a",
+                "mark_id": "check-a",
+                "mark_enu_m": [
+                  500020.06,
+                  7400030.0,
+                  101.0
+                ]
+              },
+              {
+                "shot_id": "shot-b",
+                "mark_id": "check-b",
+                "mark_enu_m": [
+                  500080.08,
+                  7400100.0,
+                  103.0
+                ]
+              },
+              {
+                "shot_id": "shot-c",
+                "mark_id": "check-c",
+                "mark_enu_m": [
+                  500180.0,
+                  7400200.0,
+                  106.0
+                ]
+              }
+            ],
+            "controls_used": [
+              "base-01",
+              "check-a"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mission-hazardous",
+      "kind": "mission_trace",
+      "gate": "required",
+      "probes": [
+        "first",
+        "hazard_response",
+        "exposed_attempt",
+        "early",
+        "restored",
+        "settled",
+        "repeated"
+      ],
+      "input": {
+        "mission_id": "control-outpost-01",
+        "variant": "hazardous",
+        "events": [
+          {
+            "tick": 0,
+            "op": "start_base",
+            "probe": null,
+            "data": {}
+          },
+          {
+            "tick": 1800,
+            "op": "finish_base",
+            "probe": null,
+            "data": {}
+          },
+          {
+            "tick": 1801,
+            "op": "begin_fix",
+            "probe": null,
+            "data": {}
+          },
+          {
+            "tick": 2401,
+            "op": "begin_shot",
+            "probe": null,
+            "data": {
+              "mark_id": "check-a"
+            }
+          },
+          {
+            "tick": 2521,
+            "op": "finish_shot",
+            "probe": "first",
+            "data": {
+              "shot_id": "shot-a",
+              "east_observation_error_m": 0.06
+            }
+          },
+          {
+            "tick": 2600,
+            "op": "begin_shot",
+            "probe": null,
+            "data": {
+              "mark_id": "check-b"
+            }
+          },
+          {
+            "tick": 2660,
+            "op": "hazard",
+            "probe": "hazard_response",
+            "data": {}
+          },
+          {
+            "tick": 2720,
+            "op": "finish_shot",
+            "probe": "exposed_attempt",
+            "data": {
+              "shot_id": "shot-b",
+              "east_observation_error_m": 0.08
+            }
+          },
+          {
+            "tick": 2721,
+            "op": "submit",
+            "probe": "early",
+            "data": {}
+          },
+          {
+            "tick": 2800,
+            "op": "begin_fix",
+            "probe": null,
+            "data": {}
+          },
+          {
+            "tick": 3400,
+            "op": "begin_shot",
+            "probe": null,
+            "data": {
+              "mark_id": "check-b"
+            }
+          },
+          {
+            "tick": 3520,
+            "op": "finish_shot",
+            "probe": null,
+            "data": {
+              "shot_id": "shot-b",
+              "east_observation_error_m": 0.08
+            }
+          },
+          {
+            "tick": 3600,
+            "op": "begin_shot",
+            "probe": null,
+            "data": {
+              "mark_id": "check-c"
+            }
+          },
+          {
+            "tick": 3720,
+            "op": "finish_shot",
+            "probe": null,
+            "data": {
+              "shot_id": "shot-c",
+              "east_observation_error_m": 0.0
+            }
+          },
+          {
+            "tick": 3721,
+            "op": "save_reload",
+            "probe": "restored",
+            "data": {}
+          },
+          {
+            "tick": 3722,
+            "op": "submit",
+            "probe": "settled",
+            "data": {}
+          },
+          {
+            "tick": 3723,
+            "op": "save_reload",
+            "probe": null,
+            "data": {}
+          },
+          {
+            "tick": 3724,
+            "op": "submit",
+            "probe": "repeated",
+            "data": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "mission-calm",
+      "kind": "mission_trace",
+      "gate": "required",
+      "probes": [
+        "first",
+        "hazard_response",
+        "exposed_attempt",
+        "early",
+        "restored",
+        "settled",
+        "repeated"
+      ],
+      "input": {
+        "mission_id": "control-outpost-01",
+        "variant": "calm",
+        "events": [
+          {
+            "tick": 0,
+            "op": "start_base",
+            "probe": null,
+            "data": {}
+          },
+          {
+            "tick": 1800,
+            "op": "finish_base",
+            "probe": null,
+            "data": {}
+          },
+          {
+            "tick": 1801,
+            "op": "begin_fix",
+            "probe": null,
+            "data": {}
+          },
+          {
+            "tick": 2401,
+            "op": "begin_shot",
+            "probe": null,
+            "data": {
+              "mark_id": "check-a"
+            }
+          },
+          {
+            "tick": 2521,
+            "op": "finish_shot",
+            "probe": "first",
+            "data": {
+              "shot_id": "shot-a",
+              "east_observation_error_m": 0.06
+            }
+          },
+          {
+            "tick": 2600,
+            "op": "begin_shot",
+            "probe": null,
+            "data": {
+              "mark_id": "check-b"
+            }
+          },
+          {
+            "tick": 2660,
+            "op": "hazard",
+            "probe": "hazard_response",
+            "data": {}
+          },
+          {
+            "tick": 2720,
+            "op": "finish_shot",
+            "probe": "exposed_attempt",
+            "data": {
+              "shot_id": "shot-b",
+              "east_observation_error_m": 0.08
+            }
+          },
+          {
+            "tick": 2721,
+            "op": "submit",
+            "probe": "early",
+            "data": {}
+          },
+          {
+            "tick": 3600,
+            "op": "begin_shot",
+            "probe": null,
+            "data": {
+              "mark_id": "check-c"
+            }
+          },
+          {
+            "tick": 3720,
+            "op": "finish_shot",
+            "probe": null,
+            "data": {
+              "shot_id": "shot-c",
+              "east_observation_error_m": 0.0
+            }
+          },
+          {
+            "tick": 3721,
+            "op": "save_reload",
+            "probe": "restored",
+            "data": {}
+          },
+          {
+            "tick": 3722,
+            "op": "submit",
+            "probe": "settled",
+            "data": {}
+          },
+          {
+            "tick": 3723,
+            "op": "save_reload",
+            "probe": null,
+            "data": {}
+          },
+          {
+            "tick": 3724,
+            "op": "submit",
+            "probe": "repeated",
+            "data": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "facades-payment",
+      "kind": "legacy_facades",
+      "gate": "compatibility",
+      "probes": [
+        "quote"
+      ],
+      "input": {
+        "area_coverage": 0.94,
+        "valid_image_fraction": 0.89,
+        "privacy_redacted": true,
+        "all_required_features": true,
+        "format_valid": true,
+        "base_coords": 400,
+        "late_penalty": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "spec_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "kind": {
+            "enum": [
+              "frame",
+              "transform",
+              "rtk_epochs",
+              "correction",
+              "applied_precision",
+              "setup",
+              "qc",
+              "mission_trace",
+              "legacy_facades"
+            ]
+          },
+          "gate": {
+            "enum": [
+              "required",
+              "compatibility"
+            ]
+          },
+          "probes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]*$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "input": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "gate",
+          "probes",
+          "input"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "frame"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "input": {
+                  "type": "object",
+                  "properties": {
+                    "enu_m": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    }
+                  },
+                  "required": [
+                    "enu_m"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "transform"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "input": {
+                  "type": "object",
+                  "properties": {
+                    "trajectory": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "time_s": {
+                            "type": "number"
+                          },
+                          "position_enu_m": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            },
+                            "minItems": 3,
+                            "maxItems": 3
+                          },
+                          "body_to_map_xyzw": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            },
+                            "minItems": 4,
+                            "maxItems": 4
+                          }
+                        },
+                        "required": [
+                          "time_s",
+                          "position_enu_m",
+                          "body_to_map_xyzw"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    },
+                    "sensor_point_m": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "lever_arm_body_m": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "sensor_to_body_xyzw": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 4,
+                      "maxItems": 4
+                    },
+                    "estimated_time_offset_s": {
+                      "type": "number"
+                    },
+                    "sensor_times_s": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "trajectory",
+                    "sensor_point_m",
+                    "lever_arm_body_m",
+                    "sensor_to_body_xyzw",
+                    "estimated_time_offset_s",
+                    "sensor_times_s"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "rtk_epochs"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "input": {
+                  "type": "object",
+                  "properties": {
+                    "profile_id": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_-]*$"
+                    },
+                    "epochs": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "tick": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "openness": {
+                            "anyOf": [
+                              {
+                                "type": "number",
+                                "minimum": 0,
+                                "maximum": 1
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          },
+                          "base_active": {
+                            "type": "boolean"
+                          },
+                          "correction_valid": {
+                            "type": "boolean"
+                          },
+                          "rover_compatible": {
+                            "type": "boolean"
+                          },
+                          "signal_available": {
+                            "type": "boolean"
+                          },
+                          "horizontal_baseline_m": {
+                            "type": "number",
+                            "minimum": 0
+                          }
+                        },
+                        "required": [
+                          "tick",
+                          "openness",
+                          "base_active",
+                          "correction_valid",
+                          "rover_compatible",
+                          "signal_available",
+                          "horizontal_baseline_m"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "profile_id",
+                    "epochs"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "correction"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "input": {
+                  "type": "object",
+                  "properties": {
+                    "base_mark_enu_m": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "base_antenna_height_m": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "rover_antenna_height_m": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "base_antenna_observed_enu_m": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "rover_antenna_observed_enu_m": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    }
+                  },
+                  "required": [
+                    "base_mark_enu_m",
+                    "base_antenna_height_m",
+                    "rover_antenna_height_m",
+                    "base_antenna_observed_enu_m",
+                    "rover_antenna_observed_enu_m"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "applied_precision"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "input": {
+                  "type": "object",
+                  "properties": {
+                    "profile_id": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_-]*$"
+                    },
+                    "rover_true_mark_enu_m": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "rover_antenna_height_m": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "shared_error_enu_m": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "local_multipath_enu_m": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    },
+                    "standard_normal_enu": {
+                      "type": "array",
+                      "items": {
+                        "type": "number"
+                      },
+                      "minItems": 3,
+                      "maxItems": 3
+                    }
+                  },
+                  "required": [
+                    "profile_id",
+                    "rover_true_mark_enu_m",
+                    "rover_antenna_height_m",
+                    "shared_error_enu_m",
+                    "local_multipath_enu_m",
+                    "standard_normal_enu"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "setup"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "input": {
+                  "type": "object",
+                  "properties": {
+                    "mission_id": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_-]*$"
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "tick": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "label": {
+                            "type": "string",
+                            "pattern": "^[a-z][a-z0-9_-]*$"
+                          },
+                          "command": {
+                            "enum": [
+                              "start",
+                              "advance"
+                            ]
+                          },
+                          "safe_zone": {
+                            "type": "boolean"
+                          },
+                          "sunlit": {
+                            "type": "boolean"
+                          },
+                          "on_foot": {
+                            "type": "boolean"
+                          },
+                          "have_kit": {
+                            "type": "boolean"
+                          },
+                          "distance_m": {
+                            "type": "number",
+                            "minimum": 0
+                          }
+                        },
+                        "required": [
+                          "tick",
+                          "label",
+                          "command",
+                          "safe_zone",
+                          "sunlit",
+                          "on_foot",
+                          "have_kit",
+                          "distance_m"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "mission_id",
+                    "events"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "qc"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "input": {
+                  "type": "object",
+                  "properties": {
+                    "mission_id": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_-]*$"
+                    },
+                    "submissions": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string",
+                            "pattern": "^[a-z][a-z0-9_-]*$"
+                          },
+                          "shots": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "shot_id": {
+                                  "type": "string",
+                                  "pattern": "^[a-z][a-z0-9_-]*$"
+                                },
+                                "mark_id": {
+                                  "type": "string",
+                                  "pattern": "^[a-z][a-z0-9_-]*$"
+                                },
+                                "mark_enu_m": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  },
+                                  "minItems": 3,
+                                  "maxItems": 3
+                                }
+                              },
+                              "required": [
+                                "shot_id",
+                                "mark_id",
+                                "mark_enu_m"
+                              ],
+                              "additionalProperties": false
+                            },
+                            "minItems": 0
+                          },
+                          "controls_used": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^[a-z][a-z0-9_-]*$"
+                            },
+                            "minItems": 0,
+                            "uniqueItems": true
+                          }
+                        },
+                        "required": [
+                          "label",
+                          "shots",
+                          "controls_used"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "mission_id",
+                    "submissions"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "mission_trace"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "input": {
+                  "type": "object",
+                  "properties": {
+                    "mission_id": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_-]*$"
+                    },
+                    "variant": {
+                      "enum": [
+                        "hazardous",
+                        "calm"
+                      ]
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "tick": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "op": {
+                            "enum": [
+                              "start_base",
+                              "finish_base",
+                              "begin_fix",
+                              "begin_shot",
+                              "finish_shot",
+                              "hazard",
+                              "submit",
+                              "save_reload"
+                            ]
+                          },
+                          "probe": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "pattern": "^[a-z][a-z0-9_-]*$"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          },
+                          "data": {
+                            "type": "object"
+                          }
+                        },
+                        "required": [
+                          "tick",
+                          "op",
+                          "probe",
+                          "data"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "mission_id",
+                    "variant",
+                    "events"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "legacy_facades"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "input": {
+                  "type": "object",
+                  "properties": {
+                    "area_coverage": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "valid_image_fraction": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "privacy_redacted": {
+                      "type": "boolean"
+                    },
+                    "all_required_features": {
+                      "type": "boolean"
+                    },
+                    "format_valid": {
+                      "type": "boolean"
+                    },
+                    "base_coords": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "late_penalty": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    }
+                  },
+                  "required": [
+                    "area_coverage",
+                    "valid_image_fraction",
+                    "privacy_redacted",
+                    "all_required_features",
+                    "format_valid",
+                    "base_coords",
+                    "late_penalty"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "spec_version",
+    "cases"
+  ],
+  "additionalProperties": false
+}

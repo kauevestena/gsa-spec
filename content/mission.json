@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "control-outpost-01",
+  "profile_id": "portable-rtk-01",
+  "datum_id": "SAO_DATUM_LOCAL_V1",
+  "safe_zone_id": "sunlit-outpost",
+  "base_mark_id": "base-01",
+  "base_mark_enu_m": [
+    500000.0,
+    7400000.0,
+    100.0
+  ],
+  "base_radius_m": 2.0,
+  "checkpoint_ids": [
+    "check-a",
+    "check-b",
+    "check-c"
+  ],
+  "exposed_checkpoint_ids": [
+    "check-b",
+    "check-c"
+  ],
+  "prerequisites": [],
+  "variants": [
+    "hazardous",
+    "calm"
+  ],
+  "setup_ticks": 1800,
+  "occupation_ticks": 120,
+  "max_rmse_3d_m": 0.1,
+  "unlock_id": "control-outpost-02"
+}
