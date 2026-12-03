@@ -1,0 +1,11 @@
+{
+  "first-view": {"outcomes":["accepted","outside_image","outside_image"],"observations":1,"features":0,"area_m2":2,"qc":"missing_features","rmse_m":null,"settled":false,"ledger":0},
+  "coverage-gate": {"outcomes":["coverage_limit"],"observations":7,"features":3,"area_m2":6,"qc":"coverage_limit","rmse_m":0.03,"settled":false,"ledger":0},
+  "duplicate": {"outcomes":["duplicate"],"observations":7,"features":3,"area_m2":6,"qc":"coverage_limit","rmse_m":0.03,"settled":false,"ledger":0},
+  "partial-reload": {"outcomes":["restored"],"observations":7,"features":3,"area_m2":6,"qc":"coverage_limit","rmse_m":0.03,"settled":false,"ledger":0},
+  "blurred-pass": {"outcomes":["motion_blur","motion_blur","motion_blur"],"observations":7,"features":3,"area_m2":6,"qc":"coverage_limit","rmse_m":0.03,"settled":false,"ledger":0},
+  "recollection": {"outcomes":["accepted","accepted","accepted"],"observations":10,"features":3,"area_m2":12,"qc":"approved","rmse_m":0.03,"settled":false,"ledger":0},
+  "first-delivery": {"outcomes":["approved"],"observations":10,"features":3,"area_m2":12,"qc":"approved","rmse_m":0.03,"settled":true,"ledger":400},
+  "settled-reload": {"outcomes":["restored"],"observations":10,"features":3,"area_m2":12,"qc":"approved","rmse_m":0.03,"settled":true,"ledger":400},
+  "repeat-delivery": {"outcomes":["already_settled"],"observations":10,"features":3,"area_m2":12,"qc":"approved","rmse_m":0.03,"settled":true,"ledger":400}
+}

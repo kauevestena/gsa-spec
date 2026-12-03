@@ -11,7 +11,7 @@ GSA is an educational open-world Mobile Mapping Systems (MMS) game. Players acce
 | `gsa-mta` | Multi Theft Auto implementation using a compatible GTA San Andreas installation supplied by the player |
 | `gsa-ota` | Standalone Godot implementation. Open Theft Auto is the preferred starting point, pending review of the exact upstream and redistribution terms. |
 
-The original GSA is the MMS design reference. The 0.1.0 fixture package is a foundational control-survey training slice, not the product MVP. The MMS-first requirements and staged acceptance plan below govern subsequent development; the first MMS extension is the [0.2.0 camera kernel suite](specs/camera-conformance.md). Existing 0.1.0 inputs, expected results, schemas and checker remain unchanged.
+The original GSA is the MMS design reference. The 0.1.0 fixture package is a foundational control-survey training slice, not the product MVP. The MMS-first requirements and staged acceptance plan below govern subsequent development; the shared MMS suites cover the [0.2.0 camera kernel](specs/camera-conformance.md) and [0.3.0 facade contract replay](specs/facade-conformance.md). Existing 0.1.0 inputs, expected results, schemas and checker remain unchanged.
 
 | Start here | Contents |
 | --- | --- |

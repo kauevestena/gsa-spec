@@ -1,0 +1,23 @@
+{
+  "suite": "mms-facade/0.3.0",
+  "scene": {
+    "facade-a": [-3,12,2],
+    "facade-b": [0,12,2],
+    "facade-c": [3,12,2]
+  },
+  "steps": [
+    {"op":"capture","origin_m":[-3,10,1.15],"velocity_mps":[0,0,0],"probe":"first-view"},
+    {"op":"capture","origin_m":[-1.5,10,1.15],"velocity_mps":[0,0,0]},
+    {"op":"capture","origin_m":[0,10,1.15],"velocity_mps":[0,0,0]},
+    {"op":"capture","origin_m":[1.5,10,1.15],"velocity_mps":[0,0,0]},
+    {"op":"capture","origin_m":[3,10,1.15],"velocity_mps":[0,0,0]},
+    {"op":"deliver","probe":"coverage-gate"},
+    {"op":"repeat_last_capture","probe":"duplicate"},
+    {"op":"reload","probe":"partial-reload"},
+    {"op":"capture","origin_m":[0,0,1.15],"velocity_mps":[30,0,0],"probe":"blurred-pass"},
+    {"op":"capture","origin_m":[0,0,1.15],"velocity_mps":[3,0,0],"probe":"recollection"},
+    {"op":"deliver","probe":"first-delivery"},
+    {"op":"reload","probe":"settled-reload"},
+    {"op":"deliver","probe":"repeat-delivery"}
+  ]
+}

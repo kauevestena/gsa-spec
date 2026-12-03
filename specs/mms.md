@@ -38,7 +38,7 @@ Progress from entry-level mobile cameras to panoramic vehicle imaging, integrate
 
 ## Cross-engine acceptance backlog
 
-Gate A has a [versioned camera fixture package](camera-conformance.md). Gates B through F are proposed fixture boundaries. Add versioned schemas, explicit inputs/expected values and checker support before making a new conformance claim. Use deterministic injection and analytical expectations; independent references stay outside estimators.
+Gate A has a [versioned camera fixture package](camera-conformance.md). Gate B has a [versioned facade contract replay](facade-conformance.md). Gates C through F are proposed fixture boundaries. Add versioned schemas, explicit inputs/expected values and checker support before making a new conformance claim. Use deterministic injection and analytical expectations; independent references stay outside estimators.
 
 | Gate | Proposed deterministic cases | Playable acceptance |
 | --- | --- | --- |
