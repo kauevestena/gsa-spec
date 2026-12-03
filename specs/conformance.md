@@ -1,5 +1,7 @@
 # Cross-engine conformance
 
+This protocol and its 13 cases apply to release 0.1.0 (foundational control survey). Passing it is not MMS product acceptance. The additional MMS gates in [MMS requirements](mms.md) require a new versioned fixture package and separate playable evidence; existing evidence remains valid for its original pin.
+
 ## Run protocol
 
 Each implementation pins this package to a release and commit. Give its fixture adapter the JSON [cases](../fixtures/inputs.json), [profile](../content/profile.json), [mission](../content/mission.json) and, only inside the evaluator or test harness, [evaluation references](../content/evaluation.json). Run the same acquisition, state, estimator and QC services that normal play calls. The adapter can inject semantic observations and time in place of the map, clock and input device. Keep expected output out of the tested code.

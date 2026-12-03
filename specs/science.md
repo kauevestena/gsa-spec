@@ -1,5 +1,7 @@
 # Scientific model
 
+SCI-01–04 are the existing 0.1.0 foundation. The main product additionally requires camera observation and reconstruction, integrated navigation, calibration, LiDAR and product QC as specified in [MMS requirements](mms.md). These use the same frame, clock and information boundaries; they are not optional legacy modes.
+
 ## SCI-01 · Reference frame and time
 
 World interchange uses right-handed `[E,N,h]` in metres with binary64 values. The third element is the ellipsoidal height, with Up positive. The fictional datum is `SAO_DATUM_LOCAL_V1`, with origin `[500000,7400000,100]`. Subtract this origin in binary64 before any conversion to engine-local coordinates. The adapter owns axis swaps, handedness, scale and rebasing. Stable semantic IDs survive rebasing and streaming. The datum has no EPSG code. For height reporting, `N_g = 10 + 0.001(E-500000) + 0.0005(N-7400000)` and `H=h-N_g`, in metres. Carry both heights with distinct labels.
@@ -26,7 +28,7 @@ For deterministic v0.1 cases, inject errors or explicit availability at fixture 
 2. Without an active, in-range base, current corrections or an RTK-compatible rover, use `autonomous`. Openness below 0.40 also falls back to autonomous.
 3. Otherwise use `rtk_float`. In this prototype, use a horizontal baseline of at most 2,000 m and require 600 uninterrupted ticks at openness ≥0.70 for `rtk_fix`. The first eligible sample starts dwell at zero. A dropped prerequisite resets dwell. A valid sample below the fix threshold can stay float. Both float and fix must use correction and distinct profile precision. For the portable prototype the independent noise is the regime sigma times a standard normal draw per axis. Corrected observations preserve remaining local error.
 
-Availability, openness, correction validity and hazard are separate fields. Sunlight enables setup at a safe zone. It does not determine GNSS visibility. Log base observations by epoch and preserve earlier logs when a base goes offline. PPK is a deferred compatibility module. It would use time-matched or explicitly interpolated valid logs, never future live corrections, new draws or truth. Missing/out-of-span data must produce a diagnostic. DGNSS, full stochastic parity, radio propagation and actual GNSS services are outside the prototype. `rtk_float` and `rtk_fix` are didactic regimes, with no carrier-phase ambiguity solver.
+Availability, openness, correction validity and hazard are separate fields. Sunlight enables setup at a safe zone. It does not determine GNSS visibility. Log base observations by epoch and preserve earlier logs when a base goes offline. PPK is outside the 0.1.0 control slice and belongs to the staged MMS navigation/processing requirements. It would use time-matched or explicitly interpolated valid logs, never future live corrections, new draws or truth. Missing/out-of-span data must produce a diagnostic. DGNSS, full stochastic parity, radio propagation and actual GNSS services are outside the prototype. `rtk_float` and `rtk_fix` are didactic regimes, with no carrier-phase ambiguity solver.
 
 ## SCI-04 · Quality and custody
 
