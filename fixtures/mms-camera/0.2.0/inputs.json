@@ -1,0 +1,27 @@
+{
+  "suite": "mms-camera/0.2.0",
+  "cameras": {
+    "ideal": {"width":200,"height":200,"fx":100,"fy":100,"cx":50,"cy":50,"k1":0,"k2":0},
+    "radial": {"width":200,"height":200,"fx":100,"fy":100,"cx":50,"cy":50,"k1":0.1,"k2":0},
+    "asymmetric": {"width":320,"height":240,"fx":80,"fy":120,"cx":160,"cy":100,"k1":0,"k2":0.16}
+  },
+  "cases": {
+    "center": {"op":"project","camera":"ideal","point_m":[0,0,1]},
+    "off-axis": {"op":"project","camera":"ideal","point_m":[1,0,2]},
+    "radial-k1": {"op":"project","camera":"radial","point_m":[1,0,2]},
+    "radial-k2-down": {"op":"project","camera":"asymmetric","point_m":[0,1,2]},
+    "behind-camera": {"op":"project","camera":"ideal","point_m":[0,0,-1]},
+    "focal-plane": {"op":"project","camera":"ideal","point_m":[1,0,0]},
+    "image-origin": {"op":"project","camera":"ideal","point_m":[-1,-1,2]},
+    "right-edge": {"op":"project","camera":"ideal","point_m":[3,0,2]},
+    "bottom-edge": {"op":"ray","camera":"ideal","pixel":[50,200]},
+    "inverse-radial": {"op":"ray","camera":"radial","pixel":[101.25,50]},
+    "inverse-k2-down": {"op":"ray","camera":"asymmetric","pixel":[160,160.6]},
+    "large-enu": {"op":"triangulate","a":{"origin":[500000,7400000,100],"direction":[1,0,5]},"b":{"origin":[500002,7400000,100],"direction":[-1,0,5]}},
+    "skew-rays": {"op":"triangulate","a":{"origin":[0,0,0],"direction":[1,0,5]},"b":{"origin":[2,0.2,0],"direction":[-1,0,5]}},
+    "parallel": {"op":"triangulate","a":{"origin":[0,0,0],"direction":[0,0,1]},"b":{"origin":[2,0,0],"direction":[0,0,1]}},
+    "low-parallax": {"op":"triangulate","a":{"origin":[0,0,0],"direction":[0,0,1]},"b":{"origin":[2,0,0],"direction":[-0.01,0,1]}},
+    "coincident": {"op":"triangulate","a":{"origin":[1,0,0],"direction":[1,0,5]},"b":{"origin":[1,0,0],"direction":[-1,0,5]}},
+    "behind-ray": {"op":"triangulate","a":{"origin":[0,0,0],"direction":[-1,0,-5]},"b":{"origin":[2,0,0],"direction":[-1,0,5]}}
+  }
+}

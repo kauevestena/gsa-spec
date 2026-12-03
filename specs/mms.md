@@ -38,7 +38,7 @@ Progress from entry-level mobile cameras to panoramic vehicle imaging, integrate
 
 ## Cross-engine acceptance backlog
 
-These are proposed fixture definitions and PR boundaries, not a released fixture suite. Add versioned schemas, explicit inputs/expected values and checker support before making a new conformance claim. Use deterministic injection and analytical expectations; independent references stay outside estimators.
+Gate A has a [versioned camera fixture package](camera-conformance.md). Gates B through F are proposed fixture boundaries. Add versioned schemas, explicit inputs/expected values and checker support before making a new conformance claim. Use deterministic injection and analytical expectations; independent references stay outside estimators.
 
 | Gate | Proposed deterministic cases | Playable acceptance |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ These are proposed fixture definitions and PR boundaries, not a released fixture
 | E: LiDAR | Plane range and transform; schedule independent of FPS; faster traverse reduces density; occlusion/no return; reload/LOD invariant QC | Drive profiler and multichannel routes, view gaps, reprocess and deliver |
 | F: career | Fleet capability gating, contract feasibility, repeat/reload settlement, calm equivalence | Earn and buy next platform, revisit new product type |
 
-Analytical starter checks for gate A (proposed, not 0.1.0 fixtures): fx=fy=100, cx=cy=50, X=1,Y=0,Z=2 -> [100,50] (undistorted). With k1=0.1,k2=0, -> [101.25,50]. Use image dimensions 200x200. Two estimated rays originating at [0,0,0] and [2,0,0], directed toward [1,0,5], intersect at [1,0,5] with adequate convergence. Inverse projection and reconstruction must not read that expected point. Geometry tolerance 1e-6 m; other floats 1e-8 unless a versioned fixture states otherwise.
+Analytical starter checks for gate A (0.2.0 camera fixtures): fx=fy=100, cx=cy=50, X=1,Y=0,Z=2 -> [100,50] (undistorted). With k1=0.1,k2=0, -> [101.25,50]. Use image dimensions 200x200. Two estimated rays originating at [0,0,0] and [2,0,0], directed toward [1,0,5], intersect at [1,0,5] with adequate convergence. Inverse projection and reconstruction must not read that expected point. Geometry tolerance 1e-6 m; other floats 1e-8 unless a versioned fixture states otherwise.
 
 ## Implementation sequencing and ownership
 
@@ -59,4 +59,4 @@ Analytical starter checks for gate A (proposed, not 0.1.0 fixtures): fx=fy=100, 
 4. Original GSA: remains its own working game, not a rewrite target. Use existing implementation and tests as references; cross-engine reuse must respect licensing. No requirement to change its mechanics to match the control tutorial.
 5. Subsequent PRs: navigation, calibration and LiDAR in bounded increments. Preserve scientific and gameplay acceptance evidence separately.
 
-Headless tests cannot establish interactive engine behavior, performance or human playability. Record commit, runtime, test inputs, command, result and playable procedure independently. The new MMS gates are pending until actual fixture suites and playable evidence exist.
+Headless tests cannot establish interactive engine behavior, performance or human playability. Record commit, runtime, test inputs, command, result and playable procedure independently. Gate A records kernel results per adapter. Playable acceptance begins at Gate B.
