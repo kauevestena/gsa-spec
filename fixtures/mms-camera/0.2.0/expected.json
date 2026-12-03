@@ -1,0 +1,19 @@
+{
+  "center": {"pixel":[50.0,50.0]},
+  "off-axis": {"pixel":[100.0,50.0]},
+  "radial-k1": {"pixel":[101.25,50.0]},
+  "radial-k2-down": {"pixel":[160.0,160.6]},
+  "behind-camera": {"reason":"behind_camera"},
+  "focal-plane": {"reason":"behind_camera"},
+  "image-origin": {"pixel":[0.0,0.0]},
+  "right-edge": {"reason":"outside_image"},
+  "bottom-edge": {"reason":"outside_image"},
+  "inverse-radial": {"direction":[0.4472135954999579,0.0,0.8944271909999159]},
+  "inverse-k2-down": {"direction":[0.0,0.4472135954999579,0.8944271909999159]},
+  "large-enu": {"enu_m":[500001.0,7400000.0,105.0],"ray_separation_m":0.0},
+  "skew-rays": {"enu_m":[1.0,0.1,5.0],"ray_separation_m":0.2},
+  "parallel": {"reason":"insufficient_parallax"},
+  "low-parallax": {"reason":"insufficient_parallax"},
+  "coincident": {"reason":"coincident_views"},
+  "behind-ray": {"reason":"behind_ray"}
+}
