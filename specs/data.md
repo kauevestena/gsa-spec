@@ -12,3 +12,7 @@ Use UTF-8 JSON with snake_case, stable case-sensitive content IDs, finite number
 Antenna coordinates are measured in the SCI-01 frame. Rover mark coordinates are estimated after pole correction. Nominal sigma describes the profile's solution regime. It is distinct from a residual or observed error bound. Runtime checks additionally reject wrong datum, mismatched base IDs, non-monotone log epochs and comparison of unlike frames. The save backend is engine-owned. Saves retain mission mode, base state and log, accepted shot IDs and coordinates, settling state and durable unlock ledger.
 
 Breaking wire or semantic changes increment the affected schema version. Balance changes or additive fixtures require a new spec release and pinned inputs. Conformance output pins the full input digest as well as the spec version.
+
+## MMS extensions
+
+The existing wire contracts remain scoped to release 0.1.0. New MMS profile, observation, trajectory, product, contract and QC schemas must be versioned separately, with explicit sample IDs, physical timestamps, calibration and processing revision, and references accessible only to the evaluator. See [MMS requirements](mms.md). Do not overload the portable RTK mission schema to represent an MMS contract.

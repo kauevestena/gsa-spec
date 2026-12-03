@@ -1,5 +1,13 @@
 # Shared gameplay
 
+## Main loop: mobile mapping
+
+Accept a contract, plan coverage and platform, mount/calibrate sensors, drive or walk acquisition routes, download immutable observations, process the product, review QC and recollect if required, then deliver and earn Coords or equipment/region access. Driving, planning and measurement quality are the main challenges. Arcade and Technical provide different assistance, not different science. See [MMS requirements](mms.md) for the primary playable slice.
+
+## Supporting control-survey training (0.1.0)
+
+The requirements below describe one optional/introductory control workflow, not the primary campaign or a prerequisite for every mapping contract. The fixed scenario remains normative for the existing fixture release.
+
 **PLAY-01 · Plan and deploy.** The player starts with a portable base and rover. Travel toward a marked, sunlit safe zone through hazardous ground. In the prototype the player must be on foot at an eligible known mark with both receivers. The mark has the declared coordinate and datum used by the survey, with a separate antenna-height record. Use an uninterrupted 1,800-tick setup (30 seconds). The start tick counts as zero elapsed. Leaving the mark or safe zone, losing setup eligibility or aborting returns setup to idle. Base activation opens a correction stream only after the first valid base reading. Base state and corrections remain available after the player leaves the safe zone until a declared loss or removal. Prototype fixture inputs use semantic zone and mark eligibility so different maps can reproduce the same task.
 
 **PLAY-02 · Survey under exposure.** Travel with the rover to required marks, including an exposed field location. The player can monitor correction state, sky openness and acquisition readiness. Let the player navigate on an autonomous solution but require a valid fixed solution and completed occupation for a mission shot. A hazard can interrupt travel or an occupation. An interrupted pending shot is cancelled. Accepted shots remain available for QC and retain the conditions under which they were acquired. Loss of correction alone degrades the RTK state through SCI-03. Re-establish dwell when eligible conditions return.
@@ -8,4 +16,4 @@
 
 **PLAY-04 · Calm variant.** Give the player the same survey objective, field geometry, environmental observability, QC criteria and unlocks with hostile interruptions disabled. The calm route must remain playable. Hazards change access, time or acquisition continuity. Renderers and hazard presentation have no direct effect on QC or scientific imagery. Release calibration of the pacing and difficulty remains open.
 
-A low-light, foggy atmosphere and exposed routes are the intended direction. The prototype requires distinct safe and exposed areas, one interruption and one recovery. Hazard species, combat and art are outside its conformance gate.
+Low light, fog and exposed routes can be used in particular contracts; the urban MMS game also supports ordinary day/night and weather conditions. The prototype requires distinct safe and exposed areas, one interruption and one recovery. Hazard species, combat and art are outside its conformance gate.

@@ -1,8 +1,8 @@
 # Mission progression
 
-## MIS-01 · First shared mission
+## MIS-01 · Control-survey training slice (0.1.0)
 
-`control-outpost-01` is a synthetic scenario and the first vertical slice. Both engines implement its semantic layout and action sequence from [the mission record](../content/mission.json). Original visuals and paths may differ if the declared marks and fixture environment can be reproduced.
+`control-outpost-01` is a synthetic scenario and foundational GNSS training slice. Both engines implement its semantic layout and action sequence from [the mission record](../content/mission.json). Original visuals and paths may differ if the declared marks and fixture environment can be reproduced.
 
 | Beat | Playable objective | Acceptance |
 | --- | --- | --- |
@@ -14,10 +14,8 @@
 
 The prototype sets a single-epoch shot at completion after a 120-tick occupation (2 seconds), with fix maintained throughout. This duration and the 0.10 m QC limit are initial test and balance values. Evaluation references are loaded in the harness or QC module, separate from navigation and estimation. Coordinates of checkpoint landmarks can be used to place world geometry, but the estimator cannot read them back from the scene.
 
-## Candidate progression
+## Main campaign progression
 
-1. Extend coverage by establishing a second controlled base with longer traverses and ambiguous routes.
-2. Introduce canopy or obstruction and deliberately limited corrections. Plan redundancy and quality recovery before advancing.
-3. Complete an interconnected survey network across regions with stronger hazards and independent checks. Introduce network adjustment and validation criteria through a later specification.
+The next shared playable milestone is a camera-based mobile mapping contract (MMS-01 in [MMS requirements](mms.md)), not a chain of control-outpost missions. Start with an affordable handcart or bicycle camera platform, then introduce vehicle-mounted panoramic imaging, GNSS/IMU/DMI navigation and progressively richer LiDAR and calibration equipment. Contracts drive progression through acquisition, processing, QC and delivery. Control surveys and portable base setup support these products when needed; they may also be optional tutorials or contracts.
 
-Reuse the legacy five-beat mission structure, explicit dependencies, calm option and idempotent rewards. Existing HIST and procedural mission IDs remain upstream IDs. Their geography, fleet unlocks, and contracts can provide optional missions after adaptation. They do not gate the first shared prototype. `control-outpost-02` is a reserved successor ID only.
+Reuse the legacy five-beat structure, fleet tiers, calm option and idempotent rewards. The original campaign's exact geography and story adaptation remain engine decisions subject to shared design. `control-outpost-02` remains the reserved successor ID required by the existing 0.1.0 fixtures; it does not define the MMS campaign order.
