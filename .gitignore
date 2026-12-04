@@ -1,3 +1,6 @@
 __pycache__/
 .venv/
 adapter-results.json
+
+# Local editor workspace settings
+/.vscode/
