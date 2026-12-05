@@ -55,7 +55,7 @@ Analytical starter checks for gate A (0.2.0 camera fixtures): fx=fy=100, cx=cy=5
 
 1. Shared spec: release camera/contract schema and fixture extension after review. Keep 0.1.0 regression immutable.
 2. MTA: add pure Lua camera kernel and analytical tests, then server-owned acquisition and contract service; use MTA movement and visibility adapters, no proprietary assets in Git. Client handles input and presentation. Validate MTA runtime independently.
-3. OTA: verify the exact Open Theft Auto upstream, license, assets and standalone distribution before importing anything; then implement a Godot adapter and same camera/contract tests.
+3. OTA: prioritize the [GTA III-inspired first playable block](https://github.com/kauevestena/gsa-ota/blob/main/docs/look-and-feel.md) under [D-13](decisions.md). Integrate the facade contract into that block and pass the OTA visual and driving review before broad MTA feature catch-up. Keep the existing Godot camera and facade checks. Verify the exact Open Theft Auto upstream, license, assets and standalone distribution before importing upstream material.
 4. Original GSA: remains its own working game, not a rewrite target. Use existing implementation and tests as references; cross-engine reuse must respect licensing. No requirement to change its mechanics to match the control tutorial.
 5. Subsequent PRs: navigation, calibration and LiDAR in bounded increments. Preserve scientific and gameplay acceptance evidence separately.
 
