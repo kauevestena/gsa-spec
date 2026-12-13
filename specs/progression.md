@@ -74,3 +74,16 @@ Use the original [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde6
 | Settlement | Apply the teaching base reward of 700 Coords, 125 XP and 2 reputation once, then unlock scooter purchase and HIST-04. Preserve the unlock after reload. |
 
 Exercise a failed unadjusted pass, recovery using published controls, and reevaluation using the same withheld check pairs. A common translation of both endpoints leaves a relative measurement unchanged. Include a differential error that exceeds 0.20 m so the fixture distinguishes a biased absolute position from a failed relative survey. The final site, reference geometry and native client evidence remain open.
+
+## HIST-04 · Avenue Traffic Signs — adaptation handoff (proposed)
+
+Use the original [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/missions/HIST-04.json), [City Hall contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/hist-04-signs.json), and [Old Center feature locations](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/regions/old-center.json).
+
+| Requirement | Adapter acceptance |
+| --- | --- |
+| Entry | Offer HIST-04 after committed HIST-03 delivery. Acquisition requires an owned campaign scooter or declared equivalent. Unlocking purchase and owning the scooter are separate steps. |
+| Acquisition | Inventory `sign_01`–`sign_12` using two separated camera positions per sign. Provide published corridor controls, and keep independent sign-spacing check pairs out of the fit. Model reflective glare as a recoverable image-quality obstacle. An oblique view or recollection can restore legibility. |
+| QC | Require all 12 signs to meet 92% completeness, at least 85% usable images, relative spacing RMSE at most 0.15 m, privacy redaction, and valid `gsa_bundle_v1` format. A missing sign or absent valid check pairs blocks settlement. Ordinary and calm use the same criteria. |
+| Settlement | Record 900 Coords, 180 XP and 10 reputation once at the teaching base reward. Accepted delivery closes Act 1 and unlocks car purchase and the Port and Waterfront sectors. The original contract has no immediate successor mission ID. |
+
+Verify that capture can recover from glare without loosening the survey thresholds, and that delivery, replay and reload preserve the unlocks. Actual sector access, geography and native client playtesting remain open.
