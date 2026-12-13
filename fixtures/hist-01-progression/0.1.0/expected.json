@@ -1,0 +1,216 @@
+{
+  "ordinary": {
+    "fresh": {
+      "outcome": "available",
+      "state": "available",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "premature": {
+      "outcome": "not_started",
+      "state": "available",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "training": {
+      "outcome": "ignored",
+      "state": "available",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "start": {
+      "outcome": "started",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "skip": {
+      "outcome": "skipped",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "wrong-contract": {
+      "outcome": "wrong_contract",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "failed-qc": {
+      "outcome": "qc_failed",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "failed-reload": {
+      "outcome": "restored",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "accepted": {
+      "outcome": "settled",
+      "state": "completed",
+      "story_coords": 400,
+      "story_xp": 100,
+      "story_reputation": 2,
+      "unlocked": [
+        "HIST-02"
+      ],
+      "vehicle_unlocks": []
+    },
+    "accepted-reload": {
+      "outcome": "restored",
+      "state": "completed",
+      "story_coords": 400,
+      "story_xp": 100,
+      "story_reputation": 2,
+      "unlocked": [
+        "HIST-02"
+      ],
+      "vehicle_unlocks": []
+    },
+    "repeat": {
+      "outcome": "already_settled",
+      "state": "completed",
+      "story_coords": 400,
+      "story_xp": 100,
+      "story_reputation": 2,
+      "unlocked": [
+        "HIST-02"
+      ],
+      "vehicle_unlocks": []
+    }
+  },
+  "calm": {
+    "fresh": {
+      "outcome": "available",
+      "state": "available",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "premature": {
+      "outcome": "not_started",
+      "state": "available",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "training": {
+      "outcome": "ignored",
+      "state": "available",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "start": {
+      "outcome": "started",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "skip": {
+      "outcome": "skipped",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "wrong-contract": {
+      "outcome": "wrong_contract",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "failed-qc": {
+      "outcome": "qc_failed",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "failed-reload": {
+      "outcome": "restored",
+      "state": "active",
+      "story_coords": 0,
+      "story_xp": 0,
+      "story_reputation": 0,
+      "unlocked": [],
+      "vehicle_unlocks": []
+    },
+    "accepted": {
+      "outcome": "settled",
+      "state": "completed",
+      "story_coords": 400,
+      "story_xp": 100,
+      "story_reputation": 2,
+      "unlocked": [
+        "HIST-02"
+      ],
+      "vehicle_unlocks": []
+    },
+    "accepted-reload": {
+      "outcome": "restored",
+      "state": "completed",
+      "story_coords": 400,
+      "story_xp": 100,
+      "story_reputation": 2,
+      "unlocked": [
+        "HIST-02"
+      ],
+      "vehicle_unlocks": []
+    },
+    "repeat": {
+      "outcome": "already_settled",
+      "state": "completed",
+      "story_coords": 400,
+      "story_xp": 100,
+      "story_reputation": 2,
+      "unlocked": [
+        "HIST-02"
+      ],
+      "vehicle_unlocks": []
+    }
+  }
+}

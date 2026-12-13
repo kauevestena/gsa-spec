@@ -1,0 +1,71 @@
+{
+  "suite": "hist-01-progression/0.1.0",
+  "variants": [
+    "ordinary",
+    "calm"
+  ],
+  "mission": "HIST-01",
+  "contract": "contract_hist_01",
+  "successor": "HIST-02",
+  "reward": {
+    "coords": 400,
+    "xp": 100,
+    "reputation": 2
+  },
+  "steps": [
+    {
+      "probe": "fresh",
+      "op": "inspect"
+    },
+    {
+      "probe": "premature",
+      "op": "deliver",
+      "contract": "contract_hist_01",
+      "qc_pass": true
+    },
+    {
+      "probe": "training",
+      "op": "training_settled"
+    },
+    {
+      "probe": "start",
+      "op": "start"
+    },
+    {
+      "probe": "skip",
+      "op": "skip_scene"
+    },
+    {
+      "probe": "wrong-contract",
+      "op": "deliver",
+      "contract": "training",
+      "qc_pass": true
+    },
+    {
+      "probe": "failed-qc",
+      "op": "deliver",
+      "contract": "contract_hist_01",
+      "qc_pass": false
+    },
+    {
+      "probe": "failed-reload",
+      "op": "reload"
+    },
+    {
+      "probe": "accepted",
+      "op": "deliver",
+      "contract": "contract_hist_01",
+      "qc_pass": true
+    },
+    {
+      "probe": "accepted-reload",
+      "op": "reload"
+    },
+    {
+      "probe": "repeat",
+      "op": "deliver",
+      "contract": "contract_hist_01",
+      "qc_pass": true
+    }
+  ]
+}
