@@ -14,6 +14,24 @@ Reviewed [GSA revision ab7a620b5b3b36f842cc22016d9abe2a8a838aad](https://github.
 | Core MMS reuse | F04 pinhole/triangulation, F07 office processing, F13 calibration, F14 IMU/DMI/ZUPT, F15 LiDAR and F20 exports. | Required staged MMS capabilities (exports remain an expansion). See [MMS requirements](mms.md); define versioned portable fixtures before claiming cross-engine parity. Upstream library coverage and playable integration differ. [Project README](https://github.com/kauevestena/gsa/blob/ab7a620b5b3b36f842cc22016d9abe2a8a838aad/README.md) · [Feature specs](https://github.com/kauevestena/gsa/tree/ab7a620b5b3b36f842cc22016d9abe2a8a838aad/specs/features) |
 | Adapt verification | Analytical, statistical, adapter, content and playable checks. Existing xUnit tests and CI are platform evidence. | Run shared fixtures and then verify each implementation's normal playable entry point. [Validation](https://github.com/kauevestena/gsa/blob/ab7a620b5b3b36f842cc22016d9abe2a8a838aad/specs/validacao.md) |
 
+## Legacy campaign and lore traceability
+
+The following is a reference inventory from [original GSA revision bb4b6fc](https://github.com/kauevestena/gsa/commit/bb4b6fc15fde66c893e6b1059a47b3425388e0f4), not a new mandatory campaign order for either adaptation. D-08 leaves exact adaptation open; D-11 establishes MMS-first scope and D-13 is OTA-specific presentation policy. Keep original stable IDs as cross-reference keys when proposing adaptations.
+
+| Original reference | Existing design | Adaptation question |
+| --- | --- | --- |
+| [F10 / HIST-01–04](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md) | Commerce Street facades, lost drains, accessible sidewalks and avenue signs; cart → bicycle → scooter → car. | Map the training facade slice to the eventual story without silently equating synthetic 12 m² coverage with the original 20-facade mission. Preserve feasible platform unlocks. |
+| [F10 / HIST-05–08](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md) | Bus corridor panoramas, tunnel with ZUPT/control, viaduct with distinct h/H, rainy avenue; car, Kombi and pickup tiers. | Define shared product acceptance and mission progression before claiming parity; distinguish navigation and LiDAR core tests from a playable contract. |
+| [F10 / HIST-09–11](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md) | Shifted boundary marks, clandestine construction site and final city survey across four regions. | Decide how to adapt the narrative, hazard/recovery events, checkpoints and final-sector delivery without revealing evaluation truth. |
+| [F16](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F16-faccoes/spec.md) | Five fictional factions: Sindicato do Marco Torto, Cartel do Cimento, Máfia do Mapa Velho, Sociedade da Terra Plana and MapaFácil S/A. Neighborhood associations are legitimate interlocutors, not antagonist factions. | Adapt identities and noncombat narrative consistently; preserve the calm alternative and distinguish observation corruption from changes to scientific QC rules. |
+| [F18](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F18-atividades/spec.md) | Gimbalina humor, historical landmarks, projection cards, optional challenge, Daguerreotype filter and post-campaign point-cloud view. | Decide what to port and when; cosmetic filters must remain separate from scientific outputs. Preserve idempotent rewards and campaign-dependent unlocks. |
+
+### Evidence boundary
+
+The current shared [facade replay](facade-conformance.md) tests acquisition, coverage, rejection, recollection and settlement; it does not certify HIST-01 story completion, lore coverage or the full campaign. MTA's documented synthetic training and OTA's Depot and street routes are distinct playable-integration targets, not by themselves contradictory versions of the story.
+
+For future mission adaptation proposals, record the legacy ID, original source revision, adapted objective and prerequisite/unlock mapping, scientific product and QC gate, calm-mode equivalence, recovery and persistence behavior, and separate automated versus interactive playtest evidence. Mark unselected adaptations as open rather than inventing canonical replacements. See [D-08 and D-11–13](decisions.md).
+
 ## Engine-local work
 
 | Area | gsa-mta | gsa-ota |
