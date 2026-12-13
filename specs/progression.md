@@ -19,3 +19,31 @@ The prototype sets a single-epoch shot at completion after a 120-tick occupation
 The next shared playable milestone is a camera-based mobile mapping contract (MMS-01 in [MMS requirements](mms.md)), not a chain of control-outpost missions. Start with an affordable handcart or bicycle camera platform, then introduce vehicle-mounted panoramic imaging, GNSS/IMU/DMI navigation and progressively richer LiDAR and calibration equipment. Contracts drive progression through acquisition, processing, QC and delivery. Control surveys and portable base setup support these products when needed; they may also be optional tutorials or contracts.
 
 Reuse the legacy five-beat structure, fleet tiers, calm option and idempotent rewards. The original campaign's exact geography and story adaptation remain engine decisions subject to shared design. `control-outpost-02` remains the reserved successor ID required by the existing 0.1.0 fixtures; it does not define the MMS campaign order.
+
+## HIST-01 · Commerce Street Facades — adaptation handoff (proposed)
+
+Reference the original [mission record](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/missions/HIST-01.json), [facade contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/facades.json) and [successor mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/missions/HIST-02.json). This proposal preserves their semantic progression while leaving the final map, presentation and balancing open under D-08. It does not supersede the released Gate B fixture or claim the story is implemented.
+
+**Campaign identity:** HIST-01 / contract_hist_01, Act 1, City Hall client, Old Center / Commerce Street, dry-day introductory facade photography, starting cart or capability-equivalent platform, camera and basic GNSS, no story prerequisites. Teach control versus independent check observations. The original mission has no hostile variant and no vehicle unlock; HIST-02 unlocks after accepted delivery, and HIST-02 is the mission that unlocks the bicycle. No requirement to purchase a car or complete the RTK training first.
+
+| Beat | Legacy event | Proposed acceptance in each adaptation |
+| --- | --- | --- |
+| Proposal | board_opened | Offer the job on a fresh campaign; acceptance does not require a previous story completion. |
+| Preparation | contract_accepted | Provide or highlight the affordable camera platform and required controls; identify the target area and product. |
+| Technical discovery | control_point_observed | Explain control versus check observations; withhold independent evaluation truth from estimation. |
+| Setback/correction | qc_rework_required | Diagnose coverage, invalid images and missing targets; guide recollection and privacy redaction when needed. Do not force a fake QC failure when a valid product already exists. |
+| Delivery/consequence | contract_delivered | Apply accepted delivery once, unlock HIST-02 once, and preserve both effects after reload and skipped scenes. |
+
+### Story acceptance versus training acceptance
+
+The original image contract lists twenty required facades (facade_01–facade_20), at least 90% unique area coverage on its declared support with 2 m cells, at least 80% valid images, all required features present, privacy redaction and valid gsa_bundle_v1 format. Partial delivery is disabled. Its base reward is 400 Coords, 100 XP and 2 reputation; due/expiry are 21,600/27,000 seconds with late penalties. These are source reference values, not new universal balance values. Any changes to target count, product, thresholds, format or progression require an explicit adaptation record; map coordinates and presentation may differ.
+
+Gate B 0.3.0 instead uses three synthetic panels, 12 m² of support, 1 m² cells and independent 3D RMSE. Its 400-Coords payout is a training ledger result, not evidence of the original image contract settlement. Preserve the existing replay and training saves; do not silently promote their settlement into HIST-01 completion or double-pay a story delivery. If an engine reuses its training workflow, it must explicitly identify the separate story contract and provide a story-specific acceptance record. MMS-01 reconstruction remains a training requirement; do not claim the original image contract requires RMSE when it does not.
+
+### Bounded implementation and acceptance tasks
+
+- MTA: keep the current synthetic facade training available. Add a separate mission identity and idempotent successor unlock in a future small PR; then integrate the story targets, image product and missing QC predicates. Evidence must include an actual MTA client run, not only mocked server calls.
+- OTA: preserve the Depot practice and vehicle street contract and their saves. Introduce story identity and cart-accessible story entry without requiring vehicle ownership or replacing the D-13 visual priority. Evidence must include human visual/driving review separately from scripted routes.
+- Both: verify fresh start eligibility, missing-target rejection, successful recollection, privacy/format rejection, no reward on partial delivery, repeat/reload idempotency and skipped-scene unlock. Ordinary/calm entry must preserve scientific criteria and progression. No mandatory hazard is introduced into this calm legacy mission. Record actual target count, thresholds and any accepted deviations before claiming HIST-01 parity.
+
+Open: exact geography and story target geometry; whether/how the original image bundle is exposed in each engine; localization and scene/audio assets; reward/time balancing. A future shared story fixture should test the mission/settlement state independently from the existing scientific replay. See [MMS gates](mms.md), [Gate B](facade-conformance.md) and [legacy traceability](upstream.md).
