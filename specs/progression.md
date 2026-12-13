@@ -61,3 +61,16 @@ Source records: [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66
 | Settlement | Reject partial delivery. Use the base teaching reward of 400 Coords, 100 XP and 2 reputation for a complete approved product. Award it once and unlock bicycle purchase eligibility and `HIST-03`. Skipped presentation and reload preserve those effects. |
 
 Keep the inventory and reward ledger separate from facade training. For acceptance, replay a failed rain-affected submission, mitigation, approval and reload in ordinary mode, and approval in calm mode. Verify that the bicycle purchase unlock follows accepted HIST-02 delivery. Native client playtesting, final geography and time-based reward balancing remain open.
+
+## HIST-03 · Accessible sidewalk — adaptation handoff (proposed)
+
+Use the original [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/missions/HIST-03.json), [University contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/hist-03-sidewalks.json), and [relative-check evaluator](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Quality/QualityEvaluator.cs#L719).
+
+| Requirement | Adapter acceptance |
+| --- | --- |
+| Entry | Accepted HIST-02 delivery unlocks the offer and bicycle purchase. Require an owned campaign bicycle or equivalent platform for HIST-03 acquisition. Validate ownership after reload and account changes. |
+| Acquisition | Inventory the curb heights and sidewalk widths of `sidewalk_seg_01`–`sidewalk_seg_08`. Supply local control planes and targets for adjusting the camera passes. Reserve separate checkpoint observations for QC. |
+| QC | Require all eight segments to satisfy 90% completeness, at least 80% usable images, privacy redaction and a valid `gsa_bundle_v1`. Relative RMSE must be at most 0.20 m. Compute it from differences between estimated and reference pair measurements, using horizontal distance for width and ordered height difference for curb height. A report with no usable check pairs is insufficient. |
+| Settlement | Apply the teaching base reward of 700 Coords, 125 XP and 2 reputation once, then unlock scooter purchase and HIST-04. Preserve the unlock after reload. |
+
+Exercise a failed unadjusted pass, recovery using published controls, and reevaluation using the same withheld check pairs. A common translation of both endpoints leaves a relative measurement unchanged. Include a differential error that exceeds 0.20 m so the fixture distinguishes a biased absolute position from a failed relative survey. The final site, reference geometry and native client evidence remain open.
