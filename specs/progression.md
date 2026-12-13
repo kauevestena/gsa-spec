@@ -47,3 +47,17 @@ Gate B 0.3.0 instead uses three synthetic panels, 12 m² of support, 1 m² cells
 - Both: verify fresh start eligibility, missing-target rejection, successful recollection, privacy/format rejection, no reward on partial delivery, repeat/reload idempotency and skipped-scene unlock. Ordinary/calm entry must preserve scientific criteria and progression. No mandatory hazard is introduced into this calm legacy mission. Record actual target count, thresholds and any accepted deviations before claiming HIST-01 parity.
 
 Open: exact geography and story target geometry; whether/how the original image bundle is exposed in each engine; localization and scene/audio assets; reward/time balancing. The [proposed shared story replay 0.1.0](hist-01-conformance.md) tests the mission/settlement state independently from the existing scientific replay; adapter evidence remains pending. See [MMS gates](mms.md), [Gate B](facade-conformance.md) and [legacy traceability](upstream.md).
+
+## HIST-02 · Lost storm drains — adaptation handoff (proposed)
+
+Source records: [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/missions/HIST-02.json), [City Hall contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/hist-02-drainage.json) and [Old Center region](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/regions/old-center.json).
+
+| Requirement | Adapter acceptance |
+| --- | --- |
+| Entry | Offer `HIST-02` only after accepted, committed `HIST-01` delivery in the same campaign. A failed delivery, training payout or uncommitted save leaves the offer locked. A cart or camera/GNSS-equivalent starting platform is sufficient. |
+| Product | `contract_hist_02` delivers a `feature_inventory` of distinct `manhole_01`–`manhole_12` targets. An adapter using synthetic geometry may preserve the 15 m spacing in a portable teaching route. Record its placement and observation model. |
+| Weather | Announce rain in ordinary mode and model a drop in image usability. The player can recover by adjusting exposure or recollecting. Calm uses dry acquisition and the same acceptance thresholds and progression. |
+| QC | Require at least 90% completeness (11 of 12 distinct features), at least 80% usable images, absolute 3D RMSE at most 2 m on at least three independent check correspondences, validated `gsa_bundle_v1` format and privacy redaction. Keep check coordinates out of estimation. |
+| Settlement | Reject partial delivery. Use the base teaching reward of 400 Coords, 100 XP and 2 reputation for a complete approved product. Award it once and unlock bicycle purchase eligibility and `HIST-03`. Skipped presentation and reload preserve those effects. |
+
+Keep the inventory and reward ledger separate from facade training. For acceptance, replay a failed rain-affected submission, mitigation, approval and reload in ordinary mode, and approval in calm mode. Verify that the bicycle purchase unlock follows accepted HIST-02 delivery. Native client playtesting, final geography and time-based reward balancing remain open.
