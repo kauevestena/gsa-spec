@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "id": {"type":"string","minLength":1},
+    "ids": {"type":"array","uniqueItems":true,"items":{"$ref":"#/$defs/id"}},
+    "position": {"type":"array","minItems":3,"maxItems":3,"items":{"type":"number"}},
+    "recipe": {"enum":["unfiltered","filtered"]},
+    "return": {
+      "type":"object","additionalProperties":false,
+      "required":["id","position_enu_m","intensity","hidden_rain"],
+      "properties":{
+        "id":{"$ref":"#/$defs/id"},
+        "position_enu_m":{"$ref":"#/$defs/position"},
+        "intensity":{"type":"number","minimum":0,"maximum":1},
+        "hidden_rain":{"type":"boolean"}
+      }
+    },
+    "returns": {"type":"array","minItems":1,"items":{"$ref":"#/$defs/return"}},
+    "case": {
+      "type":"object","additionalProperties":false,
+      "required":["id","upload","variant","recipes"],
+      "properties":{
+        "id":{"$ref":"#/$defs/id"},
+        "upload":{"$ref":"#/$defs/id"},
+        "variant":{"enum":["as-listed","reverse","invert-hidden-labels"]},
+        "recipes":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/recipe"}}
+      }
+    },
+    "inputs": {
+      "type":"object","additionalProperties":false,
+      "required":["suite","mission","synthetic_clip","protected_uploads","cases"],
+      "properties":{
+        "suite":{"const":"hist-08-rain-filter/0.1.0"},
+        "mission":{"const":"HIST-08"},
+        "synthetic_clip":{
+          "type":"object","additionalProperties":false,"required":["min_enu_m","max_enu_m"],
+          "properties":{"min_enu_m":{"$ref":"#/$defs/position"},"max_enu_m":{"$ref":"#/$defs/position"}}
+        },
+        "protected_uploads":{"type":"object","minProperties":1,"additionalProperties":{"$ref":"#/$defs/returns"}},
+        "cases":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/case"}}
+      }
+    },
+    "review": {
+      "type":"object","additionalProperties":false,
+      "required":["recipe","input_count","removed_by_recipe","retained_ids","derived_ids"],
+      "properties":{
+        "recipe":{"$ref":"#/$defs/recipe"},
+        "input_count":{"type":"integer","minimum":0},
+        "removed_by_recipe":{"type":"integer","minimum":0},
+        "retained_ids":{"$ref":"#/$defs/ids"},
+        "derived_ids":{"$ref":"#/$defs/ids"}
+      }
+    },
+    "reviews": {"type":"object","minProperties":1,"additionalProperties":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/review"}}},
+    "snapshots": {"type":"object","minProperties":1,"additionalProperties":{"$ref":"#/$defs/returns"}},
+    "evidence": {
+      "type":"object","additionalProperties":false,
+      "required":["suite","implementation","revision","runtime","input_sha256","reviews","protected_uploads_after"],
+      "properties":{
+        "suite":{"const":"hist-08-rain-filter/0.1.0"},
+        "implementation":{"$ref":"#/$defs/id"},
+        "revision":{"type":"string","pattern":"^[0-9a-f]{40}$"},
+        "runtime":{"$ref":"#/$defs/id"},
+        "input_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "reviews":{"$ref":"#/$defs/reviews"},
+        "protected_uploads_after":{"$ref":"#/$defs/snapshots"}
+      }
+    }
+  }
+}
