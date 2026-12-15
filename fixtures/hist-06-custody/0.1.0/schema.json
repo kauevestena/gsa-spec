@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "id": {"type": "string", "minLength": 1},
+    "ids": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
+    "tick": {"type": "integer", "minimum": 0},
+    "slice": {
+      "type": "object", "additionalProperties": false,
+      "required": ["tick", "tunnel_ranges", "rack_calibrated", "zupt_portal"],
+      "properties": {
+        "tick": {"$ref": "#/$defs/tick"},
+        "tunnel_ranges": {"type": "boolean"},
+        "rack_calibrated": {"type": "boolean"},
+        "zupt_portal": {"type": ["integer", "null"], "enum": [0,1,null]}
+      },
+      "if": {"properties": {"tunnel_ranges": {"const": false}}},
+      "then": {"properties": {"zupt_portal": {"type": "null"}}}
+    },
+    "artifact": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "contract", "stage", "photo_count", "lidar_slices"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "contract": {"$ref": "#/$defs/id"},
+        "stage": {"enum": ["buffered", "offloading", "protected", "lost"]},
+        "photo_count": {"type": "integer", "minimum": 0},
+        "lidar_slices": {"type": "array", "items": {"$ref": "#/$defs/slice"}}
+      }
+    },
+    "case": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "machine_protected_batch_ids", "manifest_batch_ids", "artifacts"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "machine_protected_batch_ids": {"$ref": "#/$defs/ids"},
+        "manifest_batch_ids": {"$ref": "#/$defs/ids"},
+        "artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}}
+      }
+    },
+    "inputs": {
+      "type": "object", "additionalProperties": false,
+      "required": ["suite", "mission", "cases"],
+      "properties": {
+        "suite": {"const": "hist-06-custody/0.1.0"},
+        "mission": {"const": "HIST-06"},
+        "cases": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/case"}}
+      }
+    },
+    "probe": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protected_lidar_batch_ids", "eligible_slice_ticks", "distinct_zupt_portals", "format_valid", "portal_stops_passed"],
+      "properties": {
+        "protected_lidar_batch_ids": {"$ref": "#/$defs/ids"},
+        "eligible_slice_ticks": {"type": "array", "items": {"$ref": "#/$defs/tick"}, "uniqueItems": true},
+        "distinct_zupt_portals": {"type": "array", "items": {"type": "integer", "enum": [0,1]}, "uniqueItems": true},
+        "format_valid": {"type": ["boolean", "null"]},
+        "portal_stops_passed": {"type": ["boolean", "null"]}
+      }
+    },
+    "probes": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/probe"}},
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["suite", "implementation", "revision", "runtime", "input_sha256", "probes"],
+      "properties": {
+        "suite": {"const": "hist-06-custody/0.1.0"},
+        "implementation": {"$ref": "#/$defs/id"},
+        "revision": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "runtime": {"$ref": "#/$defs/id"},
+        "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "probes": {"$ref": "#/$defs/probes"}
+      }
+    }
+  }
+}
