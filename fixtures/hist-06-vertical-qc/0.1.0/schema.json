@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "inputs": {
+      "type": "object",
+      "required": ["suite", "mission", "cases"],
+      "additionalProperties": false,
+      "properties": {
+        "suite": {"const": "hist-06-vertical-qc/0.1.0"},
+        "mission": {"const": "HIST-06"},
+        "cases": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/case"}}
+      }
+    },
+    "case": {
+      "type": "object",
+      "required": ["id", "east_offset_m", "plate_residuals_m"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "east_offset_m": {"type": "number"},
+        "plate_residuals_m": {
+          "type": "array", "minItems": 3, "maxItems": 3,
+          "items": {"type": "array", "items": {"type": "number"}}
+        }
+      }
+    },
+    "nullable_rmse": {"type": ["number", "null"], "minimum": 0},
+    "probe": {
+      "type": "object",
+      "required": ["plate_rmse_m", "absolute_passed", "relative_rmse_m", "relative_passed"],
+      "additionalProperties": false,
+      "properties": {
+        "plate_rmse_m": {
+          "type": "array", "minItems": 3, "maxItems": 3,
+          "items": {"$ref": "#/$defs/nullable_rmse"}
+        },
+        "absolute_passed": {"type": "boolean"},
+        "relative_rmse_m": {"$ref": "#/$defs/nullable_rmse"},
+        "relative_passed": {"type": "boolean"}
+      }
+    },
+    "probes": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/probe"}},
+    "evidence": {
+      "type": "object",
+      "required": ["suite", "implementation", "revision", "runtime", "input_sha256", "probes"],
+      "additionalProperties": false,
+      "properties": {
+        "suite": {"const": "hist-06-vertical-qc/0.1.0"},
+        "implementation": {"type": "string", "minLength": 1},
+        "revision": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "runtime": {"type": "string", "minLength": 1},
+        "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "probes": {"$ref": "#/$defs/probes"}
+      }
+    }
+  }
+}

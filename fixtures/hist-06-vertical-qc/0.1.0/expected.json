@@ -1,0 +1,10 @@
+{
+  "horizontal-only": {"plate_rmse_m": [0.0,0.0,0.0], "absolute_passed": true, "relative_rmse_m": 0.0, "relative_passed": true},
+  "absolute-boundaries": {"plate_rmse_m": [0.2,0.1,0.0], "absolute_passed": true, "relative_rmse_m": 0.1, "relative_passed": true},
+  "pooled-would-pass": {"plate_rmse_m": [0.0,0.21,0.0], "absolute_passed": false, "relative_rmse_m": 0.0, "relative_passed": true},
+  "largest-return-would-fail": {"plate_rmse_m": [0.0,0.09391485505499116,0.0], "absolute_passed": true, "relative_rmse_m": 0.042, "relative_passed": true},
+  "relative-only-fails": {"plate_rmse_m": [0.0,0.11,0.0], "absolute_passed": true, "relative_rmse_m": 0.11, "relative_passed": false},
+  "largest-pair-would-fail": {"plate_rmse_m": [0.0,0.0,0.12], "absolute_passed": true, "relative_rmse_m": 0.0848528137423857, "relative_passed": true},
+  "sparse-middle-plate": {"plate_rmse_m": [0.0,0.0,0.0], "absolute_passed": true, "relative_rmse_m": null, "relative_passed": false},
+  "missing-middle-plate": {"plate_rmse_m": [0.0,null,0.0], "absolute_passed": false, "relative_rmse_m": null, "relative_passed": false}
+}
