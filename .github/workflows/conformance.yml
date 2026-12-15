@@ -16,6 +16,7 @@ jobs:
       - run: python tools/check_facade.py
       - run: python tools/check_story_facade_coverage.py
       - run: python tools/check_story_image_fraction.py
+      - run: python tools/check_story_thumbnail_mask.py
       - run: python tools/check_tunnel.py
       - run: python tools/check_tunnel_coverage.py
       - run: python tools/check_tunnel_custody.py
