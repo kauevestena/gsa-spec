@@ -87,3 +87,17 @@ Use the original [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde6
 | Settlement | Record 900 Coords, 180 XP and 10 reputation once at the teaching base reward. Accepted delivery closes Act 1 and unlocks car purchase and the Port and Waterfront sectors. The original contract has no immediate successor mission ID. |
 
 Verify that capture can recover from glare without loosening the survey thresholds, and that delivery, replay and reload preserve the unlocks. Actual sector access, geography and native client playtesting remain open.
+
+## HIST-05 · Bus Corridor — adaptation handoff (proposed)
+
+The original [campaign specification](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md), [playable corridor guide](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-hazards.md) and [360° quality parameters](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/parametros.md#sensores-e-qualidade) describe different acceptance stages. Preserve both; this handoff does not select an exact adaptation under D-08 or claim playable parity in either engine.
+
+| Beat | Shared source facts and proposed adapter acceptance |
+| --- | --- |
+| Brief and prepare | HIST-05 opens Act 2 after HIST-04; the original minimum is a car. For an adapter, use an owned camera-capable car or higher qualifying platform. The original route uses the Port and Waterfront bus lane, open for surveying from 10:00 to 16:00 in game time. Outside the window, guide the player to wait or return; do not record a closed-lane traversal as a valid survey pass. |
+| Acquire and rework | Initialize vehicle navigation, capture six-face panoramas from separated positions, and unload the observations. Keep target stops and independent survey checks distinct. Incomplete evidence prompts recollection rather than settlement. |
+| Intermediate inventory gate | The original playable autonomous slice requires all six stop signs and absolute RMSE at most 6 m. Passing that gate is evidence of the inventory slice only. |
+| Full corridor product | The original target is continuous corridor coverage of at least 95%, at least 90% valid images, and absolute RMSE at most 0.5 m with corrected positioning or controls. Keep independent check truth out of estimation; require coverage evidence for the corridor, not just six stop observations. |
+| Deliver and advance | The original playable delivery grants Kombi purchase eligibility subject to 20 City Hall reputation. Distinguish eligibility from ownership; record delivery and eligibility at most once and preserve them after reload and skipped scenes. Do not infer an automatic purchase. |
+
+Replay a closed-lane attempt, an open-window collection with a missing stop, and an approved inventory that still fails full-product acceptance for incomplete continuous coverage. Replay a corrected/control-aided full product with independent checks and verify settlement after reload. If provided, ordinary and calm entries must preserve the same declared acceptance stage and progression. Exact geometry, time/reward balancing and native client evidence remain open.
