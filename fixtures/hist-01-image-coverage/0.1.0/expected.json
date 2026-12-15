@@ -1,0 +1,22 @@
+{
+  "all-ids-but-close": {
+    "covered_cell_count": 19, "covered_area_m2": 76.0, "coverage_fraction": 0.2375, "coverage_passed": false,
+    "observed_facade_count": 20, "missing_facade_ids": [], "all_facades_passed": true
+  },
+  "repeats-do-not-fill": {
+    "covered_cell_count": 67, "covered_area_m2": 268.0, "coverage_fraction": 0.8375, "coverage_passed": false,
+    "observed_facade_count": 20, "missing_facade_ids": [], "all_facades_passed": true
+  },
+  "invalid-does-not-fill": {
+    "covered_cell_count": 67, "covered_area_m2": 268.0, "coverage_fraction": 0.8375, "coverage_passed": false,
+    "observed_facade_count": 20, "missing_facade_ids": [], "all_facades_passed": true
+  },
+  "wider-views-recover": {
+    "covered_cell_count": 72, "covered_area_m2": 288.0, "coverage_fraction": 0.90, "coverage_passed": true,
+    "observed_facade_count": 20, "missing_facade_ids": [], "all_facades_passed": true
+  },
+  "area-passes-id-missing": {
+    "covered_cell_count": 76, "covered_area_m2": 304.0, "coverage_fraction": 0.95, "coverage_passed": true,
+    "observed_facade_count": 19, "missing_facade_ids": ["facade_20"], "all_facades_passed": false
+  }
+}

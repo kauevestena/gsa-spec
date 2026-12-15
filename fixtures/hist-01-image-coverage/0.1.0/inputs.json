@@ -1,0 +1,53 @@
+{
+  "suite": "hist-01-image-coverage/0.1.0",
+  "mission": "HIST-01",
+  "surface_id": "commerce_facade_planes",
+  "cell_area_m2": 4,
+  "required_facade_ids": [
+    "facade_01", "facade_02", "facade_03", "facade_04", "facade_05",
+    "facade_06", "facade_07", "facade_08", "facade_09", "facade_10",
+    "facade_11", "facade_12", "facade_13", "facade_14", "facade_15",
+    "facade_16", "facade_17", "facade_18", "facade_19", "facade_20"
+  ],
+  "allowed_cell_ids": [
+    "coverage/facade_01/0/0", "coverage/facade_01/1/0", "coverage/facade_01/2/0", "coverage/facade_01/3/0",
+    "coverage/facade_02/0/0", "coverage/facade_02/1/0", "coverage/facade_02/2/0", "coverage/facade_02/3/0",
+    "coverage/facade_03/0/0", "coverage/facade_03/1/0", "coverage/facade_03/2/0", "coverage/facade_03/3/0",
+    "coverage/facade_04/0/0", "coverage/facade_04/1/0", "coverage/facade_04/2/0", "coverage/facade_04/3/0",
+    "coverage/facade_05/0/0", "coverage/facade_05/1/0", "coverage/facade_05/2/0", "coverage/facade_05/3/0",
+    "coverage/facade_06/0/0", "coverage/facade_06/1/0", "coverage/facade_06/2/0", "coverage/facade_06/3/0",
+    "coverage/facade_07/0/0", "coverage/facade_07/1/0", "coverage/facade_07/2/0", "coverage/facade_07/3/0",
+    "coverage/facade_08/0/0", "coverage/facade_08/1/0", "coverage/facade_08/2/0", "coverage/facade_08/3/0",
+    "coverage/facade_09/0/0", "coverage/facade_09/1/0", "coverage/facade_09/2/0", "coverage/facade_09/3/0",
+    "coverage/facade_10/0/0", "coverage/facade_10/1/0", "coverage/facade_10/2/0", "coverage/facade_10/3/0",
+    "coverage/facade_11/0/0", "coverage/facade_11/1/0", "coverage/facade_11/2/0", "coverage/facade_11/3/0",
+    "coverage/facade_12/0/0", "coverage/facade_12/1/0", "coverage/facade_12/2/0", "coverage/facade_12/3/0",
+    "coverage/facade_13/0/0", "coverage/facade_13/1/0", "coverage/facade_13/2/0", "coverage/facade_13/3/0",
+    "coverage/facade_14/0/0", "coverage/facade_14/1/0", "coverage/facade_14/2/0", "coverage/facade_14/3/0",
+    "coverage/facade_15/0/0", "coverage/facade_15/1/0", "coverage/facade_15/2/0", "coverage/facade_15/3/0",
+    "coverage/facade_16/0/0", "coverage/facade_16/1/0", "coverage/facade_16/2/0", "coverage/facade_16/3/0",
+    "coverage/facade_17/0/0", "coverage/facade_17/1/0", "coverage/facade_17/2/0", "coverage/facade_17/3/0",
+    "coverage/facade_18/0/0", "coverage/facade_18/1/0", "coverage/facade_18/2/0", "coverage/facade_18/3/0",
+    "coverage/facade_19/0/0", "coverage/facade_19/1/0", "coverage/facade_19/2/0", "coverage/facade_19/3/0",
+    "coverage/facade_20/0/0", "coverage/facade_20/1/0", "coverage/facade_20/2/0", "coverage/facade_20/3/0"
+  ],
+  "photo_groups": {
+    "close-first-19": {"first_facade": 1, "last_facade": 19, "photo_valid": true, "projected_columns": [0]},
+    "last-center-only": {"first_facade": 20, "last_facade": 20, "photo_valid": true, "projected_columns": []},
+    "wide-first-16": {"first_facade": 1, "last_facade": 16, "photo_valid": true, "projected_columns": [0, 1, 2, 3]},
+    "recapture-overlap": {"first_facade": 1, "last_facade": 1, "photo_valid": true, "projected_columns": [0, 1, 2, 3]},
+    "recover-17": {"first_facade": 17, "last_facade": 17, "photo_valid": true, "projected_columns": [1, 2, 3]},
+    "recover-18": {"first_facade": 18, "last_facade": 18, "photo_valid": true, "projected_columns": [1, 2]},
+    "invalid-recover-17": {"first_facade": 17, "last_facade": 17, "photo_valid": false, "projected_columns": [1, 2, 3]},
+    "invalid-recover-18": {"first_facade": 18, "last_facade": 18, "photo_valid": false, "projected_columns": [1, 2]},
+    "wide-first-19": {"first_facade": 1, "last_facade": 19, "photo_valid": true, "projected_columns": [0, 1, 2, 3]},
+    "last-invalid": {"first_facade": 20, "last_facade": 20, "photo_valid": false, "projected_columns": [0, 1, 2, 3]}
+  },
+  "cases": [
+    {"id": "all-ids-but-close", "photo_groups": ["close-first-19", "last-center-only"]},
+    {"id": "repeats-do-not-fill", "photo_groups": ["close-first-19", "last-center-only", "wide-first-16", "wide-first-16", "recapture-overlap"]},
+    {"id": "invalid-does-not-fill", "photo_groups": ["close-first-19", "last-center-only", "wide-first-16", "invalid-recover-17", "invalid-recover-18"]},
+    {"id": "wider-views-recover", "photo_groups": ["close-first-19", "last-center-only", "wide-first-16", "recover-17", "recover-18"]},
+    {"id": "area-passes-id-missing", "photo_groups": ["wide-first-19", "last-invalid"]}
+  ]
+}
