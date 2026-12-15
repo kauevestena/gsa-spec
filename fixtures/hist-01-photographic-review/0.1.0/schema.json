@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "source": {"enum": ["A", "B"]},
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "source", "recipe"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "source": {"$ref": "#/$defs/source"},
+        "recipe": {"enum": ["keep", "prune-rejected"]}
+      }
+    },
+    "photo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["valid", "facades", "columns"],
+      "properties": {
+        "valid": {"type": "boolean"},
+        "facades": {
+          "type": "array", "uniqueItems": true,
+          "items": {"type": "integer", "minimum": 1, "maximum": 20}
+        },
+        "columns": {
+          "type": "array", "uniqueItems": true,
+          "items": {"type": "integer", "minimum": 0, "maximum": 3}
+        }
+      }
+    },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["suite", "photos", "protected", "reviews"],
+      "properties": {
+        "suite": {"const": "hist-01-photographic-review/0.1.0"},
+        "photos": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/photo"}},
+        "protected": {
+          "type": "object", "additionalProperties": false, "required": ["A", "B"],
+          "properties": {"A": {"$ref": "#/$defs/ids"}, "B": {"$ref": "#/$defs/ids"}}
+        },
+        "reviews": {"type": "array", "items": {"$ref": "#/$defs/review"}, "minItems": 3, "maxItems": 3}
+      }
+    },
+    "results": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source", "selected_photo_ids", "valid_photo_count", "valid_image_fraction",
+                     "valid_image_fraction_passed", "covered_cell_count", "coverage_passed",
+                     "missing_facade_ids", "all_facades_passed"],
+        "properties": {
+          "source": {"$ref": "#/$defs/source"},
+          "selected_photo_ids": {"$ref": "#/$defs/ids"},
+          "valid_photo_count": {"type": "integer", "minimum": 0},
+          "valid_image_fraction": {"type": "number", "minimum": 0, "maximum": 1},
+          "valid_image_fraction_passed": {"type": "boolean"},
+          "covered_cell_count": {"type": "integer", "minimum": 0, "maximum": 80},
+          "coverage_passed": {"type": "boolean"},
+          "missing_facade_ids": {"$ref": "#/$defs/ids"},
+          "all_facades_passed": {"type": "boolean"}
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["implementation", "revision", "runtime", "input_sha256", "reviews"],
+      "properties": {
+        "implementation": {"type": "string", "minLength": 1},
+        "revision": {"type": "string", "minLength": 1},
+        "runtime": {"type": "string", "minLength": 1},
+        "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$", "minLength": 64, "maxLength": 64},
+        "reviews": {"$ref": "#/$defs/results"}
+      }
+    }
+  }
+}

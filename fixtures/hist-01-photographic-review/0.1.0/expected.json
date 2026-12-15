@@ -1,0 +1,35 @@
+{
+  "original-keep": {
+    "source": "A",
+    "selected_photo_ids": ["p01", "p02", "p03", "p04", "p05", "p06", "p07", "p08", "r01", "r02"],
+    "valid_photo_count": 8,
+    "valid_image_fraction": 0.8,
+    "valid_image_fraction_passed": true,
+    "covered_cell_count": 71,
+    "coverage_passed": false,
+    "missing_facade_ids": ["facade_20"],
+    "all_facades_passed": false
+  },
+  "recollection-keep": {
+    "source": "B",
+    "selected_photo_ids": ["p01", "p02", "p03", "p04", "p05", "p06", "p07", "p08", "p09", "r01", "r02", "r03", "r04"],
+    "valid_photo_count": 9,
+    "valid_image_fraction": 0.6923076923076923,
+    "valid_image_fraction_passed": false,
+    "covered_cell_count": 72,
+    "coverage_passed": true,
+    "missing_facade_ids": [],
+    "all_facades_passed": true
+  },
+  "recollection-prune": {
+    "source": "B",
+    "selected_photo_ids": ["p01", "p02", "p03", "p04", "p05", "p06", "p07", "p08", "p09"],
+    "valid_photo_count": 9,
+    "valid_image_fraction": 1.0,
+    "valid_image_fraction_passed": true,
+    "covered_cell_count": 72,
+    "coverage_passed": true,
+    "missing_facade_ids": [],
+    "all_facades_passed": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "suite": "hist-01-photographic-review/0.1.0",
+  "photos": {
+    "p01": {"valid": true, "facades": [1, 2, 3], "columns": [0, 1, 2, 3]},
+    "p02": {"valid": true, "facades": [4, 5, 6], "columns": [0, 1, 2, 3]},
+    "p03": {"valid": true, "facades": [7, 8, 9], "columns": [0, 1, 2, 3]},
+    "p04": {"valid": true, "facades": [10, 11, 12], "columns": [0, 1, 2, 3]},
+    "p05": {"valid": true, "facades": [13, 14, 15], "columns": [0, 1, 2, 3]},
+    "p06": {"valid": true, "facades": [16, 17], "columns": [0, 1, 2, 3]},
+    "p07": {"valid": true, "facades": [18], "columns": [0, 1]},
+    "p08": {"valid": true, "facades": [19], "columns": [0]},
+    "p09": {"valid": true, "facades": [20], "columns": [0]},
+    "r01": {"valid": false, "facades": [20], "columns": []},
+    "r02": {"valid": false, "facades": [], "columns": []},
+    "r03": {"valid": false, "facades": [20], "columns": []},
+    "r04": {"valid": false, "facades": [], "columns": []}
+  },
+  "protected": {
+    "A": ["p01", "p02", "p03", "p04", "p05", "p06", "p07", "p08", "r01", "r02"],
+    "B": ["p01", "p02", "p03", "p04", "p05", "p06", "p07", "p08", "p09", "r01", "r02", "r03", "r04"]
+  },
+  "reviews": [
+    {"id": "original-keep", "source": "A", "recipe": "keep"},
+    {"id": "recollection-keep", "source": "B", "recipe": "keep"},
+    {"id": "recollection-prune", "source": "B", "recipe": "prune-rejected"}
+  ]
+}
