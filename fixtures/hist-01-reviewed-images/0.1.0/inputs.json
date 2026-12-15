@@ -1,0 +1,26 @@
+{
+  "suite": "hist-01-reviewed-images/0.1.0",
+  "mission": "HIST-01",
+  "photos": {
+    "A": {"valid": true, "observed_required_facade": true},
+    "B": {"valid": true, "observed_required_facade": true},
+    "C": {"valid": true, "observed_required_facade": true},
+    "D": {"valid": true, "observed_required_facade": false},
+    "E": {"valid": false, "observed_required_facade": true},
+    "F": {"valid": false, "observed_required_facade": true},
+    "G": {"valid": true, "observed_required_facade": true},
+    "H": {"valid": true, "observed_required_facade": true},
+    "I": {"valid": true, "observed_required_facade": true},
+    "J": {"valid": true, "observed_required_facade": true}
+  },
+  "cases": [
+    {"id":"inclusive-boundary", "protected_photo_ids":["A","B","C","D","E","A"], "pending_photo_ids":["G"],
+      "recipes":["keep-all"]},
+    {"id":"reprocess-original-uploads", "protected_photo_ids":["A","B","C","D","E","F","A","B","C","D"],
+      "pending_photo_ids":["G","H","I","J"], "recipes":["keep-all","prune-rejected","keep-all"]},
+    {"id":"prune-cannot-erase-all", "protected_photo_ids":["E","F","E"], "pending_photo_ids":["G"],
+      "recipes":["prune-rejected"]},
+    {"id":"pending-only-no-review", "protected_photo_ids":[], "pending_photo_ids":["A","B","C","D"],
+      "recipes":["keep-all"]}
+  ]
+}
