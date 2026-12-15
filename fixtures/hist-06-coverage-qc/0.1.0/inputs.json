@@ -1,0 +1,26 @@
+{
+  "suite": "hist-06-coverage-qc/0.1.0",
+  "mission": "HIST-06",
+  "surface_id": "tunnel_road",
+  "full_cells": [
+    {"east_index": 0, "north_index": 0, "area_m2": 4, "center_enu_m": [500681,7401819,99.575]},
+    {"east_index": 1, "north_index": 0, "area_m2": 4, "center_enu_m": [500683,7401819,99.575]},
+    {"east_index": 2, "north_index": 0, "area_m2": 4, "center_enu_m": [500685,7401819,99.575]},
+    {"east_index": 3, "north_index": 0, "area_m2": 4, "center_enu_m": [500687,7401819,99.575]},
+    {"east_index": 4, "north_index": 0, "area_m2": 4, "center_enu_m": [500689,7401819,99.575]},
+    {"east_index": 5, "north_index": 0, "area_m2": 4, "center_enu_m": [500691,7401819,99.575]},
+    {"east_index": 6, "north_index": 0, "area_m2": 4, "center_enu_m": [500693,7401819,99.575]},
+    {"east_index": 7, "north_index": 0, "area_m2": 4, "center_enu_m": [500695,7401819,99.575]},
+    {"east_index": 8, "north_index": 0, "area_m2": 4, "center_enu_m": [500697,7401819,99.575]},
+    {"east_index": 9, "north_index": 0, "area_m2": 4, "center_enu_m": [500699,7401819,99.575]}
+  ],
+  "clipped_last_cell": {"east_index": 9, "north_index": 0, "area_m2": 1, "center_enu_m": [500698.25,7401819,99.575]},
+  "cases": [
+    {"id": "full-at-threshold", "support": "full", "distinct_valid_counts": [20,20,20,20,20,20,20,20,20,20]},
+    {"id": "west-gap", "support": "full", "distinct_valid_counts": [0,0,25,25,25,25,25,25,25,25]},
+    {"id": "east-gap", "support": "full", "distinct_valid_counts": [25,25,25,25,25,25,25,25,0,0]},
+    {"id": "coverage-only-passes", "support": "full", "distinct_valid_counts": [20,20,20,20,20,20,20,20,20,0]},
+    {"id": "count-not-area", "support": "east-clipped", "distinct_valid_counts": [21,21,21,21,21,21,21,21,19,5]},
+    {"id": "clipped-gap-centroid", "support": "east-clipped", "distinct_valid_counts": [21,21,21,21,21,21,21,21,21,4]}
+  ]
+}
