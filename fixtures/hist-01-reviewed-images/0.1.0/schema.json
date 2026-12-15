@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "id": {"type":"string","minLength":1},
+    "ids": {"type":"array","items":{"$ref":"#/$defs/id"}},
+    "recipe": {"enum":["keep-all","prune-rejected"]},
+    "photo": {
+      "type":"object","additionalProperties":false,
+      "required":["valid","observed_required_facade"],
+      "properties":{"valid":{"type":"boolean"},"observed_required_facade":{"type":"boolean"}}
+    },
+    "case": {
+      "type":"object","additionalProperties":false,"required":["id","protected_photo_ids","pending_photo_ids","recipes"],
+      "properties":{
+        "id":{"$ref":"#/$defs/id"},
+        "protected_photo_ids":{"$ref":"#/$defs/ids"},
+        "pending_photo_ids":{"$ref":"#/$defs/ids"},
+        "recipes":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/recipe"}}
+      }
+    },
+    "inputs": {
+      "type":"object","additionalProperties":false,"required":["suite","mission","photos","cases"],
+      "properties":{
+        "suite":{"const":"hist-01-reviewed-images/0.1.0"},
+        "mission":{"const":"HIST-01"},
+        "photos":{"type":"object","minProperties":1,"additionalProperties":{"$ref":"#/$defs/photo"}},
+        "cases":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/case"}}
+      }
+    },
+    "review": {
+      "type":"object","additionalProperties":false,
+      "required":["recipe","selected_photo_ids","valid_photo_count","valid_image_fraction","fraction_passed"],
+      "properties":{
+        "recipe":{"$ref":"#/$defs/recipe"},
+        "selected_photo_ids":{"type":"array","uniqueItems":true,"items":{"$ref":"#/$defs/id"}},
+        "valid_photo_count":{"type":"integer","minimum":0},
+        "valid_image_fraction":{"type":["number","null"],"minimum":0,"maximum":1},
+        "fraction_passed":{"type":["boolean","null"]}
+      }
+    },
+    "reviews": {"type":"object","minProperties":1,"additionalProperties":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/review"}}},
+    "snapshot": {
+      "type":"object","additionalProperties":false,"required":["photo_ids","validity_by_photo_id"],
+      "properties":{
+        "photo_ids":{"$ref":"#/$defs/ids"},
+        "validity_by_photo_id":{"type":"object","additionalProperties":{"type":"boolean"}}
+      }
+    },
+    "evidence": {
+      "type":"object","additionalProperties":false,
+      "required":["suite","implementation","revision","runtime","input_sha256","reviews","protected_after"],
+      "properties":{
+        "suite":{"const":"hist-01-reviewed-images/0.1.0"},
+        "implementation":{"$ref":"#/$defs/id"},
+        "revision":{"type":"string","pattern":"^[0-9a-f]{40}$"},
+        "runtime":{"$ref":"#/$defs/id"},
+        "input_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "reviews":{"$ref":"#/$defs/reviews"},
+        "protected_after":{"type":"object","minProperties":1,"additionalProperties":{"$ref":"#/$defs/snapshot"}}
+      }
+    }
+  }
+}

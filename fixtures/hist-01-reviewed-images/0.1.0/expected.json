@@ -1,0 +1,16 @@
+{
+  "inclusive-boundary": [
+    {"recipe":"keep-all","selected_photo_ids":["A","B","C","D","E"],"valid_photo_count":4,"valid_image_fraction":0.80,"fraction_passed":true}
+  ],
+  "reprocess-original-uploads": [
+    {"recipe":"keep-all","selected_photo_ids":["A","B","C","D","E","F"],"valid_photo_count":4,"valid_image_fraction":0.6666666666666666,"fraction_passed":false},
+    {"recipe":"prune-rejected","selected_photo_ids":["A","B","C","D"],"valid_photo_count":4,"valid_image_fraction":1.0,"fraction_passed":true},
+    {"recipe":"keep-all","selected_photo_ids":["A","B","C","D","E","F"],"valid_photo_count":4,"valid_image_fraction":0.6666666666666666,"fraction_passed":false}
+  ],
+  "prune-cannot-erase-all": [
+    {"recipe":"prune-rejected","selected_photo_ids":["E","F"],"valid_photo_count":0,"valid_image_fraction":0.0,"fraction_passed":false}
+  ],
+  "pending-only-no-review": [
+    {"recipe":"keep-all","selected_photo_ids":[],"valid_photo_count":0,"valid_image_fraction":null,"fraction_passed":null}
+  ]
+}
