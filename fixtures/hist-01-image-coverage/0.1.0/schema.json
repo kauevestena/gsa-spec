@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "id": {"type":"string","minLength":1},
+    "facade_id": {"type":"string","pattern":"^facade_(0[1-9]|1[0-9]|20)$"},
+    "facade_number": {"type":"integer","minimum":1,"maximum":20},
+    "photo_group": {
+      "type":"object","additionalProperties":false,
+      "required":["first_facade","last_facade","photo_valid","projected_columns"],
+      "properties":{
+        "first_facade":{"$ref":"#/$defs/facade_number"},
+        "last_facade":{"$ref":"#/$defs/facade_number"},
+        "photo_valid":{"type":"boolean"},
+        "projected_columns":{"type":"array","uniqueItems":true,"items":{"type":"integer","minimum":0,"maximum":3}}
+      }
+    },
+    "case": {
+      "type":"object","additionalProperties":false,"required":["id","photo_groups"],
+      "properties":{
+        "id":{"$ref":"#/$defs/id"},
+        "photo_groups":{"type":"array","items":{"$ref":"#/$defs/id"}}
+      }
+    },
+    "inputs": {
+      "type":"object","additionalProperties":false,
+      "required":["suite","mission","surface_id","cell_area_m2","required_facade_ids","allowed_cell_ids","photo_groups","cases"],
+      "properties":{
+        "suite":{"const":"hist-01-image-coverage/0.1.0"},
+        "mission":{"const":"HIST-01"},
+        "surface_id":{"const":"commerce_facade_planes"},
+        "cell_area_m2":{"const":4},
+        "required_facade_ids":{"type":"array","minItems":20,"maxItems":20,"uniqueItems":true,"items":{"$ref":"#/$defs/facade_id"}},
+        "allowed_cell_ids":{"type":"array","minItems":80,"maxItems":80,"uniqueItems":true,"items":{"type":"string","pattern":"^coverage/facade_(0[1-9]|1[0-9]|20)/[0-3]/0$"}},
+        "photo_groups":{"type":"object","minProperties":1,"additionalProperties":{"$ref":"#/$defs/photo_group"}},
+        "cases":{"type":"array","minItems":1,"items":{"$ref":"#/$defs/case"}}
+      }
+    },
+    "probe": {
+      "type":"object","additionalProperties":false,
+      "required":["covered_cell_count","covered_area_m2","coverage_fraction","coverage_passed","observed_facade_count","missing_facade_ids","all_facades_passed"],
+      "properties":{
+        "covered_cell_count":{"type":"integer","minimum":0,"maximum":80},
+        "covered_area_m2":{"type":"number","minimum":0,"maximum":320},
+        "coverage_fraction":{"type":"number","minimum":0,"maximum":1},
+        "coverage_passed":{"type":"boolean"},
+        "observed_facade_count":{"type":"integer","minimum":0,"maximum":20},
+        "missing_facade_ids":{"type":"array","uniqueItems":true,"items":{"$ref":"#/$defs/facade_id"}},
+        "all_facades_passed":{"type":"boolean"}
+      }
+    },
+    "probes": {"type":"object","minProperties":1,"additionalProperties":{"$ref":"#/$defs/probe"}},
+    "evidence": {
+      "type":"object","additionalProperties":false,
+      "required":["suite","implementation","revision","runtime","input_sha256","probes"],
+      "properties":{
+        "suite":{"const":"hist-01-image-coverage/0.1.0"},
+        "implementation":{"$ref":"#/$defs/id"},
+        "revision":{"type":"string","pattern":"^[0-9a-f]{40}$"},
+        "runtime":{"$ref":"#/$defs/id"},
+        "input_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "probes":{"$ref":"#/$defs/probes"}
+      }
+    }
+  }
+}
