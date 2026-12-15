@@ -1,0 +1,14 @@
+{
+  "suite": "hist-06-vertical-qc/0.1.0",
+  "mission": "HIST-06",
+  "cases": [
+    {"id": "horizontal-only", "east_offset_m": 0.30, "plate_residuals_m": [[0,0,0,0,0],[0,0,0,0,0],[0,0,0,0,0]]},
+    {"id": "absolute-boundaries", "east_offset_m": 0, "plate_residuals_m": [[0.20,0.20,0.20,0.20,0.20],[0.10,0.10,0.10,0.10,0.10],[0,0,0,0,0]]},
+    {"id": "pooled-would-pass", "east_offset_m": 0, "plate_residuals_m": [[0,0,0,0,0,0],[0.21,-0.21,0.21,-0.21,0.21,-0.21],[0,0,0,0,0,0]]},
+    {"id": "largest-return-would-fail", "east_offset_m": 0, "plate_residuals_m": [[0,0,0,0,0],[0.21,0,0,0,0],[0,0,0,0,0]]},
+    {"id": "relative-only-fails", "east_offset_m": 0, "plate_residuals_m": [[0,0,0,0,0],[0.11,0.11,0.11,0.11,0.11],[0,0,0,0,0]]},
+    {"id": "largest-pair-would-fail", "east_offset_m": 0, "plate_residuals_m": [[0,0,0,0,0],[0,0,0,0,0],[0.12,0.12,0.12,0.12,0.12]]},
+    {"id": "sparse-middle-plate", "east_offset_m": 0, "plate_residuals_m": [[0,0,0,0,0],[0,0,0,0],[0,0,0,0,0]]},
+    {"id": "missing-middle-plate", "east_offset_m": 0, "plate_residuals_m": [[0,0,0,0,0],[],[0,0,0,0,0]]}
+  ]
+}
