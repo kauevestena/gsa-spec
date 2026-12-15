@@ -26,6 +26,8 @@ Reference the original [mission record](https://github.com/kauevestena/gsa/blob/
 
 **Campaign identity:** HIST-01 / contract_hist_01, Act 1, City Hall client, Old Center / Commerce Street, dry-day introductory facade photography, starting cart or capability-equivalent platform, camera and basic GNSS, no story prerequisites. Teach control versus independent check observations. The original mission has no hostile variant and no vehicle unlock; HIST-02 unlocks after accepted delivery, and HIST-02 is the mission that unlocks the bicycle. No requirement to purchase a car or complete the RTK training first.
 
+**Campaign presentation:** Dona Clara is the authored speaker for the first facade job's proposal, preparation and delivery beats. City Hall still commissions the survey. In her office greeting, she tells Elias that the coffee is ready and contracts are posted, and reminds him to check the rack calibration before heading out. See the original [HIST-01 speaker assignment](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L245-L248), [beat roles](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L291-L298) and [office greeting](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L659-L662).
+
 | Beat | Legacy event | Proposed acceptance in each adaptation |
 | --- | --- | --- |
 | Proposal | board_opened | Offer the job on a fresh campaign; acceptance does not require a previous story completion. |
