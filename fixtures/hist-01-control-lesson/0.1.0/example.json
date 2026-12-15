@@ -1,0 +1,15 @@
+{
+  "axis": "E",
+  "unit": "m",
+  "controls": [
+    {"id": "control_old_center_01", "published_reference": "500010.00", "synthetic_reading": "500009.20"},
+    {"id": "control_old_center_02", "published_reference": "500230.00", "synthetic_reading": "500228.80"}
+  ],
+  "synthetic_check_reading": "500118.65",
+  "expected_control_translation": "1.00",
+  "expected_check_prediction": "500119.65",
+  "withheld_variants": [
+    {"synthetic_reference": "500120.00", "expected_signed_residual": "-0.35"},
+    {"synthetic_reference": "500119.30", "expected_signed_residual": "0.35"}
+  ]
+}
