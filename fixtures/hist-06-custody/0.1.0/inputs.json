@@ -1,0 +1,67 @@
+{
+  "suite": "hist-06-custody/0.1.0",
+  "mission": "HIST-06",
+  "cases": [
+    {
+      "id": "photo-only",
+      "machine_protected_batch_ids": ["photo"],
+      "manifest_batch_ids": ["photo"],
+      "artifacts": [
+        {"id": "photo", "contract": "HIST-06", "stage": "protected", "photo_count": 1, "lidar_slices": []}
+      ]
+    },
+    {
+      "id": "same-stop-repeated",
+      "machine_protected_batch_ids": ["west"],
+      "manifest_batch_ids": ["west"],
+      "artifacts": [
+        {"id": "west", "contract": "HIST-06", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 10, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 0}, {"tick": 11, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 0}, {"tick": 12, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": null}]}
+      ]
+    },
+    {
+      "id": "all-slices-ineligible",
+      "machine_protected_batch_ids": ["invalid"],
+      "manifest_batch_ids": ["invalid"],
+      "artifacts": [
+        {"id": "invalid", "contract": "HIST-06", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 15, "tunnel_ranges": false, "rack_calibrated": true, "zupt_portal": null}, {"tick": 16, "tunnel_ranges": true, "rack_calibrated": false, "zupt_portal": 1}]}
+      ]
+    },
+    {
+      "id": "first-pass-protected",
+      "machine_protected_batch_ids": ["west"],
+      "manifest_batch_ids": ["west"],
+      "artifacts": [
+        {"id": "west", "contract": "HIST-06", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 10, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 0}]}
+      ]
+    },
+    {
+      "id": "post-reload-east-pending",
+      "machine_protected_batch_ids": ["west", "unfinished", "uncorroborated", "other"],
+      "manifest_batch_ids": ["west", "unlisted", "other"],
+      "artifacts": [
+        {"id": "west", "contract": "HIST-06", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 10, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 0}]},
+        {"id": "unfinished", "contract": "HIST-06", "stage": "offloading", "photo_count": 0, "lidar_slices": [{"tick": 20, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 1}]},
+        {"id": "uncorroborated", "contract": "HIST-06", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 21, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 1}]},
+        {"id": "unlisted", "contract": "HIST-06", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 22, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 1}]},
+        {"id": "other", "contract": "HIST-07", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 23, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 1}]}
+      ]
+    },
+    {
+      "id": "post-reload-east-offloaded",
+      "machine_protected_batch_ids": ["west", "east"],
+      "manifest_batch_ids": ["west", "east"],
+      "artifacts": [
+        {"id": "east", "contract": "HIST-06", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 20, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 1}]},
+        {"id": "west", "contract": "HIST-06", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 10, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 0}]}
+      ]
+    },
+    {
+      "id": "both-stops-one-batch",
+      "machine_protected_batch_ids": ["through"],
+      "manifest_batch_ids": ["through"],
+      "artifacts": [
+        {"id": "through", "contract": "HIST-06", "stage": "protected", "photo_count": 0, "lidar_slices": [{"tick": 30, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 0}, {"tick": 31, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": null}, {"tick": 32, "tunnel_ranges": true, "rack_calibrated": true, "zupt_portal": 1}]}
+      ]
+    }
+  ]
+}

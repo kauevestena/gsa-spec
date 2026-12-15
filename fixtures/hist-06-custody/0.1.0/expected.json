@@ -1,0 +1,9 @@
+{
+  "photo-only": {"protected_lidar_batch_ids": [], "eligible_slice_ticks": [], "distinct_zupt_portals": [], "format_valid": null, "portal_stops_passed": null},
+  "same-stop-repeated": {"protected_lidar_batch_ids": ["west"], "eligible_slice_ticks": [10,11,12], "distinct_zupt_portals": [0], "format_valid": true, "portal_stops_passed": false},
+  "all-slices-ineligible": {"protected_lidar_batch_ids": ["invalid"], "eligible_slice_ticks": [], "distinct_zupt_portals": [], "format_valid": false, "portal_stops_passed": false},
+  "first-pass-protected": {"protected_lidar_batch_ids": ["west"], "eligible_slice_ticks": [10], "distinct_zupt_portals": [0], "format_valid": true, "portal_stops_passed": false},
+  "post-reload-east-pending": {"protected_lidar_batch_ids": ["west"], "eligible_slice_ticks": [10], "distinct_zupt_portals": [0], "format_valid": true, "portal_stops_passed": false},
+  "post-reload-east-offloaded": {"protected_lidar_batch_ids": ["east","west"], "eligible_slice_ticks": [10,20], "distinct_zupt_portals": [0,1], "format_valid": true, "portal_stops_passed": true},
+  "both-stops-one-batch": {"protected_lidar_batch_ids": ["through"], "eligible_slice_ticks": [30,31,32], "distinct_zupt_portals": [0,1], "format_valid": true, "portal_stops_passed": true}
+}
