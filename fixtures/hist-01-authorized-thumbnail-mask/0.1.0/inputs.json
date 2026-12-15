@@ -1,0 +1,8 @@
+{
+  "suite": "hist-01-authorized-thumbnail-mask",
+  "version": "0.1.0",
+  "image_px": [1280, 720],
+  "thumbnail_px": [256, 144],
+  "raw_rgb": [150, 100, 55],
+  "authorized_regions_uv": [[52.5, 53.5, 57.5, 57.5], [1270.5, 710.5, 1279, 719]]
+}
