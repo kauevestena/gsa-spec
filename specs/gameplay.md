@@ -1,5 +1,11 @@
 # Shared gameplay
 
+## Campaign premise
+
+**São Datum** is the fictional city at the center of the campaign. The player follows **Elias Anacleto**, an unemployed recent graduate in cartographic engineering who inherits a handcart and **Gimbalina**, a hen, from his grandmother. The handcart starts Elias's mobile-mapping career, which progresses toward an MMS van. Outdated maps help sustain land grabbing, clandestine construction and bureaucratic obstacles; Elias challenges those interests by delivering survey products that pass quality control. **Coords** are the in-world currency.
+
+This premise applies to campaign-facing material in both ports. It does not require a particular opening scene, engine map, starting ledger balance or training sequence. A standalone training slice can omit the introduction without replacing the campaign's identities. See the original [product vision](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/visao.md#objetivo), [Gimbalina requirement](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F03-mobilidade/spec.md#req-f03-02--galinha-estabilizadora) and [economy requirement](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F08-economia/spec.md#req-f08-01--livro-caixa).
+
 ## Main loop: mobile mapping
 
 Accept a contract, plan coverage and platform, mount/calibrate sensors, drive or walk acquisition routes, download immutable observations, process the product, review QC and recollect if required, then deliver and earn Coords or equipment/region access. Driving, planning and measurement quality are the main challenges. Arcade and Technical provide different assistance, not different science. See [MMS requirements](mms.md) for the primary playable slice.
