@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "id": {"type": "string", "minLength": 1},
+    "control_id": {"enum": ["V01", "V02", "V03"]},
+    "control": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "h_m", "n_g_m"],
+      "properties": {
+        "id": {"$ref": "#/$defs/control_id"},
+        "h_m": {"type": "number"},
+        "n_g_m": {"type": "number"}
+      }
+    },
+    "submission": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "bound_control", "reported_h_m", "reported_orthometric_m"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "bound_control": {"$ref": "#/$defs/control_id"},
+        "reported_h_m": {"type": "number"},
+        "reported_orthometric_m": {"type": "number"}
+      }
+    },
+    "case": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "submissions"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "submissions": {"type": "array", "items": {"$ref": "#/$defs/submission"}}
+      }
+    },
+    "inputs": {
+      "type": "object", "additionalProperties": false,
+      "required": ["suite", "mission", "published_controls", "cases"],
+      "properties": {
+        "suite": {"const": "hist-07-height-form/0.1.0"},
+        "mission": {"const": "HIST-07"},
+        "published_controls": {
+          "type": "array", "minItems": 3, "maxItems": 3,
+          "items": {"$ref": "#/$defs/control"}
+        },
+        "cases": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/case"}}
+      }
+    },
+    "probe": {
+      "type": "object", "additionalProperties": false,
+      "required": ["height_gate_passed", "reason_key", "evaluated_controls", "max_field_error_m"],
+      "properties": {
+        "height_gate_passed": {"type": "boolean"},
+        "reason_key": {"enum": [
+          "city.viaduct.incomplete_heights",
+          "cq.viaduct_height_reference_valid",
+          "cq.error.vertical_reference_h_and_orthometric_H_swapped",
+          "cq.error.vertical_reference_tolerance_exceeded"
+        ]},
+        "evaluated_controls": {"type": "integer", "minimum": 0},
+        "max_field_error_m": {"type": ["number", "null"], "minimum": 0}
+      }
+    },
+    "probes": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/probe"}},
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["suite", "implementation", "revision", "runtime", "input_sha256", "probes"],
+      "properties": {
+        "suite": {"const": "hist-07-height-form/0.1.0"},
+        "implementation": {"$ref": "#/$defs/id"},
+        "revision": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "runtime": {"$ref": "#/$defs/id"},
+        "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "probes": {"$ref": "#/$defs/probes"}
+      }
+    }
+  }
+}

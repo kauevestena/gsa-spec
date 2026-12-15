@@ -17,4 +17,5 @@ jobs:
       - run: python tools/check_tunnel.py
       - run: python tools/check_tunnel_coverage.py
       - run: python tools/check_tunnel_custody.py
+      - run: python tools/check_viaduct_heights.py
       - run: python -m unittest discover -s tests
