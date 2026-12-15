@@ -15,4 +15,5 @@ jobs:
       - run: python tools/check_camera.py
       - run: python tools/check_facade.py
       - run: python tools/check_tunnel.py
+      - run: python tools/check_tunnel_coverage.py
       - run: python -m unittest discover -s tests

@@ -1,0 +1,26 @@
+{
+  "full-at-threshold": {
+    "coverage_fraction": 1.0, "coverage_passed": true, "mean_density_pts_per_m2": 5.0, "density_passed": true,
+    "recollection_areas": {}
+  },
+  "west-gap": {
+    "coverage_fraction": 0.8, "coverage_passed": false, "mean_density_pts_per_m2": 5.0, "density_passed": true,
+    "recollection_areas": {"tunnel_road:c_0_0": {"center_enu_m": [500681.0,7401819.0,99.575]}, "tunnel_road:c_1_0": {"center_enu_m": [500683.0,7401819.0,99.575]}}
+  },
+  "east-gap": {
+    "coverage_fraction": 0.8, "coverage_passed": false, "mean_density_pts_per_m2": 5.0, "density_passed": true,
+    "recollection_areas": {"tunnel_road:c_8_0": {"center_enu_m": [500697.0,7401819.0,99.575]}, "tunnel_road:c_9_0": {"center_enu_m": [500699.0,7401819.0,99.575]}}
+  },
+  "coverage-only-passes": {
+    "coverage_fraction": 0.9, "coverage_passed": true, "mean_density_pts_per_m2": 4.5, "density_passed": false,
+    "recollection_areas": {"tunnel_road:c_9_0": {"center_enu_m": [500699.0,7401819.0,99.575]}}
+  },
+  "count-not-area": {
+    "coverage_fraction": 0.9, "coverage_passed": true, "mean_density_pts_per_m2": 5.189189189189189, "density_passed": true,
+    "recollection_areas": {"tunnel_road:c_8_0": {"center_enu_m": [500697.0,7401819.0,99.575]}}
+  },
+  "clipped-gap-centroid": {
+    "coverage_fraction": 0.9, "coverage_passed": true, "mean_density_pts_per_m2": 5.216216216216216, "density_passed": true,
+    "recollection_areas": {"tunnel_road:c_9_0": {"center_enu_m": [500698.25,7401819.0,99.575]}}
+  }
+}

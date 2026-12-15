@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "center": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number"}},
+    "cell": {
+      "type": "object",
+      "required": ["east_index", "north_index", "area_m2", "center_enu_m"],
+      "additionalProperties": false,
+      "properties": {
+        "east_index": {"type": "integer", "minimum": 0},
+        "north_index": {"type": "integer", "minimum": 0},
+        "area_m2": {"type": "number", "exclusiveMinimum": 0, "maximum": 4},
+        "center_enu_m": {"$ref": "#/$defs/center"}
+      }
+    },
+    "case": {
+      "type": "object",
+      "required": ["id", "support", "distinct_valid_counts"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "support": {"enum": ["full", "east-clipped"]},
+        "distinct_valid_counts": {"type": "array", "minItems": 10, "maxItems": 10, "items": {"type": "integer", "minimum": 0}}
+      }
+    },
+    "inputs": {
+      "type": "object",
+      "required": ["suite", "mission", "surface_id", "full_cells", "clipped_last_cell", "cases"],
+      "additionalProperties": false,
+      "properties": {
+        "suite": {"const": "hist-06-coverage-qc/0.1.0"},
+        "mission": {"const": "HIST-06"},
+        "surface_id": {"const": "tunnel_road"},
+        "full_cells": {"type": "array", "minItems": 10, "maxItems": 10, "items": {"$ref": "#/$defs/cell"}},
+        "clipped_last_cell": {"$ref": "#/$defs/cell"},
+        "cases": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/case"}}
+      }
+    },
+    "probe": {
+      "type": "object",
+      "required": ["coverage_fraction", "coverage_passed", "mean_density_pts_per_m2", "density_passed", "recollection_areas"],
+      "additionalProperties": false,
+      "properties": {
+        "coverage_fraction": {"type": "number", "minimum": 0, "maximum": 1},
+        "coverage_passed": {"type": "boolean"},
+        "mean_density_pts_per_m2": {"type": "number", "minimum": 0},
+        "density_passed": {"type": "boolean"},
+        "recollection_areas": {
+          "type": "object",
+          "propertyNames": {"pattern": "^tunnel_road:c_[0-9]+_[0-9]+$"},
+          "additionalProperties": {
+            "type": "object",
+            "required": ["center_enu_m"],
+            "additionalProperties": false,
+            "properties": {"center_enu_m": {"$ref": "#/$defs/center"}}
+          }
+        }
+      }
+    },
+    "probes": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/probe"}},
+    "evidence": {
+      "type": "object",
+      "required": ["suite", "implementation", "revision", "runtime", "input_sha256", "probes"],
+      "additionalProperties": false,
+      "properties": {
+        "suite": {"const": "hist-06-coverage-qc/0.1.0"},
+        "implementation": {"type": "string", "minLength": 1},
+        "revision": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "runtime": {"type": "string", "minLength": 1},
+        "input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "probes": {"$ref": "#/$defs/probes"}
+      }
+    }
+  }
+}
