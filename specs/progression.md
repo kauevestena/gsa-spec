@@ -36,6 +36,18 @@ Reference the original [mission record](https://github.com/kauevestena/gsa/blob/
 | Setback/correction | qc_rework_required | Diagnose coverage, invalid images and missing targets; guide recollection and privacy redaction when needed. Do not force a fake QC failure when a valid product already exists. |
 | Delivery/consequence | contract_delivered | Apply accepted delivery once, unlock HIST-02 once, and preserve both effects after reload and skipped scenes. |
 
+### Story dispatch, field offload, and office review
+
+Keep these actions distinct even if a port shows them on one screen or at one location:
+
+| Action | Original GSA reference | Adaptation check |
+| --- | --- | --- |
+| Accept at Story Dispatch | The [next eligible job is offered when no contract is active](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityStreetInteractions.cs#L234-L283). An [explicit interaction at the story marker](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityStreetInteractions.cs#L735-L741) accepts the commission through the [career contract path](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L416-L448). | Reading the briefing or visiting the marker is not acceptance. Accepting on a fresh career must create one active HIST-01 assignment, not replace an active job or create a second one on repeat. |
+| Offload field evidence | An active job with buffered observations can [offload at an eligible point](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityStreetInteractions.cs#L686-L708). The [offload protects the batch before clearing the field buffer](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityFactionHazards.cs#L291-L339). | An empty or failed offload must not consume observations or mark a batch protected. A successful offload is a custody receipt, not QC approval, payment, or a story unlock. |
+| Review and deliver at the office | A [later office action uses the protected observations](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityStreetInteractions.cs#L686-L708), and [settlement follows accepted delivery](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityContractDelivery.cs#L395-L421). | Check that a protected but incomplete batch remains eligible for rework without a reward or the HIST-02 unlock. Only accepted delivery can trigger either. |
+
+Interface labels, marker positions, interaction radii and controls remain port choices under D-08. This reference does not certify a playable port flow.
+
 ### Story acceptance versus training acceptance
 
 The original image contract lists twenty required facades (facade_01–facade_20), at least 90% unique area coverage on its declared support with 2 m cells, at least 80% valid images, all required features present, privacy redaction and valid gsa_bundle_v1 format. Partial delivery is disabled. Its base reward is 400 Coords, 100 XP and 2 reputation; due/expiry are 21,600/27,000 seconds with late penalties. These are source reference values, not new universal balance values. Any changes to target count, product, thresholds, format or progression require an explicit adaptation record; map coordinates and presentation may differ.
