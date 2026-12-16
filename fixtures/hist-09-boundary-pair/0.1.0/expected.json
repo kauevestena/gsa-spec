@@ -1,0 +1,71 @@
+{
+  "suite": "hist-09-boundary-pair/0.1.0",
+  "results": {
+    "newer-retake-not-last-in-upload": {
+      "station_ticks": [
+        12,
+        10
+      ],
+      "mean_enu_m": [11.2, 21.6, 3],
+      "repeat_3d_m": 0.008,
+      "horizontal_offset_m": 2,
+      "resolved": true,
+      "displaced": true
+    },
+    "one-station-twice-is-not-a-pair": {
+      "station_ticks": [
+        3,
+        null
+      ],
+      "mean_enu_m": null,
+      "repeat_3d_m": null,
+      "horizontal_offset_m": null,
+      "resolved": false,
+      "displaced": false
+    },
+    "vertical-only-shift-is-not-horizontal-displacement": {
+      "station_ticks": [
+        2,
+        3
+      ],
+      "mean_enu_m": [0, 0, 2.5],
+      "repeat_3d_m": 0,
+      "horizontal_offset_m": 0,
+      "resolved": true,
+      "displaced": false
+    },
+    "horizontal-offset-does-not-rescue-a-bad-repeat": {
+      "station_ticks": [
+        2,
+        3
+      ],
+      "mean_enu_m": [1.2, 1.6, 0],
+      "repeat_3d_m": 0.1,
+      "horizontal_offset_m": 2,
+      "resolved": false,
+      "displaced": false
+    },
+    "inclusive-repeat-and-offset-limits": {
+      "station_ticks": [
+        2,
+        3
+      ],
+      "mean_enu_m": [1.5, 0, 0.04],
+      "repeat_3d_m": 0.08,
+      "horizontal_offset_m": 1.5,
+      "resolved": true,
+      "displaced": true
+    },
+    "stable-below-displacement-limit": {
+      "station_ticks": [
+        2,
+        3
+      ],
+      "mean_enu_m": [1.499, 0, 0],
+      "repeat_3d_m": 0,
+      "horizontal_offset_m": 1.499,
+      "resolved": true,
+      "displaced": false
+    }
+  }
+}
