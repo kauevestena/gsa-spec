@@ -102,6 +102,8 @@ Exercise a failed unadjusted pass, recovery using published controls, and reeval
 
 Use the original [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/missions/HIST-04.json), [City Hall contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/hist-04-signs.json), and [Old Center feature locations](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/regions/old-center.json).
 
+The City Hall briefing names the scooter survey corridor **Commerce Avenue** ([English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L644-L648)), **Avenida do Comércio** ([Português](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L644-L648)). Use those names for the HIST-04 briefing. Keep **Commerce Street / Rua do Comércio** as the name in the HIST-01 facade briefing; this distinction in dialogue does not rename internal area IDs or prescribe the ports’ geography.
+
 | Requirement | Adapter acceptance |
 | --- | --- |
 | Entry | Offer HIST-04 after committed HIST-03 delivery. Acquisition requires an owned campaign scooter or declared equivalent. Unlocking purchase and owning the scooter are separate steps. |
