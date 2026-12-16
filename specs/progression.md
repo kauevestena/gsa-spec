@@ -192,6 +192,7 @@ The Cement Cartel can pursue Elias during the field upload. Calm City removes th
 This briefing does not determine the adaptation's route, survey thresholds or acceptance profile. It does not certify playable HIST-10 in either port.
 
 The [original Port worksite Office replay](hist-10-works-delivery-conformance.md) keeps each side’s coverage, protected field upload, and underlying cloud quality separate.
+The [original field-transfer timing replay](hist-10-field-transfer-conformance.md) separately records what starts, interrupts, and completes the countdown before storage is asked to commit.
 
 ## HIST-11 · The Great Survey — finale handoff
 
