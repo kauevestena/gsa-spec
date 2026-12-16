@@ -191,6 +191,8 @@ The Cement Cartel can pursue Elias during the field upload. Calm City removes th
 
 This briefing does not determine the adaptation's route, survey thresholds or acceptance profile. It does not certify playable HIST-10 in either port.
 
+The [original Port worksite Office replay](hist-10-works-delivery-conformance.md) keeps each side’s coverage, protected field upload, and underlying cloud quality separate.
+
 ## HIST-11 · The Great Survey — finale handoff
 
 City Hall commissions Elias to survey the contracted road network for a citywide pavement profile. Arnaldo leads the proposal and delivery beats. The commission is about the contracted roads, not mapping every part of São Datum. See the original [title](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1226-L1227), [contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L367-L369), [campaign script](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L267-L268) and [survey scope](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md#L41-L43).
