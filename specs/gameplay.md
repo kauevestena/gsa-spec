@@ -24,6 +24,21 @@ The **Zero Stone of São Datum** (*Marco Zero de São Datum*) is the origin pill
 
 The original Geopédia uses the pair to distinguish position references from height references. These stories are optional context: reading them does not replace a contract's independent checks. See the original [English text](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L470-L492), [Portuguese text](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L470-L492) and [Geopédia catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Presentation/GeopediaAndMvpLocalizationCatalog.cs#L72-L73).
 
+### Survey landmark names in the other regions
+
+The [original landmark catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Activities/MvpCollectiblesCoordinator.cs#L66-L76) also names six sites outside Old Center. Preserve these names and regions:
+
+| Region | English name | Portuguese name |
+| --- | --- | --- |
+| Port | Customs Wharf Pillar | Pilar da Alfândega do Porto |
+| Port | Harbor Breakwater Mark | Marco do Quebra-Mar Portuário |
+| Waterfront | Waterfront Tide Gauge Reference | Referência do Marégrafo da Orla |
+| Waterfront | Promenade Geodetic Obelisk | Obelisco Geodésico do Calçadão |
+| Serra | Serra Triangulation Beacon | Farol de Triangulação da Serra |
+| Serra | Viaduct Control Monolith | Monólito de Controle do Viaduto |
+
+These are catalog names, not new historical accounts or a requirement to place the landmarks or make them visitable. They do not define coordinates, an occupation or reward rule, or control and check points for any survey contract. See the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L302-L318) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L302-L318) names.
+
 ## Main loop: mobile mapping
 
 Accept a contract, plan coverage and platform, mount/calibrate sensors, drive or walk acquisition routes, download immutable observations, process the product, review QC and recollect if required, then deliver and earn Coords or equipment/region access. Driving, planning and measurement quality are the main challenges. Arcade and Technical provide different assistance, not different science. See [MMS requirements](mms.md) for the primary playable slice.
