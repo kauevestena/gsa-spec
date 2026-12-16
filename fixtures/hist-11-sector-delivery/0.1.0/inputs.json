@@ -1,0 +1,112 @@
+{
+  "suite": "hist-11-sector-delivery/0.1.0",
+  "sector_order": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront", "final_sector_serra"],
+  "cases": [
+    {
+      "id": "four-sectors-reviewed",
+      "protected_batches": [
+        {"id": "A", "sector_id": "final_sector_old_center", "lidar_slice_count": 1},
+        {"id": "B", "sector_id": "final_sector_port", "lidar_slice_count": 1},
+        {"id": "C", "sector_id": "final_sector_waterfront", "lidar_slice_count": 1},
+        {"id": "D", "sector_id": "final_sector_serra", "lidar_slice_count": 1}
+      ],
+      "quality": [
+        {"id": "final_sector_old_center", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_port", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_waterfront", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_serra", "cloud_pass": true, "pavement_pass": true}
+      ]
+    },
+    {
+      "id": "same-four-batches-but-one-sector-absent",
+      "protected_batches": [
+        {"id": "A", "sector_id": "final_sector_old_center", "lidar_slice_count": 1},
+        {"id": "B", "sector_id": "final_sector_port", "lidar_slice_count": 1},
+        {"id": "C", "sector_id": "final_sector_waterfront", "lidar_slice_count": 1},
+        {"id": "D", "sector_id": "final_sector_old_center", "lidar_slice_count": 1}
+      ],
+      "quality": [
+        {"id": "final_sector_old_center", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_port", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_waterfront", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_serra", "cloud_pass": true, "pavement_pass": true}
+      ]
+    },
+    {
+      "id": "capture-not-yet-protected",
+      "pending_sector_ids": ["final_sector_serra"],
+      "protected_batches": [
+        {"id": "A", "sector_id": "final_sector_old_center", "lidar_slice_count": 1},
+        {"id": "B", "sector_id": "final_sector_port", "lidar_slice_count": 1},
+        {"id": "C", "sector_id": "final_sector_waterfront", "lidar_slice_count": 1},
+        {"id": "D", "sector_id": "final_sector_serra", "lidar_slice_count": 0}
+      ],
+      "quality": [
+        {"id": "final_sector_old_center", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_port", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_waterfront", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_serra", "cloud_pass": true, "pavement_pass": true}
+      ]
+    },
+    {
+      "id": "cloud-alone-does-not-pass",
+      "protected_batches": [
+        {"id": "A", "sector_id": "final_sector_old_center", "lidar_slice_count": 1},
+        {"id": "B", "sector_id": "final_sector_port", "lidar_slice_count": 1},
+        {"id": "C", "sector_id": "final_sector_waterfront", "lidar_slice_count": 1},
+        {"id": "D", "sector_id": "final_sector_serra", "lidar_slice_count": 1}
+      ],
+      "quality": [
+        {"id": "final_sector_old_center", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_port", "cloud_pass": true, "pavement_pass": false},
+        {"id": "final_sector_waterfront", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_serra", "cloud_pass": true, "pavement_pass": true}
+      ]
+    },
+    {
+      "id": "pavement-alone-does-not-pass",
+      "protected_batches": [
+        {"id": "A", "sector_id": "final_sector_old_center", "lidar_slice_count": 1},
+        {"id": "B", "sector_id": "final_sector_port", "lidar_slice_count": 1},
+        {"id": "C", "sector_id": "final_sector_waterfront", "lidar_slice_count": 1},
+        {"id": "D", "sector_id": "final_sector_serra", "lidar_slice_count": 1}
+      ],
+      "quality": [
+        {"id": "final_sector_old_center", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_port", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_waterfront", "cloud_pass": false, "pavement_pass": true},
+        {"id": "final_sector_serra", "cloud_pass": true, "pavement_pass": true}
+      ]
+    },
+    {
+      "id": "wrong-tag-cannot-fill-missing-sector",
+      "protected_batches": [
+        {"id": "A", "sector_id": "final_sector_old_center", "lidar_slice_count": 1},
+        {"id": "B", "sector_id": "final_sector_port", "lidar_slice_count": 1},
+        {"id": "C", "sector_id": "final_sector_waterfront", "lidar_slice_count": 1},
+        {"id": "D", "sector_id": "unlisted", "lidar_slice_count": 1}
+      ],
+      "quality": [
+        {"id": "final_sector_old_center", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_port", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_waterfront", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_serra", "cloud_pass": true, "pavement_pass": true}
+      ]
+    },
+    {
+      "id": "reverse-upload-order-same-result",
+      "protected_batches": [
+        {"id": "D", "sector_id": "final_sector_serra", "lidar_slice_count": 1},
+        {"id": "C", "sector_id": "final_sector_waterfront", "lidar_slice_count": 1},
+        {"id": "B", "sector_id": "final_sector_port", "lidar_slice_count": 1},
+        {"id": "A", "sector_id": "final_sector_old_center", "lidar_slice_count": 1}
+      ],
+      "quality": [
+        {"id": "final_sector_serra", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_waterfront", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_port", "cloud_pass": true, "pavement_pass": true},
+        {"id": "final_sector_old_center", "cloud_pass": true, "pavement_pass": true}
+      ]
+    }
+  ]
+}
