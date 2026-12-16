@@ -1,0 +1,12 @@
+{
+  "suite": "hist-11-sector-delivery/0.1.0",
+  "reviews": {
+    "four-sectors-reviewed": {"passed": true, "uploaded_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront", "final_sector_serra"], "passed_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront", "final_sector_serra"]},
+    "same-four-batches-but-one-sector-absent": {"passed": false, "uploaded_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront"], "passed_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront"]},
+    "capture-not-yet-protected": {"passed": false, "uploaded_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront"], "passed_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront"]},
+    "cloud-alone-does-not-pass": {"passed": false, "uploaded_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront", "final_sector_serra"], "passed_ids": ["final_sector_old_center", "final_sector_waterfront", "final_sector_serra"]},
+    "pavement-alone-does-not-pass": {"passed": false, "uploaded_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront", "final_sector_serra"], "passed_ids": ["final_sector_old_center", "final_sector_port", "final_sector_serra"]},
+    "wrong-tag-cannot-fill-missing-sector": {"passed": false, "uploaded_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront"], "passed_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront"]},
+    "reverse-upload-order-same-result": {"passed": true, "uploaded_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront", "final_sector_serra"], "passed_ids": ["final_sector_old_center", "final_sector_port", "final_sector_waterfront", "final_sector_serra"]}
+  }
+}
