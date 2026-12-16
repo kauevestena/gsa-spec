@@ -7,3 +7,5 @@ The original Ghost Construction survey uses a [100 m square in the São Datum ma
 - The [lane test](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/World/PortWorksSurvey.cs#L54-L62) checks height and the expanded rectangle, then distance to its nearest side line. The 3 m driving half-width is distinct from the capture strip; only the range solver’s consistency check adds its [original 0.1 m tolerance](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/World/PortWorksSurvey.cs#L84-L91).
 
 The [fixtures](../fixtures/hist-10-works-geometry/0.1.0/inputs.json) use projected East/North/Up metres in the original map frame. [Expected triples](../fixtures/hist-10-works-geometry/0.1.0/expected.json) are zero-based nearest station, zero-based pad or null, and lane membership. No physical ranges, profile, engine-specific route, pursuit, or Office delivery is inferred from eligibility.
+
+The [range-only replay](hist-10-works-range-reference.md) uses this station order to recover a pose from observations without access to capture truth.
