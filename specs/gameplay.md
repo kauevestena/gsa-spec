@@ -18,6 +18,12 @@ In the [original authored campaign cues](https://github.com/kauevestena/gsa/blob
 
 These cues can inform campaign dialogue. They do not require recorded voice, a physical character appearance, a new interface, or a mission gate.
 
+### Old Center survey landmarks
+
+The **Zero Stone of São Datum** (*Marco Zero de São Datum*) is the origin pillar for local control traverses past the sidewalks and facades of Old Center. The **Old Commerce Clock Bench** (*Referência do Relógio do Comércio*) is a brass height reference from the city's early railway surveys that connects that leveling to drainage on Commerce Street.
+
+The original Geopédia uses the pair to distinguish position references from height references. These stories are optional context: reading them does not replace a contract's independent checks. See the original [English text](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L470-L492), [Portuguese text](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L470-L492) and [Geopédia catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Presentation/GeopediaAndMvpLocalizationCatalog.cs#L72-L73).
+
 ## Main loop: mobile mapping
 
 Accept a contract, plan coverage and platform, mount/calibrate sensors, drive or walk acquisition routes, download immutable observations, process the product, review QC and recollect if required, then deliver and earn Coords or equipment/region access. Driving, planning and measurement quality are the main challenges. Arcade and Technical provide different assistance, not different science. See [MMS requirements](mms.md) for the primary playable slice.
