@@ -1,0 +1,11 @@
+# HIST-10 · Original Port field transfer
+
+Ghost Construction requires a protected field transfer before the [Office delivery](hist-10-works-delivery-conformance.md). This fixture preserves the timing and interruption behavior of the [original start/update methods](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityPortWorksSurvey.cs#L29-L82) and the [original timing and speed constants](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/World/PortWorksSurvey.cs#L17-L19). It does not choose a port’s pad locations, route, or worksite geometry.
+
+- Start at a resolved field pad with pending LiDAR returns, an eligible MMS mode and absolute speed no higher than **0.5 m/s**. The start state after advancing the contract clock must be accepted, collecting or in rework. Another start while the timer is active does not reset it.
+- Remain at the **same** pad and continue to satisfy the speed, vehicle mode and pending-data conditions for **4 seconds**. Each step checks these conditions and the active job snapshot before counting time. The expiry instant itself is allowed; an update strictly after expiry interrupts the transfer. An interruption clears the attempt and a fresh start needs the full duration again.
+- A timer reaching the original one-microsecond tolerance **requests** one commit for the saved pad, then clears the timer. It does not itself claim that data was durably protected or qualified for Office review.
+
+[Inputs](../fixtures/hist-10-field-transfer/0.1.0/inputs.json) supply the resolved pad index (zero or one, or null when outside), signed speed, whether the mode is at least the original Kombi mode, pending count and contract state. Each action merges with the fixture defaults independently. `dt_s` is simulation time applied by a tick; `now_s` and `expires_s` are contract-clock inputs, not derived from simulation time. The `begin` actions model the normal field-pad caller; location and the result of advancing the clock are supplied, not recomputed here.
+
+Read [expected events](../fixtures/hist-10-field-transfer/0.1.0/expected.json) after running the oracle. No pursuit, live save or transfer persistence, payout, calibration, Office acceptance, or campaign progress is simulated.
