@@ -98,6 +98,8 @@ Use the original [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde6
 
 Exercise a failed unadjusted pass, recovery using published controls, and reevaluation using the same withheld check pairs. A common translation of both endpoints leaves a relative measurement unchanged. Include a differential error that exceeds 0.20 m so the fixture distinguishes a biased absolute position from a failed relative survey. The final site, reference geometry and native client evidence remain open.
 
+The University also posts [optional sidewalk-network commissions](proc-calcadas-offers.md), distinct from HIST-03 progression.
+
 ## HIST-04 · Avenue Traffic Signs — adaptation handoff (proposed)
 
 Use the original [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/missions/HIST-04.json), [City Hall contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/hist-04-signs.json), and [Old Center feature locations](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/regions/old-center.json).
