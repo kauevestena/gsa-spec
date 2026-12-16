@@ -179,6 +179,8 @@ Fieldwork can draw a pursuit in the normal route. Calm City removes the pursuit,
 
 This handoff records the briefing and narrative consequence. It does not choose an acceptance profile, station or route geometry, or certify either port as playable.
 
+The [original per-mark Office replay](hist-09-boundary-pair-conformance.md) demonstrates two-station repeatability and horizontal discrepancy without editing the published record.
+
 ## HIST-10 · Ghost Construction — briefing handoff
 
 At the start of Act 3, City Hall commissions Elias to document the perimeter of a clandestine worksite with LiDAR. Dona Clara leads the proposal and delivery beats; City Hall is the client. See the original [mission title](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1220-L1221), [contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L366-L369), [authored speaker](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L265-L266) and [beat assignments](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L291-L299).

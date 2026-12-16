@@ -1,0 +1,106 @@
+{
+  "suite": "hist-09-boundary-pair/0.1.0",
+  "cases": [
+    {
+      "id": "newer-retake-not-last-in-upload",
+      "published_enu_m": [10, 20, 3],
+      "occupations": [
+        {
+          "station": "A",
+          "tick": 12,
+          "point_enu_m": [11.2, 21.6, 3.004]
+        },
+        {
+          "station": "B",
+          "tick": 10,
+          "point_enu_m": [11.2, 21.6, 2.996]
+        },
+        {
+          "station": "A",
+          "tick": 7,
+          "point_enu_m": [10.0, 20.0, 3.004]
+        }
+      ]
+    },
+    {
+      "id": "one-station-twice-is-not-a-pair",
+      "published_enu_m": [0, 0, 0],
+      "occupations": [
+        {
+          "station": "A",
+          "tick": 2,
+          "point_enu_m": [2, 0, 0]
+        },
+        {
+          "station": "A",
+          "tick": 3,
+          "point_enu_m": [2, 0, 0]
+        }
+      ]
+    },
+    {
+      "id": "vertical-only-shift-is-not-horizontal-displacement",
+      "published_enu_m": [0, 0, 0],
+      "occupations": [
+        {
+          "station": "A",
+          "tick": 2,
+          "point_enu_m": [0, 0, 2.5]
+        },
+        {
+          "station": "B",
+          "tick": 3,
+          "point_enu_m": [0, 0, 2.5]
+        }
+      ]
+    },
+    {
+      "id": "horizontal-offset-does-not-rescue-a-bad-repeat",
+      "published_enu_m": [0, 0, 0],
+      "occupations": [
+        {
+          "station": "A",
+          "tick": 2,
+          "point_enu_m": [1.2, 1.6, 0.05]
+        },
+        {
+          "station": "B",
+          "tick": 3,
+          "point_enu_m": [1.2, 1.6, -0.05]
+        }
+      ]
+    },
+    {
+      "id": "inclusive-repeat-and-offset-limits",
+      "published_enu_m": [0, 0, 0],
+      "occupations": [
+        {
+          "station": "A",
+          "tick": 2,
+          "point_enu_m": [1.5, 0, 0]
+        },
+        {
+          "station": "B",
+          "tick": 3,
+          "point_enu_m": [1.5, 0, 0.08]
+        }
+      ]
+    },
+    {
+      "id": "stable-below-displacement-limit",
+      "published_enu_m": [0, 0, 0],
+      "occupations": [
+        {
+          "station": "A",
+          "tick": 2,
+          "point_enu_m": [1.499, 0, 0]
+        },
+        {
+          "station": "B",
+          "tick": 3,
+          "point_enu_m": [1.499, 0, 0]
+        }
+      ]
+    }
+  ]
+}
