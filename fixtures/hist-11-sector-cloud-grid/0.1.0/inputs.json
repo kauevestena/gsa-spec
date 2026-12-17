@@ -1,0 +1,17 @@
+{
+  "footprint_enu_m": [120, -87.25, 184, -84.75],
+  "cell_m": 2,
+  "min_density_per_m2": 20,
+  "min_coverage": 0.9,
+  "edge_samples_enu_m": [
+    [120, -87.25, 20], [122, -85.25, 20], [184, -84.75, 20],
+    [184, -87.25, 20], [120, -84.75, 20], [121.999, -85.251, 20],
+    [184.001, -84.75, 20], [120, -87.251, 20]
+  ],
+  "cases": [
+    {"id": "exact_mean_and_minimum_cell_coverage", "default_counts_south_north": [80, 20], "count_overrides_east_north_count": [[0,1,0],[1,1,0],[2,1,0],[3,1,0],[4,1,0],[5,1,0],[31,0,200]]},
+    {"id": "mean_pass_coverage_fail", "default_counts_south_north": [80, 20], "count_overrides_east_north_count": [[0,1,0],[1,1,0],[2,1,0],[3,1,0],[4,1,0],[5,1,0],[6,1,0],[31,0,220]]},
+    {"id": "coverage_pass_mean_fail", "default_counts_south_north": [80, 20], "count_overrides_east_north_count": [[0,0,0],[1,0,0],[2,0,0],[3,0,0],[4,0,0],[5,0,0],[31,0,559]]},
+    {"id": "all_at_target", "default_counts_south_north": [80, 20], "count_overrides_east_north_count": []}
+  ]
+}
