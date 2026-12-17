@@ -1,0 +1,11 @@
+# HIST-11 · Original finale Office summary
+
+The [Great Survey Office review](hist-11-sector-delivery-conformance.md) keeps four prepared sector reports in manifest order. This [original roll-up](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Quality/FinalCityPavementQuality.cs#L45-L70) does not average the measurements or recompute acceptance from the displayed summary.
+
+- Read each sector's cloud metrics before its pavement metrics and keep metric groups in order of first appearance. For each metric, a row that did not pass takes precedence over a passed row. Within that status group use the **lowest** lidar coverage, mean point density or pavement coverage, or the **largest** error for an RMSE metric. The nullable comparison puts a missing numeric value first within the same status group. Exact ties keep the earlier sector row, not an average or an arbitrary result.
+- Keep each distinct failure or recollection reason in order of first occurrence, then consider the upload and report-format failure reasons in that order. A repeated reason across sectors appears once; retain every sector's recollection area in report order. The summary appends the upload and format metrics after the scientific metric groups. The inputs already carry cloud then pavement reason and area lists; this fixture models the selected scientific rows and ordered guidance, not the two administrative metric values.
+- The original result is still the conjunction of all four sector verdicts, each requiring a protected sector upload and both quality reports. A local recollection area does not by itself say the entire sector failed.
+
+The [fixture](../fixtures/hist-11-sector-report-rollup/0.1.0/inputs.json) isolates prepared rows in the original manifest order, opposing limits, ties and a missing result, and checks [expectations](../fixtures/hist-11-sector-report-rollup/0.1.0/expected.json) independently of input report arrival order. The fixture uses compact sector labels for the traces, not new in-game identifiers. No field observations, mission start, thresholds or payouts change.
+
+Run `python -m unittest discover -s tests -p test_finale_sector_report_rollup.py`.
