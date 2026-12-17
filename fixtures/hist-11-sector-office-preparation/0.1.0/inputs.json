@@ -1,0 +1,44 @@
+{
+  "suite": "hist-11-sector-office-preparation/0.1.0",
+  "protected_batches": [
+    {"id":"old-protected","sector":"final_sector_old_center","slices":[
+      {"id":"old-calibrated","rack_needs_calibration":false,"frame_id":"old-frame","samples":[
+        {"id":"first-metre","position_enu_m":[500560,7400596,100.06],"synthetic_rain":false},
+        {"id":"north-edge","position_enu_m":[500560.999,7400597.25,100.07875],"synthetic_rain":false},
+        {"id":"next-metre","position_enu_m":[500561,7400596,100.459],"synthetic_rain":false},
+        {"id":"above-band","position_enu_m":[500562,7400596,100.461],"synthetic_rain":false},
+        {"id":"below-band","position_enu_m":[500562,7400596,99.659],"synthetic_rain":false},
+        {"id":"rain-near-road","position_enu_m":[500563,7400596,100.06],"synthetic_rain":true},
+        {"id":"inside-final-bin","position_enu_m":[500623.999,7400594.75,100.04125],"synthetic_rain":false},
+        {"id":"east-boundary","position_enu_m":[500624,7400596,100.06],"synthetic_rain":false},
+        {"id":"before-start","position_enu_m":[500559.9,7400596,100.06],"synthetic_rain":false},
+        {"id":"outside-width","position_enu_m":[500562,7400597.251,100.078765],"synthetic_rain":false}
+      ]},
+      {"id":"old-uncalibrated","rack_needs_calibration":true,"frame_id":"old-bad-frame","samples":[
+        {"id":"uncalibrated-perfect-height","position_enu_m":[500564,7400596,100.06],"synthetic_rain":false}
+      ]},
+      {"id":"old-camera-only","rack_needs_calibration":false,"frame_id":"old-frame-without-returns","samples":[]}
+    ]},
+    {"id":"port-uncalibrated","sector":"final_sector_port","slices":[
+      {"id":"port-uncalibrated-slice","rack_needs_calibration":true,"frame_id":"port-bad-frame","samples":[
+        {"id":"port-perfect-height","position_enu_m":[500560,7401556,100.06],"synthetic_rain":false}
+      ]}
+    ]},
+    {"id":"waterfront-empty","sector":"final_sector_waterfront","slices":[]},
+    {"id":"serra-protected","sector":"final_sector_serra","slices":[
+      {"id":"serra-calibrated","rack_needs_calibration":false,"frame_id":"serra-frame","samples":[
+        {"id":"serra-centre","position_enu_m":[501568,7401608,133.048],"synthetic_rain":false},
+        {"id":"serra-north-edge","position_enu_m":[501568,7401609.25,133.482],"synthetic_rain":false},
+        {"id":"serra-across-crown","position_enu_m":[501568,7401606.75,133.412],"synthetic_rain":false},
+        {"id":"serra-flat-height","position_enu_m":[501568,7401608,131.704],"synthetic_rain":false}
+      ]}
+    ]}
+  ],
+  "pending_batches": [
+    {"id":"waterfront-in-vehicle","sector":"final_sector_waterfront","slices":[
+      {"id":"pending-slice","rack_needs_calibration":false,"frame_id":"pending-camera","samples":[
+        {"id":"pending-good","position_enu_m":[501576,7400716,100.06],"synthetic_rain":false}
+      ]}
+    ]}
+  ]
+}
