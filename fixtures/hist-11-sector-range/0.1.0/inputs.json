@@ -1,0 +1,14 @@
+{
+  "suite": "hist-11-sector-range/0.1.0",
+  "cases": [
+    {"id":"old-center-lower-clamp","sector":"final_sector_old_center","drive_offset_enu_m":[-2,0,0],"heading_rad":0.2,"tick":11,"time_s":1.25},
+    {"id":"old-center-half-to-zero","sector":"final_sector_old_center","drive_offset_enu_m":[4,0,0],"heading_rad":-0.3,"tick":25,"time_s":2},
+    {"id":"port-just-below-half","sector":"final_sector_port","drive_offset_enu_m":[11.999,0.2,0],"heading_rad":0.15,"tick":47,"time_s":3.25},
+    {"id":"port-half-to-two","sector":"final_sector_port","drive_offset_enu_m":[12,-0.3,0],"heading_rad":2.8,"tick":52,"time_s":3.5},
+    {"id":"waterfront-lane-tolerance","sector":"final_sector_waterfront","drive_offset_enu_m":[28,0.885,0],"heading_rad":-0.4,"tick":91,"time_s":7.5},
+    {"id":"waterfront-outside-lane","sector":"final_sector_waterfront","drive_offset_enu_m":[28,0.915,0],"heading_rad":-0.4,"tick":91,"time_s":7.5},
+    {"id":"serra-sloped","sector":"final_sector_serra","drive_offset_enu_m":[63,-0.4,0.2],"heading_rad":1.17,"tick":123,"time_s":11},
+    {"id":"serra-upper-clamp","sector":"final_sector_serra","drive_offset_enu_m":[66,0,0],"heading_rad":0.07,"tick":131,"time_s":12},
+    {"id":"serra-outside-drive-height","sector":"final_sector_serra","drive_offset_enu_m":[60,0,1.08],"heading_rad":0.1,"tick":145,"time_s":13}
+  ]
+}
