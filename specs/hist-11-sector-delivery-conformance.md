@@ -9,3 +9,5 @@ The [inputs](../fixtures/hist-11-sector-delivery/0.1.0/inputs.json) supply prepa
 This reference does not generate or verify physical observations, choose thresholds or geometry for a port, authenticate tags at capture, perform settlement or unlock the finale. The original [end-to-end smoke](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityFinalPavementSurveySmoke.cs#L92-L140) separately checks the wrong-sector upload, reloading protected evidence, and actual settlement.
 
 The [original corridor geometry reference](hist-11-sector-geometry-reference.md) gives the four drive lanes, check patch heights and three-dimensional pad boundaries separately from this prepared acceptance review.
+
+The [field selection reference](hist-11-sector-field-reference.md) describes how the original van chooses a lane and validates its matching upload pad before this review.

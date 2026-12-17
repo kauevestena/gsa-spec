@@ -1,0 +1,19 @@
+{
+  "suite": "hist-11-sector-field/0.1.0",
+  "collect": {
+    "first-sector-at-one":"final_sector_old_center", "reverse-at-one":"final_sector_old_center",
+    "speed-too-low":null, "matching-buffer":"final_sector_old_center", "crossed-to-next-sector":null,
+    "first-slice-even-with-no-returns":null, "empty-after-offload":"final_sector_port",
+    "wrong-vehicle":null, "not-owned":null, "disabled-van":null, "no-active-contract":null,
+    "at-expiry":"final_sector_old_center", "after-expiry":null, "outside-driving-lane":null,
+    "serra-uses-local-height":"final_sector_serra", "serra-flat-height-refused":null, "wrong-product":null
+  },
+  "offload": {
+    "matched-stop":"final_sector_old_center", "matched-reverse-stop":"final_sector_old_center",
+    "too-fast-in-reverse":null, "wrong-sector-pad":null,
+    "matching-three-dimensional-edge":"final_sector_port", "outside-three-dimensional-edge":null,
+    "wrong-vehicle":null, "no-uploadable-data":null, "lacks-first-sector":null,
+    "rework-at-expiry":"final_sector_old_center", "after-expiry":null, "already-processing":null,
+    "only-photos-without-sector":null
+  }
+}
