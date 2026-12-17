@@ -1,0 +1,81 @@
+{
+  "suite": "hist-11-sector-pavement-fit/0.1.0",
+  "results": [
+    {
+      "id": "noisy_tilted_plane",
+      "observation": {
+        "elevation_m": 12,
+        "grade_fraction": 0.04,
+        "crossfall_fraction": -0.02,
+        "fit_vertical_rmse_m": 0.005,
+        "rut_depth_mm": 3.25,
+        "simulated_iri_m_per_km": 1.5,
+        "lidar_count": 16
+      }
+    },
+    {
+      "id": "origin_shift_preserves_fit",
+      "observation": {
+        "elevation_m": 862,
+        "grade_fraction": 0.04,
+        "crossfall_fraction": -0.02,
+        "fit_vertical_rmse_m": 0.005,
+        "rut_depth_mm": 3.25,
+        "simulated_iri_m_per_km": 1.5,
+        "lidar_count": 16
+      }
+    },
+    {
+      "id": "noise_floor_is_inclusive",
+      "observation": {
+        "elevation_m": 12,
+        "grade_fraction": 0.04,
+        "crossfall_fraction": -0.02,
+        "fit_vertical_rmse_m": 0.004,
+        "rut_depth_mm": 3.25,
+        "simulated_iri_m_per_km": 1.2,
+        "lidar_count": 16
+      }
+    },
+    {
+      "id": "perfect_plane_below_noise_floor",
+      "observation": {
+        "elevation_m": 12,
+        "grade_fraction": 0.04,
+        "crossfall_fraction": -0.02,
+        "fit_vertical_rmse_m": 0,
+        "rut_depth_mm": 3.25,
+        "simulated_iri_m_per_km": 1.2,
+        "lidar_count": 16
+      }
+    },
+    {
+      "id": "fifteen_points",
+      "observation": {
+        "elevation_m": 12,
+        "grade_fraction": 0.04,
+        "crossfall_fraction": -0.02,
+        "fit_vertical_rmse_m": 0,
+        "rut_depth_mm": 3.25,
+        "simulated_iri_m_per_km": 1.2,
+        "lidar_count": 15
+      }
+    },
+    {
+      "id": "fourteen_points",
+      "observation": null
+    },
+    {
+      "id": "collinear",
+      "observation": null
+    },
+    {
+      "id": "nonzero_determinant_below_cutoff",
+      "observation": null
+    },
+    {
+      "id": "explicit_gap_is_not_infilled",
+      "observation": null
+    }
+  ]
+}

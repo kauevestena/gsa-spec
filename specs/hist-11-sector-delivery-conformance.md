@@ -13,3 +13,5 @@ The [original corridor geometry reference](hist-11-sector-geometry-reference.md)
 The [field selection reference](hist-11-sector-field-reference.md) describes how the original van chooses a lane and validates its matching upload pad before this review.
 
 The [Office input-preparation reference](hist-11-sector-office-preparation.md) explains which uploaded slices, points and camera frames reach the quality evaluators.
+
+The [pavement station fit](hist-11-sector-pavement-fit.md) gives the original centred plane, sample and gap rules, and simulated roughness calculation before sector-wide pavement QC.
