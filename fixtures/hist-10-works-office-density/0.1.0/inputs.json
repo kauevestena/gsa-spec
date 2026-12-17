@@ -1,0 +1,16 @@
+{
+  "suite": "hist-10-works-office-density/0.1.0",
+  "repeated_group": {"first_id": 100, "count": 19, "first_time_s": 10, "enu_m": [500220.5, 7401359, 99.575]},
+  "samples": [
+    {"id": 1, "time_s": 1, "enu_m": [500220.25, 7401359, 99.575], "return_number": 1},
+    {"id": 2, "time_s": 1, "enu_m": [500220.250000001, 7401359, 99.575], "return_number": 1},
+    {"id": 2, "time_s": 2, "enu_m": [500225, 7401359, 99.575], "return_number": 1},
+    {"id": 1, "time_s": 1, "enu_m": [500220.25, 7401359, 99.575], "return_number": 2},
+    {"id": 3, "time_s": 2, "enu_m": [500222, 7401358, 99.575], "return_number": 1},
+    {"id": 4, "time_s": 3, "enu_m": [500320, 7401361, 99.575], "return_number": 1},
+    {"id": 5, "time_s": 4, "enu_m": [500220, 7401462, 99.575], "return_number": 1},
+    {"id": 6, "time_s": 5, "enu_m": [500270, 7401410, 99.575], "return_number": 1},
+    {"id": 7, "time_s": 1, "enu_m": [500220.25, 7401359, 99.575], "return_number": 2},
+    {"id": 8, "time_s": 5, "enu_m": [500320.5, 7401361, 99.575], "return_number": 1}
+  ]
+}
