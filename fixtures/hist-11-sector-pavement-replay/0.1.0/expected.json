@@ -1,0 +1,24 @@
+{
+  "suite": "hist-11-sector-pavement-replay/0.1.0",
+  "noisy_observation": {
+    "section_id": "final_sector_old_center_strip_0_st_005",
+    "chainage_m": 5.5,
+    "elevation_m": 100.06,
+    "crossfall_fraction": 0.015,
+    "rut_depth_mm": 2.124,
+    "simulated_iri_m_per_km": 1.5,
+    "lidar_count": 16
+  },
+  "results": [
+    {
+      "id": "sixty_one_with_recollection", "passes": true, "covered": 61, "coverage": 0.953125,
+      "gaps": {"7": "pavement.gap.lens_obstructed", "18": "pavement.gap.occluded", "40": "pavement.gap.insufficient_samples"},
+      "failure_keys": ["cq.failure.pavement_section_sparse_or_missing"]
+    },
+    {
+      "id": "sixty_is_not_enough", "passes": false, "covered": 60, "coverage": 0.9375,
+      "gaps": {"7": "pavement.gap.lens_obstructed", "18": "pavement.gap.occluded", "40": "pavement.gap.insufficient_samples", "55": "pavement.gap.insufficient_samples"},
+      "failure_keys": ["cq.failure.pavement_coverage", "cq.failure.pavement_section_sparse_or_missing"]
+    }
+  ]
+}

@@ -9,3 +9,5 @@ Compute each RMSE independently over covered sections only: **0.020 m** elevatio
 The [fixture](../fixtures/hist-11-sector-pavement-qc/0.1.0/inputs.json) expands one default 64-section prepared input with exclusions, substitutions and ordered appended observations for tie checks. Numeric section keys expand to exact IDs `s000` through `s063`; strings are used as-is. Errors are measured minus reference in the four units above, not sensor inputs. [Expected results](../fixtures/hist-11-sector-pavement-qc/0.1.0/expected.json) validate thresholds, covered-only denominators and reference-order recollection. This is downstream of the [station fit](hist-11-sector-pavement-fit.md), not cloud QC, live mission completion or settlement.
 
 Run `python -m unittest discover -s tests -p test_finale_sector_pavement_qc.py`.
+
+A [composed prepared replay](hist-11-sector-pavement-replay.md) checks that unsupported bins remain missing through this verdict.
