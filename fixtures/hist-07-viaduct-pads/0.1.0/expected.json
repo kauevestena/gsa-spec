@@ -1,0 +1,16 @@
+{
+  "suite": "hist-07-viaduct-pads/0.1.0",
+  "eligible_pad": {
+    "west_center": "west",
+    "east_center": "east",
+    "west_north_edge": "west",
+    "east_south_outside": null,
+    "east_upper_edge": "east",
+    "east_upper_outside": null,
+    "west_inside_in_3d": "west",
+    "west_outside_in_3d": null,
+    "east_outside_lane_still_pad": "east",
+    "east_in_lane_not_pad": null,
+    "midspan": null
+  }
+}

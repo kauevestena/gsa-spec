@@ -1,0 +1,20 @@
+{
+  "suite": "hist-07-viaduct-pads/0.1.0",
+  "pad_centers_enu_m": {
+    "west": [500620, 7401200, 100],
+    "east": [500740, 7401200, 100]
+  },
+  "cases": {
+    "west_center": [500620, 7401200, 100],
+    "east_center": [500740, 7401200, 100],
+    "west_north_edge": [500620, 7401208, 100],
+    "east_south_outside": [500740, 7401191.99, 100],
+    "east_upper_edge": [500740, 7401200, 108],
+    "east_upper_outside": [500740, 7401200, 108.01],
+    "west_inside_in_3d": [500623, 7401203, 105.9],
+    "west_outside_in_3d": [500623, 7401204, 107],
+    "east_outside_lane_still_pad": [500746, 7401200, 100],
+    "east_in_lane_not_pad": [500731.9, 7401200, 100],
+    "midspan": [500680, 7401200, 100]
+  }
+}
