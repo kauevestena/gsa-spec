@@ -1,0 +1,86 @@
+{
+  "suite": "hist-11-sector-strip-support/0.1.0",
+  "results": [
+    {
+      "id": "edges_and_wider_fit_are_separate",
+      "section_chainage_m": 2.5,
+      "lidar_count": 3,
+      "usable_camera_count": 1,
+      "support_count": 4,
+      "gap_reason": null,
+      "rut_mm": 4
+    },
+    {
+      "id": "four_joint_samples",
+      "section_chainage_m": 2.5,
+      "lidar_count": 2,
+      "usable_camera_count": 2,
+      "support_count": 4,
+      "gap_reason": null,
+      "rut_mm": 4
+    },
+    {
+      "id": "a_camera_is_required",
+      "section_chainage_m": 2.5,
+      "lidar_count": 4,
+      "usable_camera_count": 0,
+      "support_count": 4,
+      "gap_reason": "pavement.gap.insufficient_samples",
+      "rut_mm": null
+    },
+    {
+      "id": "lidar_is_required",
+      "section_chainage_m": 2.5,
+      "lidar_count": 0,
+      "usable_camera_count": 4,
+      "support_count": 4,
+      "gap_reason": "pavement.gap.insufficient_samples",
+      "rut_mm": null
+    },
+    {
+      "id": "three_samples_are_not_enough",
+      "section_chainage_m": 2.5,
+      "lidar_count": 2,
+      "usable_camera_count": 1,
+      "support_count": 3,
+      "gap_reason": "pavement.gap.insufficient_samples",
+      "rut_mm": null
+    },
+    {
+      "id": "obstruction_precedes_occlusion",
+      "section_chainage_m": 2.5,
+      "lidar_count": 3,
+      "usable_camera_count": 0,
+      "support_count": 3,
+      "gap_reason": "pavement.gap.lens_obstructed",
+      "rut_mm": null
+    },
+    {
+      "id": "genuine_occlusion_gap",
+      "section_chainage_m": 2.5,
+      "lidar_count": 3,
+      "usable_camera_count": 0,
+      "support_count": 3,
+      "gap_reason": "pavement.gap.occluded",
+      "rut_mm": null
+    },
+    {
+      "id": "bad_frames_do_not_poison_supported_bin",
+      "section_chainage_m": 2.5,
+      "lidar_count": 3,
+      "usable_camera_count": 1,
+      "support_count": 4,
+      "gap_reason": null,
+      "rut_mm": 6
+    },
+    {
+      "id": "original_reason_uses_unpadded_threshold",
+      "section_chainage_m": 2.5,
+      "lidar_count": 1,
+      "usable_camera_count": 1,
+      "support_count": 2,
+      "gap_reason": "pavement.gap.lens_obstructed",
+      "rut_mm": null
+    }
+  ]
+}

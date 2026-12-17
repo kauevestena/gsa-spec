@@ -1,0 +1,320 @@
+{
+  "suite": "hist-11-sector-strip-support/0.1.0",
+  "station_index": 2,
+  "cases": [
+    {
+      "id": "edges_and_wider_fit_are_separate",
+      "lidar": [
+        {
+          "chainage_m": 2.0,
+          "offset_m": 0,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.2,
+          "offset_m": -0.125001,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.4,
+          "offset_m": 0.125001,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.7,
+          "offset_m": 0.1250011,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 3.0,
+          "offset_m": 0,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.8,
+          "offset_m": 0,
+          "synthetic_rain": true
+        }
+      ],
+      "camera": [
+        {
+          "chainage_m": 2.0,
+          "strip_index": 0,
+          "lens_obstruction": 0.2,
+          "occluded": false,
+          "rut_mm": 4
+        },
+        {
+          "chainage_m": 3.0,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 99
+        },
+        {
+          "chainage_m": 2.5,
+          "strip_index": 1,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 90
+        }
+      ]
+    },
+    {
+      "id": "four_joint_samples",
+      "lidar": [
+        {
+          "chainage_m": 2.0,
+          "offset_m": 0,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.2,
+          "offset_m": -0.125001,
+          "synthetic_rain": false
+        }
+      ],
+      "camera": [
+        {
+          "chainage_m": 2.1,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 2
+        },
+        {
+          "chainage_m": 2.8,
+          "strip_index": 0,
+          "lens_obstruction": 0.200000001,
+          "occluded": false,
+          "rut_mm": 6
+        }
+      ]
+    },
+    {
+      "id": "a_camera_is_required",
+      "lidar": [
+        {
+          "chainage_m": 2.0,
+          "offset_m": 0,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.2,
+          "offset_m": -0.125001,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.4,
+          "offset_m": 0.125001,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.5,
+          "offset_m": 0,
+          "synthetic_rain": false
+        }
+      ],
+      "camera": [
+        {
+          "chainage_m": 2.2,
+          "strip_index": 1,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 4
+        }
+      ]
+    },
+    {
+      "id": "lidar_is_required",
+      "lidar": [
+        {
+          "chainage_m": 2.2,
+          "offset_m": 0.5,
+          "synthetic_rain": false
+        }
+      ],
+      "camera": [
+        {
+          "chainage_m": 2.1,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 4
+        },
+        {
+          "chainage_m": 2.2,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 4
+        },
+        {
+          "chainage_m": 2.3,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 4
+        },
+        {
+          "chainage_m": 2.4,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 4
+        }
+      ]
+    },
+    {
+      "id": "three_samples_are_not_enough",
+      "lidar": [
+        {
+          "chainage_m": 2.0,
+          "offset_m": 0,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.2,
+          "offset_m": -0.125001,
+          "synthetic_rain": false
+        }
+      ],
+      "camera": [
+        {
+          "chainage_m": 2.4,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 4
+        }
+      ]
+    },
+    {
+      "id": "obstruction_precedes_occlusion",
+      "lidar": [
+        {
+          "chainage_m": 2.0,
+          "offset_m": 0,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.2,
+          "offset_m": -0.125001,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.4,
+          "offset_m": 0.125001,
+          "synthetic_rain": false
+        }
+      ],
+      "camera": [
+        {
+          "chainage_m": 2.1,
+          "strip_index": 0,
+          "lens_obstruction": 0.200000002,
+          "occluded": false,
+          "rut_mm": 4
+        },
+        {
+          "chainage_m": 2.2,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": true,
+          "rut_mm": 4
+        }
+      ]
+    },
+    {
+      "id": "genuine_occlusion_gap",
+      "lidar": [
+        {
+          "chainage_m": 2.0,
+          "offset_m": 0,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.2,
+          "offset_m": -0.125001,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.4,
+          "offset_m": 0.125001,
+          "synthetic_rain": false
+        }
+      ],
+      "camera": [
+        {
+          "chainage_m": 2.2,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": true,
+          "rut_mm": 4
+        }
+      ]
+    },
+    {
+      "id": "bad_frames_do_not_poison_supported_bin",
+      "lidar": [
+        {
+          "chainage_m": 2.0,
+          "offset_m": 0,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.2,
+          "offset_m": -0.125001,
+          "synthetic_rain": false
+        },
+        {
+          "chainage_m": 2.4,
+          "offset_m": 0.125001,
+          "synthetic_rain": false
+        }
+      ],
+      "camera": [
+        {
+          "chainage_m": 2.2,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": true,
+          "rut_mm": 99
+        },
+        {
+          "chainage_m": 2.4,
+          "strip_index": 0,
+          "lens_obstruction": 0.6,
+          "occluded": false,
+          "rut_mm": 99
+        },
+        {
+          "chainage_m": 2.7,
+          "strip_index": 0,
+          "lens_obstruction": 0,
+          "occluded": false,
+          "rut_mm": 6
+        }
+      ]
+    },
+    {
+      "id": "original_reason_uses_unpadded_threshold",
+      "lidar": [
+        {
+          "chainage_m": 2.0,
+          "offset_m": 0,
+          "synthetic_rain": false
+        }
+      ],
+      "camera": [
+        {
+          "chainage_m": 2.2,
+          "strip_index": 0,
+          "lens_obstruction": 0.2000000005,
+          "occluded": false,
+          "rut_mm": 4
+        }
+      ]
+    }
+  ]
+}
