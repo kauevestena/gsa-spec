@@ -1,0 +1,31 @@
+{
+  "suite": "hist-11-sector-cloud-planes/0.1.0",
+  "checkpoint_ids": {
+    "final_sector_old_center": ["cp_final_old_01", "cp_final_old_02"],
+    "final_sector_port": ["cp_final_port_01", "cp_final_port_02"],
+    "final_sector_waterfront": ["cp_final_waterfront_01", "cp_final_waterfront_02"],
+    "final_sector_serra": ["cp_final_serra_01", "cp_final_serra_02"]
+  },
+  "results": [
+    {
+      "id": "serra_perpendicular_not_vertical",
+      "passes": true, "samples": [2, 1], "rmse_m": [0, 0.04998043069069355],
+      "max_abs_m": [0, 0.04998043069069355], "recollect": {}
+    },
+    {
+      "id": "serra_fixed_checkpoint_height_not_local_surface",
+      "passes": false, "samples": [1, 1], "rmse_m": [0.3367361023031717, 0.039968676831237],
+      "max_abs_m": [0.3367361023031717, 0.039968676831237], "recollect": {"cp_final_serra_01": "cq.failure.plane_rmse_exceeded"}
+    },
+    {
+      "id": "old_center_missing_east_patch",
+      "passes": false, "samples": [2, 0], "rmse_m": [0.04999437594904081, null],
+      "max_abs_m": [0.04999437594904081, 0], "recollect": {"cp_final_old_02": "cq.failure.plane_no_samples"}
+    },
+    {
+      "id": "old_center_inclusive_limit_and_independent_failure",
+      "passes": false, "samples": [1, 1], "rmse_m": [0.05, 0.05002437257461024],
+      "max_abs_m": [0.05, 0.05002437257461024], "recollect": {"cp_final_old_02": "cq.failure.plane_rmse_exceeded"}
+    }
+  ]
+}
