@@ -1,0 +1,232 @@
+{
+  "suite": "hist-11-sector-range/0.1.0",
+  "cases": {
+    "old-center-lower-clamp": {
+      "observation": {
+        "station": 0,
+        "corridor": "final_sector_old_center",
+        "front": {
+          "origin": 3.858316770180185,
+          "east": 6.37358814466775,
+          "north": 4.162006730802568,
+          "up": 5.837795201033882
+        },
+        "rear": {
+          "origin": 4.8566225867932316,
+          "east": 7.8659568082261115,
+          "north": 4.599429111150203,
+          "up": 6.541555838595419
+        }
+      },
+      "solve": {
+        "position_enu_m": [
+          500557.99859305646,
+          7400596.000120293,
+          100.00009910318299
+        ],
+        "heading_rad": 0.2013660396951373,
+        "time_s": 1.25
+      }
+    },
+    "old-center-half-to-zero": {
+      "observation": {
+        "station": 0,
+        "corridor": "final_sector_old_center",
+        "front": {
+          "origin": 6.257330147165624,
+          "east": 4.126194456138531,
+          "north": 5.964282820219113,
+          "up": 7.638699132711987
+        },
+        "rear": {
+          "origin": 4.828826008764517,
+          "east": 3.667925717853918,
+          "north": 5.188287280226411,
+          "up": 6.520474661594745
+        }
+      },
+      "solve": {
+        "position_enu_m": [
+          500563.9995363395,
+          7400596.000633331,
+          100.00033918380966
+        ],
+        "heading_rad": -0.2989721712638723,
+        "time_s": 2.0
+      }
+    },
+    "port-just-below-half": {
+      "observation": {
+        "station": 1,
+        "corridor": "final_sector_port",
+        "front": {
+          "origin": 5.93296714219911,
+          "east": 3.592308834101174,
+          "north": 6.330865775573344,
+          "up": 7.375426377843077
+        },
+        "rear": {
+          "origin": 4.92931318580523,
+          "east": 3.823969203833542,
+          "north": 5.0493809003919585,
+          "up": 6.595785247168566
+        }
+      },
+      "solve": {
+        "position_enu_m": [
+          500551.99817527266,
+          7401556.199930307,
+          99.9998081445261
+        ],
+        "heading_rad": 0.1523523980153734,
+        "time_s": 3.25
+      }
+    },
+    "port-half-to-two": {
+      "observation": {
+        "station": 2,
+        "corridor": "final_sector_port",
+        "front": {
+          "origin": 6.119615000095653,
+          "east": 9.564971305502773,
+          "north": 6.077657802990258,
+          "up": 7.527002716427327
+        },
+        "rear": {
+          "origin": 5.457378453375607,
+          "east": 8.468909337650157,
+          "north": 4.599364543903458,
+          "up": 6.998569093299152
+        }
+      },
+      "solve": {
+        "position_enu_m": [
+          500552.001347868,
+          7401555.699322739,
+          99.9998080053736
+        ],
+        "heading_rad": 2.802174289932728,
+        "time_s": 3.5
+      }
+    },
+    "waterfront-lane-tolerance": {
+      "observation": {
+        "station": 4,
+        "corridor": "final_sector_waterfront",
+        "front": {
+          "origin": 4.60753730083025,
+          "east": 7.956192932121669,
+          "north": 5.4717799715970665,
+          "up": 6.358489368082169
+        },
+        "rear": {
+          "origin": 5.418444552630879,
+          "east": 9.126038575383252,
+          "north": 6.897230872933877,
+          "up": 6.968152306223547
+        }
+      },
+      "solve": {
+        "position_enu_m": [
+          501588.000209706,
+          7400716.885632514,
+          100.00021298385843
+        ],
+        "heading_rad": -0.39922111277680206,
+        "time_s": 7.5
+      }
+    },
+    "waterfront-outside-lane": {
+      "observation": {
+        "station": 4,
+        "corridor": "final_sector_waterfront",
+        "front": {
+          "origin": 4.586573789442927,
+          "east": 7.944076330332557,
+          "north": 5.495789844172763,
+          "up": 6.343316721593008
+        },
+        "rear": {
+          "origin": 5.4040981123881835,
+          "east": 9.117524832897786,
+          "north": 6.918996549072109,
+          "up": 6.957001627075914
+        }
+      },
+      "solve": null
+    },
+    "serra-sloped": {
+      "observation": {
+        "station": 8,
+        "corridor": "final_sector_serra",
+        "front": {
+          "origin": 3.539901819094535,
+          "east": 5.832159953712352,
+          "north": 4.198992695215655,
+          "up": 5.510040566485921
+        },
+        "rear": {
+          "origin": 5.112030143950521,
+          "east": 7.255105741248664,
+          "north": 2.979183857341332,
+          "up": 6.629542181149859
+        }
+      },
+      "solve": {
+        "position_enu_m": [
+          501583.00081925245,
+          7401607.600109179,
+          133.5480237815951
+        ],
+        "heading_rad": 1.1675299756170403,
+        "time_s": 11.0
+      }
+    },
+    "serra-upper-clamp": {
+      "observation": {
+        "station": 8,
+        "corridor": "final_sector_serra",
+        "front": {
+          "origin": 4.685247284057092,
+          "east": 3.947816180970174,
+          "north": 4.777427025411211,
+          "up": 6.379506717780875
+        },
+        "rear": {
+          "origin": 4.054418065357157,
+          "east": 4.777126473663461,
+          "north": 3.9458065854878175,
+          "up": 5.932666812842666
+        }
+      },
+      "solve": {
+        "position_enu_m": [
+          501585.9989786261,
+          7401608.000110218,
+          133.43195040544018
+        ],
+        "heading_rad": 0.07175812627806617,
+        "time_s": 12.0
+      }
+    },
+    "serra-outside-drive-height": {
+      "observation": {
+        "station": 8,
+        "corridor": "final_sector_serra",
+        "front": {
+          "origin": 4.9420687676012305,
+          "east": 8.126705874533913,
+          "north": 5.065239466378807,
+          "up": 5.989614014121452
+        },
+        "rear": {
+          "origin": 6.194247175006653,
+          "east": 9.63194794872797,
+          "north": 6.095238374172129,
+          "up": 7.058887052883663
+        }
+      },
+      "solve": null
+    }
+  }
+}
