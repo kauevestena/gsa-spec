@@ -21,3 +21,5 @@ The [per-sector pavement quality review](hist-11-sector-pavement-qc.md) applies 
 The [original cloud footprint and density](hist-11-sector-cloud-grid.md) keeps useful cell coverage and mean density separate after sample selection.
 
 The [composed cloud replay](hist-11-sector-cloud-replay.md) combines exact sample identity, footprint metrics and the two independent patches without mission settlement.
+
+The [Office summary roll-up](hist-11-sector-report-rollup.md) selects each worst prepared row without averaging across sectors and keeps the recollection areas associated with the separate reports.
