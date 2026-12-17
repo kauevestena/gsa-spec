@@ -1,0 +1,6 @@
+{
+  "all_components_pass": [3200, 3200, 64, 20, true, true, [[100, 0, true], [100, 0, true]], true, []],
+  "density_cannot_replace_biased_check": [3200, 3200, 64, 20, true, true, [[100, 0, true], [100, 0.06, false]], false, ["cq.failure.plane_rmse_exceeded"]],
+  "repeated_points_cannot_fill_cells": [3200, 3060, 57, 19.125, false, false, [[100, 0, true], [100, 0, true]], false, ["cq.failure.lidar_coverage", "cq.failure.lidar_density", "cq.failure.lidar_mean_density"]],
+  "global_metrics_cannot_replace_empty_check": [3200, 3200, 62, 20, true, true, [[100, 0, true], [0, null, false]], false, ["cq.failure.lidar_density", "cq.failure.plane_no_samples"]]
+}

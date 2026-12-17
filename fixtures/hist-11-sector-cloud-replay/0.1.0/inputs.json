@@ -1,0 +1,16 @@
+{
+  "origin_enu_m": [120, -87.25, 20],
+  "ordinary_box_size_m": [64, 2.5],
+  "cell_side_m": 2,
+  "counts_by_south_then_north": [80, 20],
+  "target_density_per_m2": 20,
+  "min_cell_coverage": 0.9,
+  "check_chainages_m": [16, 48],
+  "check_rmse_m": 0.05,
+  "cases": [
+    {"id": "all_components_pass"},
+    {"id": "density_cannot_replace_biased_check", "up_offset_by_east_column": {"24": 0.06}},
+    {"id": "repeated_points_cannot_fill_cells", "omit_cells": [[0,1],[1,1],[2,1],[3,1],[4,1],[5,1],[6,1]], "append_id_duplicates": 70, "append_spatial_duplicates": 70},
+    {"id": "global_metrics_cannot_replace_empty_check", "omit_cells": [[24,0],[24,1]], "add_counts": [[0,0,100]]}
+  ]
+}
