@@ -1,0 +1,13 @@
+{
+  "suite": "hist-07-viaduct-surface/0.1.0",
+  "rays": {
+    "west-panel-before-deck": ["ViaductCheckPanel0",3.52,[0,0,-1]],
+    "panel-outside-quality-window": ["ViaductCheckPanel0",3.52,[0,0,-1]],
+    "deck-beyond-panel-edge": ["PortViaductDeck",3.60,[0,0,-1]],
+    "nearest-north-pier": ["PortViaductPier0_1",3.75,[0,-1,0]],
+    "pier-outside-limit": null,
+    "down-to-west-form-control": ["PortViaductControlV01",1.2,[0,0,1]],
+    "down-to-approach-not-paint": ["PortLidarDeck",2.425,[0,0,1]],
+    "up-outside-deck": null
+  }
+}

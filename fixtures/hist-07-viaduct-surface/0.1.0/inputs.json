@@ -1,0 +1,20 @@
+{
+  "suite": "hist-07-viaduct-surface/0.1.0",
+  "deck_center_enu_m": [500680, 7401200, 106.1],
+  "deck_dimensions_m": [100, 10, 1],
+  "piers": {"east_m": [500635, 500680, 500725], "north_m": [7401195.7, 7401204.3], "center_up_m": 102.6, "dimensions_m": [1.1, 1.1, 6]},
+  "check_panels": {"east_m": [500650, 500680, 500710], "north_m": 7401200, "bottom_up_m": [105.52, 105.48, 105.44], "top_up_m": 105.60, "width_m": 2},
+  "form_controls": {"top_enu_m": [[500622, 7401203, 100.8], [500680, 7401203, 101.0], [500738, 7401203, 101.2]], "bottom_up_m": 99.575, "width_m": 0.35},
+  "floor_center_enu_m": [500500, 7401500, 99.45],
+  "floor_dimensions_m": [1000, 1000, 0.25],
+  "rays": [
+    {"id":"west-panel-before-deck", "origin_enu_m":[500650,7401200,102], "direction":[0,0,1], "limit_m":20},
+    {"id":"panel-outside-quality-window", "origin_enu_m":[500650,7401200.9,102], "direction":[0,0,1], "limit_m":20},
+    {"id":"deck-beyond-panel-edge", "origin_enu_m":[500650,7401201.1,102], "direction":[0,0,1], "limit_m":20},
+    {"id":"nearest-north-pier", "origin_enu_m":[500635,7401200,103], "direction":[0,1,0], "limit_m":20},
+    {"id":"pier-outside-limit", "origin_enu_m":[500635,7401200,103], "direction":[0,1,0], "limit_m":3.74},
+    {"id":"down-to-west-form-control", "origin_enu_m":[500622,7401203,102], "direction":[0,0,-1], "limit_m":20},
+    {"id":"down-to-approach-not-paint", "origin_enu_m":[500620,7401200,102], "direction":[0,0,-1], "limit_m":20},
+    {"id":"up-outside-deck", "origin_enu_m":[500629.9,7401200,102], "direction":[0,0,1], "limit_m":20}
+  ]
+}
