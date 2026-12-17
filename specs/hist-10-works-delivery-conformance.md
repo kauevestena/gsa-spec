@@ -8,4 +8,6 @@ The [inputs](../fixtures/hist-10-works-delivery/0.1.0/inputs.json) use prepared 
 
 The [original scientific sample query](hist-10-works-office-window-reference.md) specifies which scientific returns enter the cloud calculation before these delivery gates.
 
+The [original survey-cell calculation](hist-10-works-office-density-reference.md) supplies the covered and total cell counts for each side.
+
 This reference does not start HIST-10, award Coords, unlock a vehicle, or validate a playable port.
