@@ -1,0 +1,9 @@
+# HIST-07 · Pending LiDAR capacity
+
+This profile isolates the original city recorder's [pending slice decision](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityLidarCapture.cs#L58-L79) for Viaduct Inspection. It starts with an otherwise eligible, already measured slice. It does not alter field acquisition, the detector, [where to offload](hist-07-viaduct-field-pads.md), or which protected batches Office can review.
+
+- Empty viaduct slices do not enter the buffer or count as capacity rejections. The original recorder's exception for a pavement image is not part of this mission.
+- The original [limits and storage calculation](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Persistence/CityLidarSlice.cs#L12-L26) allow at most 48,000 pending returns and 160,000 pending plus protected returns; given 48,000 existing pending slices, reject another. Each pending started thousand consumes one virtual storage unit, so compare the ceilings before and after the append rather than charging one for each slice. For example, 999 → 1,000 consumes no additional unit; 1,000 → 1,001 consumes one.
+- Reject the whole new slice if a cap is exceeded, the available units are less than the additional charge, autonomy has run out, or Gimbalina has fled. This does not consume units or edit prior pending/protected samples. Increment the capacity rejection count once even if several limits fail. A zero-unit append still needs autonomy and Gimbalina.
+
+The [inputs](../fixtures/hist-07-viaduct-buffer/0.1.0/inputs.json) and [outcomes](../fixtures/hist-07-viaduct-buffer/0.1.0/expected.json) check the observable counter and charge transition, not how an adapter stores raw measurements. A slice accepted here is still pending, not protected evidence or an Office result.

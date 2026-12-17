@@ -1,0 +1,18 @@
+{
+  "suite": "hist-07-viaduct-buffer/0.1.0",
+  "columns": ["outcome", "pending_returns", "pending_slices", "units_taken", "capacity_rejection_increment"],
+  "cases": {
+    "first_return": ["append", 1, 1, 1, 0],
+    "finish_partial_unit": ["append", 1000, 6, 0, 0],
+    "start_next_unit": ["append", 1001, 6, 1, 0],
+    "next_unit_no_space": ["capacity", 1000, 5, 0, 1],
+    "exact_pending_cap": ["append", 48000, 49, 0, 0],
+    "whole_slice_would_exceed_pending_cap": ["capacity", 47999, 48, 0, 1],
+    "exact_contract_cap": ["append", 48000, 49, 0, 0],
+    "exceed_contract_cap_below_pending_cap": ["capacity", 15999, 20, 0, 1],
+    "slice_cap_at_one_return_per_slice": ["capacity", 48000, 48000, 0, 1],
+    "no_autonomy_with_space_in_current_unit": ["capacity", 999, 5, 0, 1],
+    "fled_with_space_in_current_unit": ["capacity", 999, 5, 0, 1],
+    "empty_slice": ["empty", 999, 5, 0, 0]
+  }
+}
