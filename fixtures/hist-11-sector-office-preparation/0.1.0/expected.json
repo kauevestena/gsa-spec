@@ -1,0 +1,23 @@
+{
+  "suite": "hist-11-sector-office-preparation/0.1.0",
+  "sectors": {
+    "final_sector_old_center": {
+      "uploaded":true,
+      "cloud_input_ids":["first-metre","north-edge","next-metre","inside-final-bin","east-boundary","before-start","outside-width"],
+      "frame_ids":["old-frame","old-frame-without-returns"],
+      "station_bins":[
+        {"chainage_m":0,"ids":["first-metre","north-edge"]},
+        {"chainage_m":1,"ids":["next-metre"]},
+        {"chainage_m":63,"ids":["inside-final-bin"]}
+      ]
+    },
+    "final_sector_port":{"uploaded":true,"cloud_input_ids":[],"frame_ids":[],"station_bins":[]},
+    "final_sector_waterfront":{"uploaded":false,"cloud_input_ids":[],"frame_ids":[],"station_bins":[]},
+    "final_sector_serra":{
+      "uploaded":true,
+      "cloud_input_ids":["serra-centre","serra-north-edge","serra-across-crown"],
+      "frame_ids":["serra-frame"],
+      "station_bins":[{"chainage_m":48,"ids":["serra-centre","serra-north-edge","serra-across-crown"]}]
+    }
+  }
+}

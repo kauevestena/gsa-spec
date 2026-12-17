@@ -11,3 +11,5 @@ This reference does not generate or verify physical observations, choose thresho
 The [original corridor geometry reference](hist-11-sector-geometry-reference.md) gives the four drive lanes, check patch heights and three-dimensional pad boundaries separately from this prepared acceptance review.
 
 The [field selection reference](hist-11-sector-field-reference.md) describes how the original van chooses a lane and validates its matching upload pad before this review.
+
+The [Office input-preparation reference](hist-11-sector-office-preparation.md) explains which uploaded slices, points and camera frames reach the quality evaluators.
