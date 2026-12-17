@@ -1,0 +1,9 @@
+{
+  "suite": "hist-11-sector-cloud-unique/0.1.0",
+  "results": [
+    {"id": "record_id_before_spatial_rejection", "raw_count": 7, "unique_count": 3, "retained": ["first", "fresh_id", "new_id_same_unused_key"]},
+    {"id": "space_grid_all_axes_signed_midpoints", "raw_count": 10, "unique_count": 6, "retained": ["origin", "positive_beyond_half", "negative_beyond_half", "tie_two", "different_north", "different_up"]},
+    {"id": "time_ns_and_return_number", "raw_count": 6, "unique_count": 4, "retained": ["zero_ns", "one_ns", "tie_two_ns", "second_return"]},
+    {"id": "ids_above_exact_double_integer_range", "raw_count": 3, "unique_count": 2, "retained": ["large_even_id", "large_odd_id"]}
+  ]
+}
