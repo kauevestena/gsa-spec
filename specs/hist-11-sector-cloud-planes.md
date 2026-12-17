@@ -7,3 +7,5 @@ Place each patch at chainage 16 or 48 m at the corridor centre and its authored 
 The [fixture](../fixtures/hist-11-sector-cloud-planes/0.1.0/inputs.json) takes unique points as `[checkpoint chainage, east offset, north offset, up offset]` in metres from the [authored geometry](hist-11-sector-range-reference.md). Expected results prove the inclusive edges, a point inside the local-surface band but outside the fixed check box, an acceptable perpendicular residual greater than 0.050 m if mistakenly treated as vertical, an empty check, and a near-limit failure on just one patch. JSON represents an empty patch's non-finite RMSE as null. This is not full cloud acceptance: density, cell coverage, deduplication, delivery or rewards are outside this fixture.
 
 Run `python -m unittest discover -s tests -p test_finale_sector_cloud_planes.py`.
+
+The [scientific sample identity rules](hist-11-sector-cloud-unique.md) explain the deduplication immediately before these check patches.

@@ -1,0 +1,39 @@
+{
+  "suite": "hist-11-sector-cloud-unique/0.1.0",
+  "cases": [
+    {"id": "record_id_before_spatial_rejection", "observations": [
+      null,
+      ["first", "20", 10, 500576, 7400596, 100.06, 1],
+      ["repeat_location", "21", 10, 500576, 7400596, 100.06, 1],
+      ["different_return_same_rejected_id", "21", 10, 500576.1, 7400596, 100.06, 1],
+      ["fresh_id", "22", 10, 500576.1, 7400596, 100.06, 1],
+      ["repeat_original_id", "20", 10, 500576.2, 7400596, 100.06, 1],
+      ["new_id_same_unused_key", "23", 10, 500576.2, 7400596, 100.06, 1]
+    ]},
+    {"id": "space_grid_all_axes_signed_midpoints", "observations": [
+      ["origin", "30", 2, 0, 0, 0, 1],
+      ["under_first_half", "31", 2, 0.0000049, 0, 0, 1],
+      ["positive_tie_zero", "32", 2, 0.000005, 0, 0, 1],
+      ["negative_tie_zero", "33", 2, -0.000005, 0, 0, 1],
+      ["positive_beyond_half", "34", 2, 0.00000501, 0, 0, 1],
+      ["negative_beyond_half", "35", 2, -0.00000501, 0, 0, 1],
+      ["tie_two", "36", 2, 0.000015, 0, 0, 1],
+      ["center_two", "37", 2, 0.00002, 0, 0, 1],
+      ["different_north", "38", 2, 0, 0.00001, 0, 1],
+      ["different_up", "39", 2, 0, 0, 0.00001, 1]
+    ]},
+    {"id": "time_ns_and_return_number", "observations": [
+      ["zero_ns", "40", 0, 500576, 7400596, 100.06, 1],
+      ["tie_zero_ns", "41", 0.0000000005, 500576, 7400596, 100.06, 1],
+      ["one_ns", "42", 0.00000000050001, 500576, 7400596, 100.06, 1],
+      ["tie_two_ns", "43", 0.0000000015, 500576, 7400596, 100.06, 1],
+      ["center_two_ns", "44", 0.000000002, 500576, 7400596, 100.06, 1],
+      ["second_return", "45", 0.000000002, 500576, 7400596, 100.06, 2]
+    ]},
+    {"id": "ids_above_exact_double_integer_range", "observations": [
+      ["large_even_id", "9007199254740992", 8, 500576, 7400596, 100.06, 1],
+      ["large_odd_id", "9007199254740993", 8, 500577, 7400596, 100.06, 1],
+      ["repeat_large_id", "9007199254740993", 8, 500578, 7400596, 100.06, 1]
+    ]}
+  ]
+}
