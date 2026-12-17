@@ -9,3 +9,5 @@ The cloud evaluator receives all points that pass this first filter and separate
 The [fixture](../fixtures/hist-11-sector-office-preparation/0.1.0/inputs.json) begins after range and mount reconstruction; sample points are already in the common ENU frame. [Expected outputs](../fixtures/hist-11-sector-office-preparation/0.1.0/expected.json) contain sample IDs before cloud QC, the camera frame IDs, and station-bin membership. The uncalibrated Port upload and still-pending Waterfront collection intentionally lead to different upload states but neither yields samples. The Serra probe distinguishes the sloping surface from the flat-start shortcut.
 
 Run: python -m unittest discover -s tests -p test_finale_sector_office_preparation.py. This reference does not sample, fit, scientifically approve, upload, or complete the campaign.
+
+For the subsequent cloud-only check, see the [independent reference patches](hist-11-sector-cloud-planes.md).

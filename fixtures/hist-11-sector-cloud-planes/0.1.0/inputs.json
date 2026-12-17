@@ -1,0 +1,28 @@
+{
+  "suite": "hist-11-sector-cloud-planes/0.1.0",
+  "cases": [
+    {
+      "id": "serra_perpendicular_not_vertical",
+      "sector": "final_sector_serra",
+      "points": [[16, 1, 1.25, 0.063], [16, -1, -1.25, -0.063],
+                 [16, 1.000001, 0, 0.3], [16, 0, 1.250001, 0.3],
+                 [48, 0, 0, 0.0500196]]
+    },
+    {
+      "id": "serra_fixed_checkpoint_height_not_local_surface",
+      "sector": "final_sector_serra",
+      "points": [[16, 1, 1.25, 0.4], [16, 1, 1.25, 0.400001],
+                 [48, 0, 0, 0.04]]
+    },
+    {
+      "id": "old_center_missing_east_patch",
+      "sector": "final_sector_old_center",
+      "points": [[16, 0, 0, 0.05], [16, 0, 0, -0.05], [48, 1.000001, 0, 0]]
+    },
+    {
+      "id": "old_center_inclusive_limit_and_independent_failure",
+      "sector": "final_sector_old_center",
+      "points": [[16, 0, 0, 0.05000562468362934], [48, 0, 0, -0.05003]]
+    }
+  ]
+}
