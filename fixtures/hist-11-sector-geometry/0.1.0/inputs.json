@@ -1,0 +1,25 @@
+{
+  "suite": "hist-11-sector-geometry/0.1.0",
+  "chainages_m": [16, 48],
+  "north_edge_offset_m": 1.25,
+  "sectors": [
+    {"id":"final_sector_old_center","start_east_m":500560,"north_m":7400596,"is_serra":false,"grade":0,"crossfall":0.015},
+    {"id":"final_sector_port","start_east_m":500540,"north_m":7401556,"is_serra":false,"grade":0,"crossfall":-0.018},
+    {"id":"final_sector_waterfront","start_east_m":501560,"north_m":7400716,"is_serra":false,"grade":0,"crossfall":0.020},
+    {"id":"final_sector_serra","start_east_m":501520,"north_m":7401608,"is_serra":true,"grade":0.028,"crossfall":0.028}
+  ],
+  "probes": [
+    {"kind":"lane","relative_to":"start","offset_enu_m":[-3,0,0]},
+    {"kind":"lane","relative_to":"start","offset_enu_m":[-3.001,0,0]},
+    {"kind":"lane","relative_to":"end","offset_enu_m":[3,0,0]},
+    {"kind":"lane","relative_to":"end","offset_enu_m":[3.001,0,0]},
+    {"kind":"lane","relative_to":"start","offset_enu_m":[0,0.849,1]},
+    {"kind":"lane","relative_to":"start","offset_enu_m":[0,0.851,0]},
+    {"kind":"lane","relative_to":"start","offset_enu_m":[0,0,1.001]},
+    {"kind":"lane","relative_to":"upload","offset_enu_m":[0,0,0]},
+    {"kind":"upload","relative_to":"upload","offset_enu_m":[3,0,4]},
+    {"kind":"upload","relative_to":"upload","offset_enu_m":[3,0,4.001]},
+    {"kind":"upload","relative_to":"upload","offset_enu_m":[0,0,5]},
+    {"kind":"upload","relative_to":"end","offset_enu_m":[0,0,0]}
+  ]
+}
