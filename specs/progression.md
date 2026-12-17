@@ -154,7 +154,7 @@ A composed review must not combine independently supplied metrics and tags from 
 
 ## HIST-07 · Viaduct Inspection — height-form handoff
 
-In the original [Act 2 catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md#L33-L47), a Kombi is the minimum platform for surveying 100 m under the Port viaduct deck. This handoff and its [synthetic height-form fixture](hist-07-height-conformance.md) cover the separate vertical-reference form, not the cloud geometry acceptance profile.
+In the original [Act 2 catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md#L33-L47), a Kombi is the minimum platform for surveying 100 m under the Port viaduct deck. The [underside cloud profile](hist-07-underside-cloud.md) is the original geometry check. This handoff and its [synthetic height-form fixture](hist-07-height-conformance.md) cover the separate vertical-reference form.
 
 | Requirement | Original-compatible handoff |
 | --- | --- |
