@@ -1,0 +1,195 @@
+{
+  "suite": "hist-10-works-office-window/0.1.0",
+  "samples": [
+    {
+      "id": "bright_center",
+      "enu_m": [
+        500270.0,
+        7401410.0,
+        99.575
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "low_corner",
+      "enu_m": [
+        500218.0,
+        7401358.0,
+        99.175
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "high_corner",
+      "enu_m": [
+        500322.0,
+        7401462.0,
+        99.97500000000001
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "east_minimum",
+      "enu_m": [
+        500218.0,
+        7401410.0,
+        99.575
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "outside_east_minimum",
+      "enu_m": [
+        500217.99999999994,
+        7401410.0,
+        99.575
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "east_maximum",
+      "enu_m": [
+        500322.0,
+        7401410.0,
+        99.575
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "outside_east_maximum",
+      "enu_m": [
+        500322.00000000006,
+        7401410.0,
+        99.575
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "north_minimum",
+      "enu_m": [
+        500270.0,
+        7401358.0,
+        99.575
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "outside_north_minimum",
+      "enu_m": [
+        500270.0,
+        7401357.999999999,
+        99.575
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "north_maximum",
+      "enu_m": [
+        500270.0,
+        7401462.0,
+        99.575
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "outside_north_maximum",
+      "enu_m": [
+        500270.0,
+        7401462.000000001,
+        99.575
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "up_minimum",
+      "enu_m": [
+        500270.0,
+        7401410.0,
+        99.175
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "outside_up_minimum",
+      "enu_m": [
+        500270.0,
+        7401410.0,
+        99.17499999999998
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "up_maximum",
+      "enu_m": [
+        500270.0,
+        7401410.0,
+        99.97500000000001
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "outside_up_maximum",
+      "enu_m": [
+        500270.0,
+        7401410.0,
+        99.97500000000002
+      ],
+      "intensity": 0.8,
+      "spurious_rain": false
+    },
+    {
+      "id": "one_binary32_step_below",
+      "enu_m": [
+        500270.0,
+        7401410.0,
+        99.575
+      ],
+      "intensity": 0.2199999839067459,
+      "spurious_rain": false
+    },
+    {
+      "id": "at_threshold",
+      "enu_m": [
+        500270.0,
+        7401410.0,
+        99.575
+      ],
+      "intensity": 0.22,
+      "spurious_rain": false
+    },
+    {
+      "id": "rain_at_threshold",
+      "enu_m": [
+        500270.0,
+        7401410.0,
+        99.575
+      ],
+      "intensity": 0.22,
+      "spurious_rain": true
+    },
+    {
+      "id": "dark_at_base",
+      "enu_m": [
+        500270.0,
+        7401410.0,
+        99.575
+      ],
+      "intensity": 0.08,
+      "spurious_rain": false
+    }
+  ]
+}

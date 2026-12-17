@@ -6,4 +6,6 @@ Cloud quality alone cannot pass delivery. The original review also requires at l
 
 The [inputs](../fixtures/hist-10-works-delivery/0.1.0/inputs.json) use prepared counts, already-evaluated cloud quality before the extra side gate, and an already-qualified upload count. They do not infer transfer eligibility from a tag or re-evaluate density, independent panels, physics, survey routes or a port-specific acceptance profile. Contradictory witness cases intentionally separate the original format, upload and quality predicates; they are not valid field data. Read [expectations](../fixtures/hist-10-works-delivery/0.1.0/expected.json) only after computing the review. Run `python -m unittest discover -s tests -p test_port_works_delivery.py`.
 
+The [original scientific sample query](hist-10-works-office-window-reference.md) specifies which scientific returns enter the cloud calculation before these delivery gates.
+
 This reference does not start HIST-10, award Coords, unlock a vehicle, or validate a playable port.
