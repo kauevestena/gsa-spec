@@ -1,0 +1,16 @@
+{
+  "suite": "hist-10-works-office-window/0.1.0",
+  "included_ids": [
+    "at_threshold",
+    "bright_center",
+    "east_maximum",
+    "east_minimum",
+    "high_corner",
+    "low_corner",
+    "north_maximum",
+    "north_minimum",
+    "rain_at_threshold",
+    "up_maximum",
+    "up_minimum"
+  ]
+}
