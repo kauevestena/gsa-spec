@@ -1,0 +1,161 @@
+{
+  "suite": "hist-07-viaduct-range/0.1.0",
+  "capture_cases": {
+    "west-pad-clamps": {
+      "observation": {
+        "corridor": "port_viaduct",
+        "station": 0,
+        "front_m": [
+          9.941118573833593,
+          13.725298967714702,
+          9.969487864884101,
+          10.715779964873711
+        ],
+        "rear_m": [
+          11.460394495974201,
+          15.288735802192244,
+          11.436263386902136,
+          12.138116079923956
+        ],
+        "stationary_portal": null
+      },
+      "solved": {
+        "position_enu_m": [
+          500620.002325395,
+          7401200.000405528,
+          100.00029239231736
+        ],
+        "heading_rad": 0.045745219062719916
+      }
+    },
+    "first-half-tie-even": {
+      "observation": {
+        "corridor": "port_viaduct",
+        "station": 0,
+        "front_m": [
+          6.283271488827345,
+          3.014649129397561,
+          7.773331517509918,
+          7.394769149854989
+        ],
+        "rear_m": [
+          4.9324589846790055,
+          2.5895293895871205,
+          6.550080042026859,
+          6.286780520204974
+        ],
+        "stationary_portal": null
+      },
+      "solved": {
+        "position_enu_m": [
+          500635.0009300253,
+          7401201.299986158,
+          100.10015200931096
+        ],
+        "heading_rad": 0.09741866344463604
+      }
+    },
+    "second-half-tie-even": {
+      "observation": {
+        "corridor": "port_viaduct",
+        "station": 2,
+        "front_m": [
+          6.2553826036746445,
+          9.431519094251124,
+          5.353995540972688,
+          6.836221712168555
+        ],
+        "rear_m": [
+          7.651633978037283,
+          10.985910365738105,
+          6.453165855076031,
+          8.13277232792923
+        ],
+        "stationary_portal": null
+      },
+      "solved": {
+        "position_enu_m": [
+          500645.00209594145,
+          7401199.099713939,
+          101.05008756352211
+        ],
+        "heading_rad": 0.26848302537128893
+      }
+    },
+    "upper-central-lane": {
+      "observation": {
+        "corridor": "port_viaduct",
+        "station": 6,
+        "front_m": [
+          6.756473131003966,
+          10.393489104910087,
+          8.663316221748746,
+          6.187557616947511
+        ],
+        "rear_m": [
+          5.432901743225335,
+          8.896904769339962,
+          7.708322703705249,
+          4.707492568249459
+        ],
+        "stationary_portal": null
+      },
+      "solved": {
+        "position_enu_m": [
+          500684.99917626707,
+          7401201.950820275,
+          102.9199996861469
+        ],
+        "heading_rad": -3.1209871339022817
+      }
+    },
+    "east-pad-clamps": {
+      "observation": {
+        "corridor": "port_viaduct",
+        "station": 10,
+        "front_m": [
+          9.943369091003277,
+          6.420813432393757,
+          9.966551738858602,
+          10.71788408554477
+        ],
+        "rear_m": [
+          11.458491567550707,
+          7.805001816898855,
+          11.438790361263937,
+          12.136310120451595
+        ],
+        "stationary_portal": null
+      },
+      "solved": {
+        "position_enu_m": [
+          500740.00141996174,
+          7401200.000344099,
+          100.00028470453752
+        ],
+        "heading_rad": 3.1038921718588677
+      }
+    }
+  },
+  "lane_pass": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+  ],
+  "rejection_reason": {
+    "outside-recovered-lane": "lane",
+    "forbidden-tunnel-stop": "portal",
+    "out-of-range-station": "station",
+    "zero-range": "range",
+    "collapsed-baseline": "baseline"
+  }
+}
