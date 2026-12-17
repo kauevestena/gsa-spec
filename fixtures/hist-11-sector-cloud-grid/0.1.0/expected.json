@@ -1,0 +1,11 @@
+{
+  "area_m2": 160,
+  "total_cells": 64,
+  "edge_sample_cells": [[0,0],[1,1],[31,1],[31,0],[0,1],[0,0],null,null],
+  "cases": {
+    "exact_mean_and_minimum_cell_coverage": [3200, 58, 20, true, true, ["0_1","1_1","2_1","3_1","4_1","5_1"]],
+    "mean_pass_coverage_fail": [3200, 57, 20, false, true, ["0_1","1_1","2_1","3_1","4_1","5_1","6_1"]],
+    "coverage_pass_mean_fail": [3199, 58, 19.99375, true, false, ["0_0","1_0","2_0","3_0","4_0","5_0"]],
+    "all_at_target": [3200, 64, 20, true, true, []]
+  }
+}

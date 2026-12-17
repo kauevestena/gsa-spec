@@ -17,3 +17,5 @@ The [Office input-preparation reference](hist-11-sector-office-preparation.md) e
 The [pavement station fit](hist-11-sector-pavement-fit.md) gives the original centred plane, sample and gap rules, and simulated roughness calculation before sector-wide pavement QC.
 
 The [per-sector pavement quality review](hist-11-sector-pavement-qc.md) applies the original coverage and independent RMSE gates to supported station observations.
+
+The [original cloud footprint and density](hist-11-sector-cloud-grid.md) keeps useful cell coverage and mean density separate after sample selection.
