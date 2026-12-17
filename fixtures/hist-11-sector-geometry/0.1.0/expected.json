@@ -1,0 +1,10 @@
+{
+  "suite": "hist-11-sector-geometry/0.1.0",
+  "sectors": {
+    "final_sector_old_center":{"end_east_m":500624,"upload_east_m":500633,"drive_up_m":[100,100,100],"check_up_m":[100.06,100.06],"north_edge_up_m":[100.07875,100.07875]},
+    "final_sector_port":{"end_east_m":500604,"upload_east_m":500613,"drive_up_m":[100,100,100],"check_up_m":[100.06,100.06],"north_edge_up_m":[100.0375,100.0375]},
+    "final_sector_waterfront":{"end_east_m":501624,"upload_east_m":501633,"drive_up_m":[100,100,100],"check_up_m":[100.06,100.06],"north_edge_up_m":[100.085,100.085]},
+    "final_sector_serra":{"end_east_m":501584,"upload_east_m":501593,"drive_up_m":[131.584,133.376,133.628],"check_up_m":[132.152,133.048],"north_edge_up_m":[132.187,133.083]}
+  },
+  "probe_matches_each_sector": [true,false,true,false,true,false,false,false,true,false,true,false]
+}
