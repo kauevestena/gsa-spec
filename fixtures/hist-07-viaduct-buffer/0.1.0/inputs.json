@@ -1,0 +1,18 @@
+{
+  "suite": "hist-07-viaduct-buffer/0.1.0",
+  "columns": ["pending_returns", "pending_slices", "protected_returns", "incoming_returns", "free_units", "remaining_autonomy_s", "gimbalina_fled"],
+  "cases": {
+    "first_return": [0, 0, 0, 1, 1, 10, false],
+    "finish_partial_unit": [999, 5, 0, 1, 0, 10, false],
+    "start_next_unit": [1000, 5, 0, 1, 1, 10, false],
+    "next_unit_no_space": [1000, 5, 0, 1, 0, 10, false],
+    "exact_pending_cap": [47999, 48, 0, 1, 0, 10, false],
+    "whole_slice_would_exceed_pending_cap": [47999, 48, 0, 2, 10, 10, false],
+    "exact_contract_cap": [47999, 48, 112000, 1, 0, 10, false],
+    "exceed_contract_cap_below_pending_cap": [15999, 20, 144000, 2, 10, 10, false],
+    "slice_cap_at_one_return_per_slice": [48000, 48000, 0, 1, 10, 10, false],
+    "no_autonomy_with_space_in_current_unit": [999, 5, 0, 1, 0, 0, false],
+    "fled_with_space_in_current_unit": [999, 5, 0, 1, 0, 10, true],
+    "empty_slice": [999, 5, 0, 0, 0, 10, false]
+  }
+}
