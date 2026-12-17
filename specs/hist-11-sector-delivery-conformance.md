@@ -19,3 +19,5 @@ The [pavement station fit](hist-11-sector-pavement-fit.md) gives the original ce
 The [per-sector pavement quality review](hist-11-sector-pavement-qc.md) applies the original coverage and independent RMSE gates to supported station observations.
 
 The [original cloud footprint and density](hist-11-sector-cloud-grid.md) keeps useful cell coverage and mean density separate after sample selection.
+
+The [composed cloud replay](hist-11-sector-cloud-replay.md) combines exact sample identity, footprint metrics and the two independent patches without mission settlement.
