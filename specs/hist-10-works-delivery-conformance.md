@@ -10,4 +10,6 @@ The [original scientific sample query](hist-10-works-office-window-reference.md)
 
 The [original survey-cell calculation](hist-10-works-office-density-reference.md) supplies the covered and total cell counts for each side.
 
+The [original height panel calculation](hist-10-works-office-panels-reference.md) supplies absolute and relative vertical quality separately.
+
 This reference does not start HIST-10, award Coords, unlock a vehicle, or validate a playable port.
