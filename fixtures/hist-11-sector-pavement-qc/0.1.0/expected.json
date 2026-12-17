@@ -1,0 +1,229 @@
+{
+  "suite": "hist-11-sector-pavement-qc/0.1.0",
+  "results": [
+    {
+      "id": "inclusive_thresholds",
+      "passes": true,
+      "covered": 64,
+      "coverage": 1.0,
+      "rmse": [
+        0.02,
+        0.005,
+        3,
+        0.5
+      ],
+      "failure_keys": [],
+      "recollect_sections": []
+    },
+    {
+      "id": "61_with_explicit_gaps",
+      "passes": true,
+      "covered": 61,
+      "coverage": 0.953125,
+      "rmse": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "failure_keys": [
+        "cq.failure.pavement_section_sparse_or_missing"
+      ],
+      "recollect_sections": [
+        2,
+        5,
+        47
+      ]
+    },
+    {
+      "id": "60_fails_coverage_even_with_zero_rmse",
+      "passes": false,
+      "covered": 60,
+      "coverage": 0.9375,
+      "rmse": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "failure_keys": [
+        "cq.failure.pavement_coverage",
+        "cq.failure.pavement_section_sparse_or_missing"
+      ],
+      "recollect_sections": [
+        2,
+        5,
+        47,
+        63
+      ]
+    },
+    {
+      "id": "no_covered_stations_no_false_zero",
+      "passes": false,
+      "covered": 0,
+      "coverage": 0.0,
+      "rmse": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "failure_keys": [
+        "cq.failure.pavement_coverage",
+        "cq.failure.pavement_cross_slope",
+        "cq.failure.pavement_elevation_rmse",
+        "cq.failure.pavement_iri_roughness",
+        "cq.failure.pavement_rut_depth",
+        "cq.failure.pavement_section_sparse_or_missing"
+      ],
+      "recollect_sections": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "duplicates_use_most_points_and_first_tie",
+      "passes": false,
+      "covered": 64,
+      "coverage": 1.0,
+      "rmse": [
+        0,
+        0.006,
+        0,
+        0
+      ],
+      "failure_keys": [
+        "cq.failure.pavement_cross_slope"
+      ],
+      "recollect_sections": []
+    },
+    {
+      "id": "elevation_alone_fails",
+      "passes": false,
+      "covered": 64,
+      "coverage": 1.0,
+      "rmse": [
+        0.0201,
+        0,
+        0,
+        0
+      ],
+      "failure_keys": [
+        "cq.failure.pavement_elevation_rmse"
+      ],
+      "recollect_sections": []
+    },
+    {
+      "id": "rut_alone_fails",
+      "passes": false,
+      "covered": 64,
+      "coverage": 1.0,
+      "rmse": [
+        0,
+        0,
+        3.01,
+        0
+      ],
+      "failure_keys": [
+        "cq.failure.pavement_rut_depth"
+      ],
+      "recollect_sections": []
+    },
+    {
+      "id": "roughness_alone_fails",
+      "passes": false,
+      "covered": 64,
+      "coverage": 1.0,
+      "rmse": [
+        0,
+        0,
+        0,
+        0.501
+      ],
+      "failure_keys": [
+        "cq.failure.pavement_iri_roughness"
+      ],
+      "recollect_sections": []
+    },
+    {
+      "id": "rmse_divides_only_by_covered",
+      "passes": true,
+      "covered": 63,
+      "coverage": 0.984375,
+      "rmse": [
+        0.019956524174887198,
+        0,
+        0,
+        0
+      ],
+      "failure_keys": [
+        "cq.failure.pavement_section_sparse_or_missing"
+      ],
+      "recollect_sections": [
+        63
+      ]
+    }
+  ]
+}
