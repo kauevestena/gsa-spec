@@ -1,0 +1,63 @@
+{
+  "suite": "hist-11-sector-field/0.1.0",
+  "defaults": {
+    "contract": "HIST-11",
+    "area": "sao_datum_final_corridors",
+    "product": "pavement_profile",
+    "state": "collecting",
+    "expires_s": 108000,
+    "now_s": 107999,
+    "mode": "van",
+    "owned": true,
+    "disabled": false,
+    "first_slice_corridor": null,
+    "pending_lidar_returns": 0,
+    "pending_photos": 0,
+    "pending_boundary_shots": 0
+  },
+  "positions_enu_m": {
+    "old-centre-lane": [500576, 7400596, 100],
+    "off-lane": [500576, 7400597, 100],
+    "port-lane": [500556, 7401556, 100],
+    "serra-lane": [501584, 7401608, 133.376],
+    "serra-flat-assumption": [501584, 7401608, 131.584],
+    "old-centre-pad": [500633, 7400596, 100],
+    "port-pad": [500613, 7401556, 100],
+    "port-pad-radius": [500616, 7401556, 104],
+    "port-above-pad-radius": [500616, 7401556, 104.001]
+  },
+  "collect": [
+    {"id":"first-sector-at-one","at":"old-centre-lane","speed_m_s":1},
+    {"id":"reverse-at-one","at":"old-centre-lane","speed_m_s":-1},
+    {"id":"speed-too-low","at":"old-centre-lane","speed_m_s":0.999},
+    {"id":"matching-buffer","at":"old-centre-lane","speed_m_s":2,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24},
+    {"id":"crossed-to-next-sector","at":"port-lane","speed_m_s":2,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24},
+    {"id":"first-slice-even-with-no-returns","at":"port-lane","speed_m_s":2,"first_slice_corridor":"final_sector_old_center"},
+    {"id":"empty-after-offload","at":"port-lane","speed_m_s":2},
+    {"id":"wrong-vehicle","at":"old-centre-lane","speed_m_s":2,"mode":"pickup"},
+    {"id":"not-owned","at":"old-centre-lane","speed_m_s":2,"owned":false},
+    {"id":"disabled-van","at":"old-centre-lane","speed_m_s":2,"disabled":true},
+    {"id":"no-active-contract","at":"old-centre-lane","speed_m_s":2,"state":"offered"},
+    {"id":"at-expiry","at":"old-centre-lane","speed_m_s":2,"now_s":108000},
+    {"id":"after-expiry","at":"old-centre-lane","speed_m_s":2,"now_s":108000.001},
+    {"id":"outside-driving-lane","at":"off-lane","speed_m_s":2},
+    {"id":"serra-uses-local-height","at":"serra-lane","speed_m_s":2},
+    {"id":"serra-flat-height-refused","at":"serra-flat-assumption","speed_m_s":2},
+    {"id":"wrong-product","at":"old-centre-lane","speed_m_s":2,"product":"point_cloud"}
+  ],
+  "offload": [
+    {"id":"matched-stop","at":"old-centre-pad","speed_m_s":0.5,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24},
+    {"id":"matched-reverse-stop","at":"old-centre-pad","speed_m_s":-0.5,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24},
+    {"id":"too-fast-in-reverse","at":"old-centre-pad","speed_m_s":-0.501,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24},
+    {"id":"wrong-sector-pad","at":"port-pad","speed_m_s":0,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24},
+    {"id":"matching-three-dimensional-edge","at":"port-pad-radius","speed_m_s":0,"first_slice_corridor":"final_sector_port","pending_lidar_returns":24},
+    {"id":"outside-three-dimensional-edge","at":"port-above-pad-radius","speed_m_s":0,"first_slice_corridor":"final_sector_port","pending_lidar_returns":24},
+    {"id":"wrong-vehicle","at":"old-centre-pad","speed_m_s":0,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24,"mode":"pickup"},
+    {"id":"no-uploadable-data","at":"old-centre-pad","speed_m_s":0,"first_slice_corridor":"final_sector_old_center"},
+    {"id":"lacks-first-sector","at":"old-centre-pad","speed_m_s":0,"pending_lidar_returns":24},
+    {"id":"rework-at-expiry","at":"old-centre-pad","speed_m_s":0,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24,"state":"rework","now_s":108000},
+    {"id":"after-expiry","at":"old-centre-pad","speed_m_s":0,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24,"now_s":108000.001},
+    {"id":"already-processing","at":"old-centre-pad","speed_m_s":0,"first_slice_corridor":"final_sector_old_center","pending_lidar_returns":24,"state":"processing"},
+    {"id":"only-photos-without-sector","at":"old-centre-pad","speed_m_s":0,"pending_photos":2}
+  ]
+}
