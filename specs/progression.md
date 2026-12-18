@@ -189,6 +189,8 @@ The [original per-mark Office replay](hist-09-boundary-pair-conformance.md) demo
 
 ## HIST-10 · Ghost Construction — briefing handoff
 
+The original Portuguese title is [**Obra Fantasma**](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1220-L1221). Both titles refer to HIST-10.
+
 At the start of Act 3, City Hall commissions Elias to document the perimeter of a clandestine worksite with LiDAR. Dona Clara leads the proposal and delivery beats; City Hall is the client. See the original [mission title](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1220-L1221), [contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L366-L369), [authored speaker](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L265-L266) and [beat assignments](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L291-L299).
 
 The Cement Cartel can pursue Elias during the field upload. Calm City removes that pursuit, not the need to upload and submit the survey. Approved Office delivery records the prerequisite for the finale and clears the story gate for buying the MMS van; the reputation requirement still applies. See the original [field and delivery guide](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-hazards.md#L72-L76) and [delivery smoke scenario](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityWorksSurveySmoke.cs#L128-L143).
@@ -199,6 +201,8 @@ The [original Port worksite Office replay](hist-10-works-delivery-conformance.md
 The [original field-transfer timing replay](hist-10-field-transfer-conformance.md) separately records what starts, interrupts, and completes the countdown before storage is asked to commit.
 
 ## HIST-11 · The Great Survey — finale handoff
+
+The original Portuguese title is [**O Grande Levantamento**](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1226-L1227). Both titles refer to HIST-11.
 
 City Hall commissions Elias to survey the contracted road network for a citywide pavement profile. Arnaldo leads the proposal and delivery beats. The commission is about the contracted roads, not mapping every part of São Datum. See the original [title](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1226-L1227), [contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L367-L369), [campaign script](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L267-L268) and [survey scope](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md#L41-L43).
 
