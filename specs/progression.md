@@ -177,7 +177,11 @@ City Hall commissions a roadway point cloud during a rainy night. The original [
 
 The [isolated rain-filter fixture](hist-08-rain-filter-conformance.md) tests the original recipe against synthetic protected inputs. This handoff does not select region scope or a geometric acceptance profile, or certify a port's playable mission.
 
-## HIST-09 · Serra Boundary Survey — briefing handoff
+<a name="hist-09--serra-boundary-survey--briefing-handoff"></a>
+
+## HIST-09 · Grilleiros in the Rearview — briefing handoff
+
+Keep the [original English story title](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1214-L1218), **Grilleiros in the Rearview**, and use **Serra Boundary Survey** as its survey subtitle. In Brazilian Portuguese, keep the [original story title](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1214-L1218), **Grileiros no Retrovisor**, with **Levantamento de limites na Serra** as the survey subtitle. These are two labels for the same HIST-09 mission, not separate contracts or changes to its rules.
 
 City Hall commissions Elias to survey six suspected moved boundary marks in Serra. Mestre Bastos is the campaign's lead speaker for this mission, not its client. The task is to compare what Elias measures in the field with the historical cadastre. Keep the recorded positions as the reference and report the discrepancies rather than replacing the record. See the original [contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L358-L367), [campaign script](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L263-L264) and [field guide](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-hazards.md#L66-L70).
 
