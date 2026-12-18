@@ -1,0 +1,174 @@
+{
+  "suite": "proc-calcadas-offers-0.2.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "offers": [
+    {
+      "seed": 1,
+      "variant": "sidewalks_loop_b",
+      "minimum_platform_level": 0,
+      "id": "proc_calcadas_sidewalks_loop_b_1",
+      "target_ids": [
+        "sidewalk_seg_06",
+        "sidewalk_seg_07",
+        "sidewalk_seg_08"
+      ],
+      "base_coords": 295,
+      "base_xp": 90,
+      "university_reputation": 1
+    },
+    {
+      "seed": 2,
+      "variant": "sidewalks_loop_a",
+      "minimum_platform_level": 1,
+      "id": "proc_calcadas_sidewalks_loop_a_2",
+      "target_ids": [
+        "sidewalk_seg_01",
+        "sidewalk_seg_02",
+        "sidewalk_seg_04"
+      ],
+      "base_coords": 295,
+      "base_xp": 90,
+      "university_reputation": 1
+    },
+    {
+      "seed": 3,
+      "variant": "sidewalks_loop_b",
+      "minimum_platform_level": 0,
+      "id": "proc_calcadas_sidewalks_loop_b_3",
+      "target_ids": [
+        "sidewalk_seg_05",
+        "sidewalk_seg_07",
+        "sidewalk_seg_08"
+      ],
+      "base_coords": 295,
+      "base_xp": 90,
+      "university_reputation": 1
+    },
+    {
+      "seed": 5,
+      "variant": "sidewalks_loop_b",
+      "minimum_platform_level": 0,
+      "id": "proc_calcadas_sidewalks_loop_b_5",
+      "target_ids": [
+        "sidewalk_seg_05",
+        "sidewalk_seg_06",
+        "sidewalk_seg_08"
+      ],
+      "base_coords": 295,
+      "base_xp": 90,
+      "university_reputation": 1
+    },
+    {
+      "seed": 7,
+      "variant": "sidewalks_loop_b",
+      "minimum_platform_level": 0,
+      "id": "proc_calcadas_sidewalks_loop_b_7",
+      "target_ids": [
+        "sidewalk_seg_05",
+        "sidewalk_seg_06",
+        "sidewalk_seg_07",
+        "sidewalk_seg_08"
+      ],
+      "base_coords": 320,
+      "base_xp": 95,
+      "university_reputation": 1
+    },
+    {
+      "seed": 8,
+      "variant": "sidewalks_loop_a",
+      "minimum_platform_level": 1,
+      "id": "proc_calcadas_sidewalks_loop_a_8",
+      "target_ids": [
+        "sidewalk_seg_01",
+        "sidewalk_seg_02",
+        "sidewalk_seg_03",
+        "sidewalk_seg_04"
+      ],
+      "base_coords": 320,
+      "base_xp": 95,
+      "university_reputation": 1
+    },
+    {
+      "seed": 14,
+      "variant": "sidewalks_loop_a",
+      "minimum_platform_level": 1,
+      "id": "proc_calcadas_sidewalks_loop_a_14",
+      "target_ids": [
+        "sidewalk_seg_01",
+        "sidewalk_seg_03",
+        "sidewalk_seg_04"
+      ],
+      "base_coords": 295,
+      "base_xp": 90,
+      "university_reputation": 1
+    },
+    {
+      "seed": 17,
+      "variant": "sidewalks_loop_b",
+      "minimum_platform_level": 0,
+      "id": "proc_calcadas_sidewalks_loop_b_17",
+      "target_ids": [
+        "sidewalk_seg_05",
+        "sidewalk_seg_06",
+        "sidewalk_seg_07"
+      ],
+      "base_coords": 295,
+      "base_xp": 90,
+      "university_reputation": 1
+    },
+    {
+      "seed": 32,
+      "variant": "sidewalks_loop_a",
+      "minimum_platform_level": 1,
+      "id": "proc_calcadas_sidewalks_loop_a_32",
+      "target_ids": [
+        "sidewalk_seg_02",
+        "sidewalk_seg_03",
+        "sidewalk_seg_04"
+      ],
+      "base_coords": 295,
+      "base_xp": 90,
+      "university_reputation": 1
+    },
+    {
+      "seed": 62,
+      "variant": "sidewalks_loop_a",
+      "minimum_platform_level": 1,
+      "id": "proc_calcadas_sidewalks_loop_a_62",
+      "target_ids": [
+        "sidewalk_seg_01",
+        "sidewalk_seg_02",
+        "sidewalk_seg_03"
+      ],
+      "base_coords": 295,
+      "base_xp": 90,
+      "university_reputation": 1
+    }
+  ],
+  "board_checks": [
+    {
+      "start_seed": 2,
+      "mounted_level": 0,
+      "owned_mounted_platform": true,
+      "offer_seed": 3
+    },
+    {
+      "start_seed": 2,
+      "mounted_level": 1,
+      "owned_mounted_platform": true,
+      "offer_seed": 2
+    },
+    {
+      "start_seed": 2,
+      "mounted_level": 1,
+      "owned_mounted_platform": false,
+      "offer_seed": null
+    },
+    {
+      "start_seed": 7,
+      "mounted_level": 0,
+      "owned_mounted_platform": true,
+      "offer_seed": 7
+    }
+  ]
+}
