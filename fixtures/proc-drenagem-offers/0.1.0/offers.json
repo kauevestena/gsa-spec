@@ -1,0 +1,17 @@
+{
+  "suite": "proc-drenagem-offers-0.1.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "offers": [
+    {"seed": 7, "id": "proc_drenagem_drainage_east_7", "variant": "drainage_east", "minimum_platform_level": 0, "storage_units": 16, "target_ids": ["manhole_07", "manhole_09", "manhole_11", "manhole_12"], "base_coords": 320, "base_xp": 95, "city_hall_reputation": 1},
+    {"seed": 8, "id": "proc_drenagem_drainage_west_8", "variant": "drainage_west", "minimum_platform_level": 0, "storage_units": 14, "target_ids": ["manhole_01", "manhole_03", "manhole_04", "manhole_05"], "base_coords": 320, "base_xp": 95, "city_hall_reputation": 1}
+  ],
+  "city_review": [
+    {"case": "exact limits", "covered_ids": ["manhole_07", "manhole_09", "manhole_11", "manhole_12"], "rmse_m": 2.0, "valid_fraction": 0.8, "redacted": true, "valid_format": true, "approved": true},
+    {"case": "unassigned substitute", "covered_ids": ["manhole_07", "manhole_09", "manhole_10", "manhole_11"], "rmse_m": 0.4, "valid_fraction": 1.0, "redacted": true, "valid_format": true, "approved": false},
+    {"case": "over absolute error", "covered_ids": ["manhole_07", "manhole_09", "manhole_11", "manhole_12"], "rmse_m": 2.001, "valid_fraction": 1.0, "redacted": true, "valid_format": true, "approved": false},
+    {"case": "no absolute check", "covered_ids": ["manhole_07", "manhole_09", "manhole_11", "manhole_12"], "rmse_m": null, "valid_fraction": 1.0, "redacted": true, "valid_format": true, "approved": false},
+    {"case": "below image threshold", "covered_ids": ["manhole_07", "manhole_09", "manhole_11", "manhole_12"], "rmse_m": 0.4, "valid_fraction": 0.799, "redacted": true, "valid_format": true, "approved": false},
+    {"case": "privacy", "covered_ids": ["manhole_07", "manhole_09", "manhole_11", "manhole_12"], "rmse_m": 0.4, "valid_fraction": 1.0, "redacted": false, "valid_format": true, "approved": false},
+    {"case": "format", "covered_ids": ["manhole_07", "manhole_09", "manhole_11", "manhole_12"], "rmse_m": 0.4, "valid_fraction": 1.0, "redacted": true, "valid_format": false, "approved": false}
+  ]
+}
