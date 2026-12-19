@@ -38,4 +38,10 @@ This teaching extension illustrates the [original HIST-03 relative checks](https
 
 The limit applies to this independent relative check. It is not a complete mission acceptance test, and none of these coordinates are live mission references.
 
+## Time synchronization · Sincronização temporal
+
+The original bilingual Geopédia ([English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1358-L1368), [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1358-L1368)) describes an offset between the sensor clock and the estimated trajectory. The original [camera lookup](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/EstimatedBodyTrajectory.cs#L57-L77) and [LiDAR lookup](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Lidar/KombiProfilerAndOctreeStore.cs#L63-L72) both query at sensor time plus the estimated offset. [Shared calibration](mms.md#mms-04--calibration-f13) keeps that offset separate from the sensor’s position on the vehicle. If the corrected time is outside the logged trajectory, report no usable pose instead of clamping to an endpoint.
+
+On a straight, level teaching pass at **10 m/s** with fixed heading, a pose queried **0.02 s too late** is **0.20 m forward**. An estimated mount **0.20 m too far forward** at the correct time yields the same shift on this pass. At **5 m/s** the same timing error shifts the pose **0.10 m**, while the same mount error still shifts it **0.20 m**. The two speeds distinguish these two effects in this simplified example; they alone do not establish full calibration of a real rig. These values do not define a capture cadence or a mission gate.
+
 This page does not place collectibles or alter unlocks, rewards, routes, or mission controls.
