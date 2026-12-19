@@ -1,0 +1,7 @@
+# HIST-02 original delivery quote examples
+
+These examples record the behavior of the original [City Hall contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/hist-02-drainage.json) and [quote calculator](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Quality/DeliveryQuoteCalculator.cs#L102-L169). The [original active-contract guard](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Contracts/ContractStateMachine.cs#L636-L643) also expires only **after** the expiration instant. Times are monotonic in-game seconds, not clock times wrapped at midnight.
+
+Each example starts from a compliant, passing quality report. `quality` is the calculator's already-computed average of quality margins, not the usable photo fraction or a new acceptance threshold. The original quote applies the late fraction to quality-adjusted Coords before rounding them down, not to XP. The expiry example's reputation value is the rejected quote's delta, not a claim of a ledger write. The contract disables partial delivery even if the player explicitly requests it.
+
+These cases describe the **original calculator only**. They do not settle a contract, unlock a bicycle, impose deadlines on either port, or replace the ports' teaching rewards. Port timing and reward balancing remain separate decisions.
