@@ -151,6 +151,8 @@ Replay a closed-lane attempt, an open-window collection with a missing stop, and
 
 ## HIST-06 · The Tunnel — mission acceptance profile
 
+The original playable mission is titled [**The Harbor Tunnel**](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1196-L1200) in English and [**O Túnel do Porto**](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1196-L1200) in Brazilian Portuguese. These are the full player-facing names for the same assignment the campaign catalog calls *The Tunnel*; the spelling of the name does not change any survey or delivery rule.
+
 Keep the original HIST-06 rules for this mission only. For HIST-06 delivery, use the two vertical error measures below instead of the generic absolute and relative error measures in [MMS-06](mms.md#mms-06--products-custody-and-qc-f06f07f12). Do not require both sets of error measures. Other surveys retain their existing shared requirements. The [Act 2 catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md#L33-L40) specifies a 200 m tunnel survey in the Port with a Kombi as the minimum platform. The original [playable guide](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-hazards.md#L54-L56) and [corridor evaluator](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Quality/LidarCorridorQuality.cs#L9-L60) define this acceptance profile:
 
 | Gate | Required evidence |
