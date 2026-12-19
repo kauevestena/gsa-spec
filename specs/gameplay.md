@@ -41,6 +41,13 @@ The [original landmark catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc1
 
 These are catalog names, not new historical accounts or a requirement to place the landmarks or make them visitable. They do not define coordinates, an occupation or reward rule, or control and check points for any survey contract. See the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L302-L318) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L302-L318) names.
 
+### Projection cards
+
+Preserve the six original F18 examples in their catalog order: Mercator, Robinson, Gall-Peters, UTM Transverse Mercator, Lambert Conformal Conic, and Stereographic. The [versioned reference fixture](../fixtures/projection-card-catalog/0.1.0/catalog.json) retains the original English and Brazilian Portuguese card titles, applications, and distortions from the [pinned F18 specification](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F18-atividades/spec.md).
+
+This fixture is for read-only reference text. It does not define locations, unlocks, rewards, player inventory, or campaign progress. The original collectible placement and unlock rules are unchanged. A card does not change São Datum's local metric ENU or any survey coordinate, measurement, or acceptance result.
+
+
 ## Main loop: mobile mapping
 
 Accept a contract, plan coverage and platform, mount/calibrate sensors, drive or walk acquisition routes, download immutable observations, process the product, review QC and recollect if required, then deliver and earn Coords or equipment/region access. Driving, planning and measurement quality are the main challenges. Arcade and Technical provide different assistance, not different science. See [MMS requirements](mms.md) for the primary playable slice.
