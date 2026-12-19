@@ -18,6 +18,18 @@ In the [original authored campaign cues](https://github.com/kauevestena/gsa/blob
 
 These cues can inform campaign dialogue. They do not require recorded voice, a physical character appearance, a new interface, or a mission gate.
 
+### Geodesy FM · Geodésia FM
+
+The original [technical broadcasts](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L673-L675) assign these three short cues to **Professor Helena** (`host_prof_helena`). Preserve the bilingual station name from the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1043-L1044) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1043-L1044) localization. A port can present them as read-only transcripts under **Geodesy FM** / **Geodésia FM**:
+
+| Cue | English | Portuguese |
+| --- | --- | --- |
+| GNSS multipath | Reflections between glass-fronted buildings can distort GNSS readings. Check suspicious jumps before relying on the position. | Reflexos entre prédios envidraçados podem alterar leituras GNSS. Confira saltos suspeitos antes de confiar na posição. |
+| Lever arm | The antenna and camera are in different places. As the vehicle turns, account for that calibrated separation. | A antena e a câmera ficam em lugares diferentes. Ao virar com o veículo, considere essa separação calibrada. |
+| Zero-velocity update | A confirmed stop can give the filter a zero-velocity observation. A traffic signal alone does not prove the vehicle stopped. | Uma parada confirmada pode fornecer ao filtro uma observação de velocidade zero. O semáforo sozinho não comprova a parada. |
+
+These lines do not guarantee GNSS fix, expose the true pose, or authorize a calibration or mission step. The [shared navigation and calibration rules](mms.md#mms-03--integrated-navigation-f05f14) still determine measurement eligibility. This is one existing show, not a station roster, a live weather bulletin, or a requirement for audio playback.
+
 ### Fictional factions and neighborhood permission
 
 Preserve the five fictional factions and their bilingual names from the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L659-L687) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L659-L687) catalog. For any read-only port adaptation:
