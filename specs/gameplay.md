@@ -24,6 +24,8 @@ The **Zero Stone of São Datum** (*Marco Zero de São Datum*) is the origin pill
 
 The original Geopédia uses the pair to distinguish position references from height references. These stories are optional context: reading them does not replace a contract's independent checks. See the original [English text](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L470-L492), [Portuguese text](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L470-L492) and [Geopédia catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Presentation/GeopediaAndMvpLocalizationCatalog.cs#L72-L73).
 
+For a port’s read-only catalog, test names, regions and optional Old Center notes against the [versioned landmark fixture](../fixtures/survey-landmark-catalog/0.1.0/catalog.json). The Zero Stone’s original English collectible label “São Datum Zero Stone” and its Geopédia heading “Zero Stone of São Datum” refer to the same ID. Use the historical heading for this catalog; the alternate label does not add a landmark. The fixture does not define a route or awards.
+
 ### Survey landmark names in the other regions
 
 The [original landmark catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Activities/MvpCollectiblesCoordinator.cs#L66-L76) also names six sites outside Old Center. Preserve these names and regions:
