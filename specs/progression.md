@@ -211,6 +211,7 @@ Fieldwork can draw a pursuit in the normal route. Calm City removes the pursuit,
 
 This handoff records the briefing and narrative consequence. It does not choose an acceptance profile, station or route geometry, or certify either port as playable.
 
+The [original station-shot reference](hist-09-station-shot-conformance.md) records the east-origin azimuth, signed elevation, and instrument height used to reduce each individual reading.
 The [original per-mark Office replay](hist-09-boundary-pair-conformance.md) demonstrates two-station repeatability and horizontal discrepancy without editing the published record.
 
 ## HIST-10 · Ghost Construction — briefing handoff

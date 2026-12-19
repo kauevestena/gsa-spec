@@ -1,0 +1,9 @@
+# HIST-09 total-station reading · original reference
+
+The original [Serra assignment](progression.md#hist-09--serra-boundary-survey--briefing-handoff) measures each mark from two published stations. The [station-shot vectors](../fixtures/hist-09-station-shot/0.1.0/inputs.json) isolate reduction of **one** raw reading from a supplied ground coordinate. They precede, and do not change, the [two-occupation Office review](hist-09-boundary-pair-conformance.md).
+
+The [original reduction](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/World/SerraBoundarySurvey.cs#L16-L38) uses radians: azimuth starts at **east** and increases toward **north**; elevation is measured up from the horizontal, not from the zenith. For slope distance `s`, azimuth `a`, and elevation `v`, the horizontal distance is `h = s cos(v)`. Add `(h cos(a), h sin(a), 1.45 + s sin(v))` to the station ground ENU coordinate. The 1.45 m height belongs to the instrument at the occupied station, not the target. For example, station A at (100, 200, 50) and a horizontal 6 m shot at azimuth zero yield (106, 200, 51.45) m.
+
+A shot must identify the requested mark and either station 0 or 1, have a positive physics tick and finite nonnegative time, and satisfy `0 < s ≤ 30 m`, `-π ≤ a ≤ π`, and `-π/2 ≤ v ≤ π/2`. Both angular boundaries are accepted. The original rejects invalid shots; the portable fixture records a rejection as a null point, not zero or a replacement coordinate. Merge each shot's fields onto the common defaults before reducing, and compare each ENU component to the [independent expectations](../fixtures/hist-09-station-shot/0.1.0/expected.json) within 1 µm.
+
+Check via `python -m unittest discover -s tests -p test_serra_station_shot.py`. The station coordinates are synthetic. This is not a map or mission route decision, a camera formula, field-access gate, hidden simulated observation, payout rule, or evidence of client playability.

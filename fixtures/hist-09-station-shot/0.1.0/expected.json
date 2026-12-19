@@ -1,0 +1,19 @@
+{
+  "suite": "hist-09-station-shot/0.1.0",
+  "point_enu_m": {
+    "east-zero": [106.0, 200.0, 51.45],
+    "north-from-b": [108.0, 206.0, 52.45],
+    "southeast-up": [103.2, 197.6, 54.45],
+    "west-down": [91.33974596215562, 200.0, 46.45],
+    "exact-max-up": [108.0, 200.0, 82.45],
+    "vertical-down": [100.0, 200.0, 46.45],
+    "too-long": null,
+    "zero-range": null,
+    "wrong-mark": null,
+    "wrong-station": null,
+    "zero-tick": null,
+    "negative-time": null,
+    "azimuth-outside": null,
+    "elevation-outside": null
+  }
+}
