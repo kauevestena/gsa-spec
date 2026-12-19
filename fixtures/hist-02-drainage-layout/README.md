@@ -1,0 +1,5 @@
+# Original HIST-02 drain layout
+
+This fixture copies the twelve synthetic manhole truth locations and their area polygon from the pinned [Old Center region](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/regions/old-center.json), using the IDs required by the [original City Hall contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/hist-02-drainage.json). The original level and existing translation choices are unchanged.
+
+Coordinates are east, north, up in metres. Subtracting the first drain's ENU location gives a portable teaching row of twelve targets spaced 15 m apart, over a 165 m span. These are reference scene points for placing synthetic targets and checking the scene. They are not recovered estimates, independent check observations from a survey, or a new official map placement. An adapter must not use the truth coordinates as measurements in its reconstruction. This does not add a playable route or change weather, acceptance or rewards.
