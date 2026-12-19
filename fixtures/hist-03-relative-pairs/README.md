@@ -1,0 +1,7 @@
+# HIST-03 synthetic relative checkpoint pairs
+
+Use the [original University contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/hist-03-sidewalks.json), [pair construction](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Gameplay/CitySurveyInventory.cs) and [relative-RMSE evaluator](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Quality/QualityEvaluator.cs#L719-L763).
+
+The fixture uses fictional ENU metres for one curb, sidewalk back edge and road foot. Compute width in the horizontal plane from curb to back edge, and curb height as signed Up at the curb minus Up at the foot. Calculate RMSE over available pairs, not over point-coordinate residuals. The width remains 2.5 m when height is reversed, but the signed height error is −0.30 m and the two-pair RMSE is about 0.212 m. A nonzero common translation leaves both paired measurements unchanged.
+
+This isolates one quality metric. A missing endpoint removes its affected pair; zero complete pairs is insufficient. Passing with one complete pair does **not** waive the original eight-segment completeness, capture, privacy, format, independent check, or progression conditions. The fixture is not the real site, a control adjustment, a campaign delivery, or permission to invent a new settlement.
