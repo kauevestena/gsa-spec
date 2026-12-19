@@ -18,6 +18,22 @@ In the [original authored campaign cues](https://github.com/kauevestena/gsa/blob
 
 These cues can inform campaign dialogue. They do not require recorded voice, a physical character appearance, a new interface, or a mission gate.
 
+### Fictional factions and neighborhood permission
+
+Preserve the five fictional factions and their bilingual names from the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L659-L687) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L659-L687) catalog. For any read-only port adaptation:
+
+| English name | Portuguese name | Role in São Datum |
+| --- | --- | --- |
+| Crooked Benchmark Syndicate | Sindicato do Marco Torto | Disputes cadastral boundaries by moving survey marks. |
+| Cement Cartel | Cartel do Cimento | Tries to keep clandestine construction out of official surveys. |
+| Old Map Mob | Máfia do Mapa Velho | Defends the outdated paper parcel maps from 1974. |
+| Flat Earth Society | Sociedade da Terra Plana | Interferes with navigation observations and survey imagery. |
+| EasyMap Inc. | MapaFácil S/A | A rival contractor that competes for mapping jobs. |
+
+These are roles in the fiction, not claims about people or places outside the game. The [original faction specification](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F16-faccoes/spec.md#L29-L39) makes the neighborhood association a legitimate, separate contact for survey permission. Permission belongs to the applicable contract and territory; the association is not a sixth faction. The original implementation guide notes that EasyMap’s contract rivalry is [still narrative](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-hazards.md#L80-L82); a reference entry does not make an encounter playable.
+
+This catalog does not place encounters or change any mission, territory, reward, or quality criterion. Calm City can suppress hostile interruptions without approving a product or replacing its independent checks. Keep contract-specific weather and survey rules as documented in [progression](progression.md).
+
 ### Old Center survey landmarks
 
 The **Zero Stone of São Datum** (*Marco Zero de São Datum*) is the origin pillar for local control traverses past the sidewalks and facades of Old Center. The **Old Commerce Clock Bench** (*Referência do Relógio do Comércio*) is a brass height reference from the city's early railway surveys that connects that leveling to drainage on Commerce Street.
