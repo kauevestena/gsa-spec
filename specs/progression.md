@@ -89,6 +89,8 @@ In OTA, [Story → Read Geopédia → Rain and Camera Exposure](https://github.c
 
 The [original drainage contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/content/contracts/hist-02-drainage.json#L65-L70) is due after **6 game hours** and expires after **7 game hours 30 minutes**. An acceptance at 22:00 therefore gives three distinct moments on the next game day: rain at **01:00**, due at **04:00**, and expiration at **05:30**. These are original contract settings, not additional port acceptance rules. They do not replace the ports' teaching reward or define a new penalty policy.
 
+The [delivery boundary witnesses](../fixtures/hist-02-delivery-qc/README.md) isolate inventory, usability, independent checks, privacy and format before gameplay wiring.
+
 Keep the inventory and reward ledger separate from facade training. For acceptance, replay a failed rain-affected submission, mitigation, approval and reload in ordinary mode, and approval in calm mode. Verify that the bicycle purchase unlock follows accepted HIST-02 delivery. Native client playtesting, final geography and time-based reward balancing remain open.
 
 ## HIST-03 · Accessible sidewalk — adaptation handoff (proposed)
