@@ -23,4 +23,10 @@ The original bilingual Geopédia entry is **Coverage & Field vs Official QC** (*
 
 The [existing HIST-01 fixture](hist-01-image-coverage-conformance.md) demonstrates a separate issue even after filtering. The synthetic Office case `area-passes-id-missing` covers **76/80** equal-area cells, or **304/320 m² = 95%**. That passes this contract’s 90% area gate, but it documents only **19/20** required facades. The last facade has no valid image evidence, so the separate inventory gate fails. This is an isolated teaching example using already-evaluated evidence, not a new mission, a new threshold, or a declaration that an entire product passed QC.
 
+## Moving faster can reduce overlap
+
+The original Geopédia entry **Consecutive Frame Overlap** (*Sobreposição Entre Quadros Consecutivos*) describes the same [original footprint approximation](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/EnvironmentalCameraAndOverlap.cs#L110-L193): intersect two estimated ENU support rectangles, then divide by the **larger** footprint area, not by the union or the smaller rectangle. Report a fraction from 0 to 1. Without both usable footprints, report insufficient geometry, not measured zero overlap. The [original scooter profile](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/parametros.md#sensores-e-qualidade) specifies 2 Hz and 60% minimum overlap on required strips; this is not a new gate for every GSA mission.
+
+For teaching only, place equal 10 m × 2 m rectangles along a straight strip. At 2 Hz, successive frames are 0.5 s apart. At 6 m/s, centers move 3 m and the shared area is 14/20 m² (**70%**). At 8 m/s they move 4 m and share 12/20 m² (**60%**, meets the illustrative minimum). At 10 m/s they move 5 m and share 10/20 m² (**50%**). The simplified footprints illustrate why changing speed matters at fixed cadence; they do not represent the original camera's actual footprints, an approved route, an image-quality result, or mission progress.
+
 This page does not place collectibles or alter unlocks, rewards, routes, or mission controls.
