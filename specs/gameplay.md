@@ -45,7 +45,7 @@ These are catalog names, not new historical accounts or a requirement to place t
 
 Preserve the six original F18 examples in their catalog order: Mercator, Robinson, Gall-Peters, UTM Transverse Mercator, Lambert Conformal Conic, and Stereographic. The [versioned reference fixture](../fixtures/projection-card-catalog/0.1.0/catalog.json) retains the original English and Brazilian Portuguese card titles, applications, and distortions from the [pinned F18 specification](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F18-atividades/spec.md).
 
-This fixture is for read-only reference text. It does not define locations, unlocks, rewards, player inventory, or campaign progress. The original collectible placement and unlock rules are unchanged. A card does not change São Datum's local metric ENU or any survey coordinate, measurement, or acceptance result.
+This fixture is for read-only reference text. It does not define locations, unlocks, rewards, player inventory, or campaign progress. The original collectible placement and unlock rules are unchanged. A card does not change São Datum's local metric ENU or any survey coordinate, measurement, or acceptance result. The [Geopédia survey reference](geopedia-survey-reference.md) shows why the engine offset, ellipsoidal height, and orthometric height are different quantities.
 
 
 ## Main loop: mobile mapping
