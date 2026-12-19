@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.1.0",
+  "scope": "survey_landmark_names_and_history",
+  "source": {
+    "original_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+    "catalog": "src/Gsa.Missions/Activities/MvpCollectiblesCoordinator.cs",
+    "en_us": "game/localization/en_US.po",
+    "pt_br": "game/localization/pt_BR.po"
+  },
+  "landmarks": [
+    {
+      "id": "landmark_old_center_zero_stone",
+      "region": "old_center",
+      "name": {"en-US": "Zero Stone of São Datum", "pt-BR": "Marco Zero de São Datum"},
+      "original_collectible_name_en": "São Datum Zero Stone",
+      "historical_context": {
+        "en-US": "The origin pillar anchors local control traverses past Old Center sidewalks and facades.",
+        "pt-BR": "O pilar de origem ancora as poligonais de controle junto às calçadas e fachadas do Centro Velho."
+      }
+    },
+    {
+      "id": "landmark_old_center_clock_tower",
+      "region": "old_center",
+      "name": {"en-US": "Old Commerce Clock Bench", "pt-BR": "Referência do Relógio do Comércio"},
+      "historical_context": {
+        "en-US": "The brass height reference connects the early railway leveling to Commerce Street drainage.",
+        "pt-BR": "A referência altimétrica de latão liga o nivelamento ferroviário original à drenagem da Rua do Comércio."
+      }
+    },
+    {
+      "id": "landmark_port_customs_pillar",
+      "region": "porto",
+      "name": {"en-US": "Customs Wharf Pillar", "pt-BR": "Pilar da Alfândega do Porto"}
+    },
+    {
+      "id": "landmark_port_lighthouse_bench",
+      "region": "porto",
+      "name": {"en-US": "Harbor Breakwater Mark", "pt-BR": "Marco do Quebra-Mar Portuário"}
+    },
+    {
+      "id": "landmark_waterfront_tide_gauge",
+      "region": "orla",
+      "name": {"en-US": "Waterfront Tide Gauge Reference", "pt-BR": "Referência do Marégrafo da Orla"}
+    },
+    {
+      "id": "landmark_waterfront_promenade_obelisk",
+      "region": "orla",
+      "name": {"en-US": "Promenade Geodetic Obelisk", "pt-BR": "Obelisco Geodésico do Calçadão"}
+    },
+    {
+      "id": "landmark_hills_triangulation_beacon",
+      "region": "serra",
+      "name": {"en-US": "Serra Triangulation Beacon", "pt-BR": "Farol de Triangulação da Serra"}
+    },
+    {
+      "id": "landmark_hills_viaduct_monolith",
+      "region": "serra",
+      "name": {"en-US": "Viaduct Control Monolith", "pt-BR": "Monólito de Controle do Viaduto"}
+    }
+  ]
+}
