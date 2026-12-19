@@ -29,4 +29,13 @@ The original Geopédia entry **Consecutive Frame Overlap** (*Sobreposição Entr
 
 For teaching only, place equal 10 m × 2 m rectangles along a straight strip. At 2 Hz, successive frames are 0.5 s apart. At 6 m/s, centers move 3 m and the shared area is 14/20 m² (**70%**). At 8 m/s they move 4 m and share 12/20 m² (**60%**, meets the illustrative minimum). At 10 m/s they move 5 m and share 10/20 m² (**50%**). The simplified footprints illustrate why changing speed matters at fixed cadence; they do not represent the original camera's actual footprints, an approved route, an image-quality result, or mission progress.
 
+## Sidewalk Width and Curb Height · Largura da Calçada e Altura da Guia
+
+This teaching extension illustrates the [original HIST-03 relative checks](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Quality/QualityEvaluator.cs#L719-L763); it is not a claim that the original Geopédia had this title. Use the [shared synthetic checkpoint pairs](../fixtures/hist-03-relative-pairs/README.md). Measure width in the horizontal plane. Measure signed curb height as the top elevation minus the foot elevation. The width and height pairs can have different endpoints.
+
+- **Common shift:** Add the same offset `[+0.50, -0.40, +0.30] m` to every point. Width remains **2.50 m**, curb height remains **+0.15 m**, and the combined relative RMSE is **0.000 m**. The absolute point positions did change.
+- **Top below the foot:** Keep the width at **2.50 m** but measure a curb height of **−0.15 m** instead of **+0.15 m**. The height error has magnitude 0.30 m; pooled with the zero width error, the RMSE is **0.212 m**, above the original **0.20 m** limit.
+
+The limit applies to this independent relative check. It is not a complete mission acceptance test, and none of these coordinates are live mission references.
+
 This page does not place collectibles or alter unlocks, rewards, routes, or mission controls.
