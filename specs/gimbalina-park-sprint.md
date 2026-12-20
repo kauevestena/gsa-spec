@@ -56,3 +56,29 @@ and [original race boundary][rules].
 Run `python -m unittest discover -s tests -p test_park_sprint_layout.py`.
 
 [furniture]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/Visuals/GimbalinaCourseVisuals.cs#L11-L76
+
+
+## Best time and the separate activity reward
+
+[Seven prepared record/reward cases](../fixtures/park-sprint-records/0.1.0/cases.json)
+separate results that are easy to conflate:
+
+- The original records the fastest **finished, qualified** time by platform.
+  A tie, slower finish, or failed attempt does not replace an earlier best.
+  Bicycle and handcart times do not compete with each other.
+- The original uses the same platform record table whether a qualifying result
+  comes from the quick start or the in-world activity. It stores that table
+  separately from the career save. The original quick start provides a bicycle;
+  the handcart examples are in-world completions.
+- The quick start never pays Coords. A qualifying in-world finish may pay the
+  original 100-Coord activity reward even if its time did not beat the record.
+  Failing the in-world attempt pays nothing.
+
+These are decisions for completed attempts, not instructions for save layout,
+concurrency recovery, switching platforms during a run, or introducing a new
+reward path in either port. See the [original record storage and resulting
+activity branch][records].
+
+Run `python -m unittest discover -s tests -p test_park_sprint_records.py`.
+
+[records]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityGimbalinaChallenge.cs#L17-L129
