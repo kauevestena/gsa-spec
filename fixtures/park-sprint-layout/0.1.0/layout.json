@@ -1,0 +1,18 @@
+{
+  "suite": "park-sprint-layout/0.1.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "local_origin_enu_m": [500288, 7400350, 100],
+  "grid_offset_enu_m": [-7, 0, 0],
+  "corridor_north_limit_m": 13,
+  "sprint_retreat_limit_east_m": -12,
+  "gate_post_half_span_m": 2.23,
+  "course_paint_width_m": 4.8,
+  "course_markings_collide": false,
+  "gate_height_m_by_role": {"start": 4.1, "intermediate": 2.8, "finish": 4.1},
+  "south_stall_obstacle_dimensions_enu_m": [5.6, 3.2, 2.7],
+  "south_stalls": [
+    {"label": "CALDO DE CANA", "offset_enu_m": [22, -15, 1.35], "canopy_rgb": "358c7c"},
+    {"label": "CAFÉ DO PARQUE", "offset_enu_m": [102, -15, 1.35], "canopy_rgb": "cb6348"},
+    {"label": "OFICINA PEDAL", "offset_enu_m": [161, -15, 1.35], "canopy_rgb": "487ab0"}
+  ]
+}
