@@ -1,0 +1,32 @@
+{
+  "suite":"hist-08-original-field-gate/0.1.0",
+  "accepted_start_hour":21,
+  "due_after_calendar_s":21600,
+  "expires_after_calendar_s":27000,
+  "rain_intensity":0.8,
+  "field":{
+    "profile":"lidar-l5","sensor_count":2,"channels_per_sensor":8,
+    "scan_rate_hz":5,"azimuth_samples":100,"physics_hz":60,"channel_step":1,
+    "max_measured_range_m":6,"vehicle_speed_cap_mps":8,
+    "mount_pitch_degrees":90,"pickup_mount_up_m":2,"van_mount_up_m":2.4
+  },
+  "gates":{
+    "accepted-at-21":[true,true],"calm-keeps-rain":[true,true],
+    "six-hour-due-still-active":[true,true],"expiry-equality-still-active":[true,true],
+    "after-expiry":[false,false],"inactive":[false,false],"disabled":[false,false],
+    "unowned":[false,false],"kombi":[false,false],"van-still-l5":[true,true],
+    "lidar-off":[false,false],"dry-calm":[false,false],"wrong-product":[false,false],
+    "wrong-mission":[false,false],"outer-pad-in-field-lane":[true,true],
+    "just-before-approach":[false,false],"on-north-lane-edge":[true,true],
+    "outside-north-edge":[false,false],"open-lower-height-bound":[false,false],
+    "open-upper-height-bound":[false,false],"recorded-but-rack-needs-calibration":[true,false]
+  },
+  "is_night":[false,true,true,true,true,false,false],
+  "slices":[
+    {"tick":12,"slice":0,"azimuth_begin":0,"azimuth_end_exclusive":8,"pulse_slots":128},
+    {"tick":17,"slice":5,"azimuth_begin":41,"azimuth_end_exclusive":50,"pulse_slots":144},
+    {"tick":23,"slice":11,"azimuth_begin":91,"azimuth_end_exclusive":100,"pulse_slots":144},
+    {"tick":24,"slice":0,"azimuth_begin":0,"azimuth_end_exclusive":8,"pulse_slots":128}
+  ],
+  "ranges_kept_m":[5.99,6.0]
+}
