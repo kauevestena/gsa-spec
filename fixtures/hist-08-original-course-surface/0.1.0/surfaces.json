@@ -1,0 +1,27 @@
+{
+  "suite": "hist-08-original-course-surface/0.1.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "mission": "HIST-08",
+  "surface_family": "rain_avenue",
+  "frame_origin_enu_m": [501350, 7400836, 99.65],
+  "boxes": [
+    {"id": "RainSurveyRoad", "min_offset_m": [-15, -6.75, -0.20], "max_offset_m": [315, 6.75, 0]},
+    {"id": "RainCheckPanel0", "min_offset_m": [49, -1, 0], "max_offset_m": [51, 1, 0.04]},
+    {"id": "RainCheckPanel1", "min_offset_m": [149, -1, 0], "max_offset_m": [151, 1, 0.08]},
+    {"id": "RainCheckPanel2", "min_offset_m": [249, -1, 0], "max_offset_m": [251, 1, 0.12]}
+  ],
+  "top_projection_probes": [
+    {"id": "west-paved-end", "east_north_offset_m": [-15, 0], "top_surface": "RainSurveyRoad", "top_up_m": 99.65, "in_lane_at_top": false},
+    {"id": "west-beyond-slab", "east_north_offset_m": [-15.01, 0], "top_surface": null, "top_up_m": null, "in_lane_at_top": null},
+    {"id": "west-upload-horizontal-bound", "east_north_offset_m": [-8, 0], "top_surface": "RainSurveyRoad", "top_up_m": 99.65, "in_lane_at_top": true},
+    {"id": "east-upload-horizontal-bound", "east_north_offset_m": [308, 0], "top_surface": "RainSurveyRoad", "top_up_m": 99.65, "in_lane_at_top": true},
+    {"id": "east-paved-end", "east_north_offset_m": [315, 0], "top_surface": "RainSurveyRoad", "top_up_m": 99.65, "in_lane_at_top": false},
+    {"id": "east-beyond-slab", "east_north_offset_m": [315.01, 0], "top_surface": null, "top_up_m": null, "in_lane_at_top": null},
+    {"id": "road-edge-outside-lane", "east_north_offset_m": [150, 6.75], "top_surface": "RainSurveyRoad", "top_up_m": 99.65, "in_lane_at_top": false},
+    {"id": "beyond-road-width", "east_north_offset_m": [150, 6.76], "top_surface": null, "top_up_m": null, "in_lane_at_top": null},
+    {"id": "west-panel-center", "east_north_offset_m": [50, 0], "top_surface": "RainCheckPanel0", "top_up_m": 99.69, "in_lane_at_top": true},
+    {"id": "middle-panel-corner", "east_north_offset_m": [151, -1], "top_surface": "RainCheckPanel1", "top_up_m": 99.73, "in_lane_at_top": true},
+    {"id": "past-middle-panel-corner", "east_north_offset_m": [151.01, -1], "top_surface": "RainSurveyRoad", "top_up_m": 99.65, "in_lane_at_top": true},
+    {"id": "east-panel-center", "east_north_offset_m": [250, 0], "top_surface": "RainCheckPanel2", "top_up_m": 99.77, "in_lane_at_top": true}
+  ]
+}
