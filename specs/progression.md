@@ -214,6 +214,7 @@ This handoff records the briefing and narrative consequence. It does not choose 
 The [original station layout](hist-09-original-layout.md) records the six historical prism points, their A/B ground stations and the two upload pads without selecting port geometry.
 The [original station-shot reference](hist-09-station-shot-conformance.md) records the east-origin azimuth, signed elevation, and instrument height used to reduce each individual reading.
 The [original per-mark Office replay](hist-09-boundary-pair-conformance.md) demonstrates two-station repeatability and horizontal discrepancy without editing the published record.
+The [raw-to-Office exercise](hist-09-raw-to-office.md) combines both steps with the original first mark’s reference geometry and five synthetic reading sets.
 
 ## HIST-10 · Ghost Construction — briefing handoff
 

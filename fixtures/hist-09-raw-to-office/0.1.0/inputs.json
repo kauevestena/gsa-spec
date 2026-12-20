@@ -1,0 +1,128 @@
+{
+  "suite": "hist-09-raw-to-office/0.1.0",
+  "layout": "hist-09-original-layout/0.1.0",
+  "monument_id": "serra_divisa_marco_01",
+  "cases": [
+    {
+      "id": "confirmed-east",
+      "shots": [
+        {
+          "station_index": 0,
+          "physics_tick": 11,
+          "timestamp_s": 0.18333333333333332,
+          "slope_m": 10.00775879005884,
+          "azimuth_rad": 0.9272952180016122,
+          "elevation_rad": -0.03937963130703059
+        },
+        {
+          "station_index": 1,
+          "physics_tick": 21,
+          "timestamp_s": 0.35,
+          "slope_m": 8.272421894463557,
+          "azimuth_rad": 1.8157749899217608,
+          "elevation_rad": -0.07962551162012622
+        }
+      ]
+    },
+    {
+      "id": "reobserve",
+      "shots": [
+        {
+          "station_index": 0,
+          "physics_tick": 11,
+          "timestamp_s": 0.18333333333333332,
+          "slope_m": 10.00662260705379,
+          "azimuth_rad": 0.9272952180016122,
+          "elevation_rad": -0.03638393658676272
+        },
+        {
+          "station_index": 1,
+          "physics_tick": 21,
+          "timestamp_s": 0.35,
+          "slope_m": 8.274862174078795,
+          "azimuth_rad": 1.8157749899217608,
+          "elevation_rad": -0.08323947054457269
+        }
+      ]
+    },
+    {
+      "id": "repeat-without-displacement",
+      "shots": [
+        {
+          "station_index": 0,
+          "physics_tick": 11,
+          "timestamp_s": 0.18333333333333332,
+          "slope_m": 9.659981159414933,
+          "azimuth_rad": 0.977046660082126,
+          "elevation_rad": -0.04079814609898948
+        },
+        {
+          "station_index": 1,
+          "physics_tick": 21,
+          "timestamp_s": 0.35,
+          "slope_m": 8.437592310598975,
+          "azimuth_rad": 1.8850282258766027,
+          "elevation_rad": -0.07806359345091933
+        }
+      ]
+    },
+    {
+      "id": "latest-each-station-not-list-order",
+      "shots": [
+        {
+          "station_index": 0,
+          "physics_tick": 31,
+          "timestamp_s": 0.5166666666666667,
+          "slope_m": 10.00775879005884,
+          "azimuth_rad": 0.9272952180016122,
+          "elevation_rad": -0.03937963130703059
+        },
+        {
+          "station_index": 1,
+          "physics_tick": 21,
+          "timestamp_s": 0.35,
+          "slope_m": 8.272421894463557,
+          "azimuth_rad": 1.8157749899217608,
+          "elevation_rad": -0.07962551162012622
+        },
+        {
+          "station_index": 0,
+          "physics_tick": 11,
+          "timestamp_s": 0.18333333333333332,
+          "slope_m": 8.953848111287126,
+          "azimuth_rad": 1.1071487177940904,
+          "elevation_rad": -0.04625359398080133
+        },
+        {
+          "station_index": 1,
+          "physics_tick": 10,
+          "timestamp_s": 0.16666666666666666,
+          "slope_m": 8.966997490799248,
+          "azimuth_rad": 2.0344439357957027,
+          "elevation_rad": -0.07120995863705792
+        }
+      ]
+    },
+    {
+      "id": "two-shots-from-one-station",
+      "shots": [
+        {
+          "station_index": 0,
+          "physics_tick": 11,
+          "timestamp_s": 0.18333333333333332,
+          "slope_m": 10.00775879005884,
+          "azimuth_rad": 0.9272952180016122,
+          "elevation_rad": -0.03937963130703059
+        },
+        {
+          "station_index": 0,
+          "physics_tick": 13,
+          "timestamp_s": 0.21666666666666667,
+          "slope_m": 10.009413369423806,
+          "azimuth_rad": 0.9272952180016122,
+          "elevation_rad": -0.043372781918854096
+        }
+      ]
+    }
+  ]
+}

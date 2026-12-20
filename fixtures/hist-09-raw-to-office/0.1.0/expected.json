@@ -1,0 +1,61 @@
+{
+  "suite": "hist-09-raw-to-office/0.1.0",
+  "cases": [
+    {
+      "id": "confirmed-east",
+      "mean_enu_m": [
+        501347,
+        7401655,
+        128.7
+      ],
+      "repeat_3d_m": 0.04,
+      "horizontal_offset_m": 2,
+      "resolved": true,
+      "displaced": true
+    },
+    {
+      "id": "reobserve",
+      "mean_enu_m": [
+        501347,
+        7401655,
+        128.7
+      ],
+      "repeat_3d_m": 0.1,
+      "horizontal_offset_m": 2,
+      "resolved": false,
+      "displaced": false
+    },
+    {
+      "id": "repeat-without-displacement",
+      "mean_enu_m": [
+        501346.4,
+        7401655,
+        128.7
+      ],
+      "repeat_3d_m": 0.04,
+      "horizontal_offset_m": 1.4,
+      "resolved": true,
+      "displaced": false
+    },
+    {
+      "id": "latest-each-station-not-list-order",
+      "mean_enu_m": [
+        501347,
+        7401655,
+        128.7
+      ],
+      "repeat_3d_m": 0.04,
+      "horizontal_offset_m": 2,
+      "resolved": true,
+      "displaced": true
+    },
+    {
+      "id": "two-shots-from-one-station",
+      "mean_enu_m": null,
+      "repeat_3d_m": null,
+      "horizontal_offset_m": null,
+      "resolved": false,
+      "displaced": false
+    }
+  ]
+}
