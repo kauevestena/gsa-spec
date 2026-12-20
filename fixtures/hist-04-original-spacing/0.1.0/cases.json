@@ -1,0 +1,246 @@
+{
+  "suite": "hist-04-original-spacing/0.1.0",
+  "mission": "HIST-04",
+  "source_metric": "distance_3d",
+  "limit_m": 0.15,
+  "ordered_pairs": [
+    [
+      "sign_01",
+      "sign_02"
+    ],
+    [
+      "sign_02",
+      "sign_03"
+    ],
+    [
+      "sign_03",
+      "sign_04"
+    ],
+    [
+      "sign_04",
+      "sign_05"
+    ],
+    [
+      "sign_05",
+      "sign_06"
+    ],
+    [
+      "sign_06",
+      "sign_07"
+    ],
+    [
+      "sign_07",
+      "sign_08"
+    ],
+    [
+      "sign_08",
+      "sign_09"
+    ],
+    [
+      "sign_09",
+      "sign_10"
+    ],
+    [
+      "sign_10",
+      "sign_11"
+    ],
+    [
+      "sign_11",
+      "sign_12"
+    ]
+  ],
+  "synthetic_reference_m": {
+    "sign_01": [
+      0,
+      0,
+      0
+    ],
+    "sign_02": [
+      10,
+      0,
+      0
+    ],
+    "sign_03": [
+      20,
+      0,
+      0
+    ],
+    "sign_04": [
+      30,
+      0,
+      0
+    ],
+    "sign_05": [
+      40,
+      0,
+      0
+    ],
+    "sign_06": [
+      50,
+      0,
+      0
+    ],
+    "sign_07": [
+      60,
+      0,
+      0
+    ],
+    "sign_08": [
+      70,
+      0,
+      0
+    ],
+    "sign_09": [
+      80,
+      0,
+      0
+    ],
+    "sign_10": [
+      90,
+      0,
+      0
+    ],
+    "sign_11": [
+      100,
+      0,
+      0
+    ],
+    "sign_12": [
+      110,
+      0,
+      0
+    ]
+  },
+  "cases": [
+    {
+      "id": "uniform_vertical_shift",
+      "east_step_m": 10,
+      "alternating_up_m": [
+        2,
+        2
+      ],
+      "include": [
+        "sign_01",
+        "sign_02",
+        "sign_03",
+        "sign_04",
+        "sign_05",
+        "sign_06",
+        "sign_07",
+        "sign_08",
+        "sign_09",
+        "sign_10",
+        "sign_11",
+        "sign_12"
+      ],
+      "pairs": 11,
+      "expected_rmse_m": 0,
+      "passes_metric": true
+    },
+    {
+      "id": "uneven_vertical_error",
+      "east_step_m": 10,
+      "alternating_up_m": [
+        0,
+        2
+      ],
+      "include": [
+        "sign_01",
+        "sign_02",
+        "sign_03",
+        "sign_04",
+        "sign_05",
+        "sign_06",
+        "sign_07",
+        "sign_08",
+        "sign_09",
+        "sign_10",
+        "sign_11",
+        "sign_12"
+      ],
+      "pairs": 11,
+      "expected_rmse_m": 0.198039027185569,
+      "passes_metric": false
+    },
+    {
+      "id": "at_limit",
+      "east_step_m": 10.15,
+      "alternating_up_m": [
+        0,
+        0
+      ],
+      "include": [
+        "sign_01",
+        "sign_02",
+        "sign_03",
+        "sign_04",
+        "sign_05",
+        "sign_06",
+        "sign_07",
+        "sign_08",
+        "sign_09",
+        "sign_10",
+        "sign_11",
+        "sign_12"
+      ],
+      "pairs": 11,
+      "expected_rmse_m": 0.15,
+      "passes_metric": true
+    },
+    {
+      "id": "beyond_limit",
+      "east_step_m": 10.151,
+      "alternating_up_m": [
+        0,
+        0
+      ],
+      "include": [
+        "sign_01",
+        "sign_02",
+        "sign_03",
+        "sign_04",
+        "sign_05",
+        "sign_06",
+        "sign_07",
+        "sign_08",
+        "sign_09",
+        "sign_10",
+        "sign_11",
+        "sign_12"
+      ],
+      "pairs": 11,
+      "expected_rmse_m": 0.151,
+      "passes_metric": false
+    },
+    {
+      "id": "nonconsecutive_is_not_a_pair",
+      "east_step_m": 10,
+      "alternating_up_m": [
+        0,
+        0
+      ],
+      "include": [
+        "sign_01",
+        "sign_03"
+      ],
+      "pairs": 0,
+      "expected_rmse_m": null,
+      "passes_metric": false
+    },
+    {
+      "id": "adjacent_pair_is_not_delivery",
+      "east_step_m": 10,
+      "alternating_up_m": [
+        0,
+        0
+      ],
+      "include": [
+        "sign_01",
+        "sign_02"
+      ],
+      "pairs": 1,
+      "expected_rmse_m": 0,
+      "passes_metric": true
+    }
+  ]
+}

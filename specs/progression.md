@@ -125,7 +125,7 @@ The City Hall briefing names the scooter survey corridor **Commerce Avenue** ([E
 | QC | Require all 12 signs to meet 92% completeness, at least 85% usable images, relative spacing RMSE at most 0.15 m, privacy redaction, and valid `gsa_bundle_v1` format. A missing sign or absent valid check pairs blocks settlement. Ordinary and calm use the same criteria. |
 | Settlement | Record 900 Coords, 180 XP and 10 reputation once at the teaching base reward. Accepted delivery closes Act 1 and unlocks car purchase and the Port and Waterfront sectors. The original contract has no immediate successor mission ID. |
 
-Verify that capture can recover from glare without loosening the survey thresholds, and that delivery, replay and reload preserve the unlocks. Actual sector access, geography and native client playtesting remain open.
+Verify that capture can recover from glare without loosening the survey thresholds, and that delivery, replay and reload preserve the unlocks. Actual sector access, geography and native client playtesting remain open. The [original sign spacing fixture](hist-04-original-spacing.md) records the playable 3D reference check without choosing a port-specific fit.
 
 ## HIST-05 · Bus Corridor — adaptation handoff (proposed)
 
