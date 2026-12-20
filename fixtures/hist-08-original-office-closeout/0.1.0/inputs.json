@@ -1,0 +1,14 @@
+{
+  "suite": "hist-08-original-office-closeout/0.1.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "cases": [
+    {"id": "no-protected-upload", "protected_batches": 0, "eligible_raw_returns": 0, "retained_after_recipe": 0, "inside_pavement": 0, "cloud_pass": false, "filter_selected": false},
+    {"id": "batch-but-no-eligible-raw", "protected_batches": 1, "eligible_raw_returns": 0, "retained_after_recipe": 0, "inside_pavement": 0, "cloud_pass": false, "filter_selected": true},
+    {"id": "filter-removes-all", "protected_batches": 1, "eligible_raw_returns": 8, "retained_after_recipe": 0, "inside_pavement": 0, "cloud_pass": false, "filter_selected": true},
+    {"id": "crop-excludes-all", "protected_batches": 2, "eligible_raw_returns": 20, "retained_after_recipe": 18, "inside_pavement": 0, "cloud_pass": false, "filter_selected": true},
+    {"id": "geometry-pass-recipe-off", "protected_batches": 1, "eligible_raw_returns": 6200, "retained_after_recipe": 6200, "inside_pavement": 6200, "cloud_pass": true, "filter_selected": false},
+    {"id": "geometry-fail-recipe-off", "protected_batches": 1, "eligible_raw_returns": 241, "retained_after_recipe": 241, "inside_pavement": 201, "cloud_pass": false, "filter_selected": false},
+    {"id": "geometry-fail-recipe-on", "protected_batches": 1, "eligible_raw_returns": 6206, "retained_after_recipe": 6100, "inside_pavement": 6032, "cloud_pass": false, "filter_selected": true},
+    {"id": "all-quality-gates-pass", "protected_batches": 2, "eligible_raw_returns": 6500, "retained_after_recipe": 6290, "inside_pavement": 6240, "cloud_pass": true, "filter_selected": true}
+  ]
+}
