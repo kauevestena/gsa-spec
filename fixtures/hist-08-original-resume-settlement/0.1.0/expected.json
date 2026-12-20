@@ -1,0 +1,16 @@
+{
+  "suite": "hist-08-original-resume-settlement/0.1.0",
+  "columns": [
+    "active_state", "completed", "new_credits", "saved_filter", "shown_report",
+    "outcome", "protected_batch_count", "rain", "night"
+  ],
+  "steps": [
+    ["rework", false, 0, false, "unfiltered", "city.rain_survey.apply_filter", 3, true, true],
+    ["rework", false, 0, true, "unfiltered", "filter_toggled", 3, true, true],
+    ["rework", false, 0, true, null, "restored", 3, true, true],
+    [null, true, 1, false, "filtered", "settled", 3, true, true],
+    [null, true, 1, false, null, "restored", 3, true, true],
+    [null, true, 1, false, null, "city.story.completed", 3, true, true],
+    [null, true, 1, false, null, "city.office.no_contract", 3, true, true]
+  ]
+}

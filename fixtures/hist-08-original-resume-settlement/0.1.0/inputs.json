@@ -1,0 +1,21 @@
+{
+  "suite": "hist-08-original-resume-settlement/0.1.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "initial": {
+    "mission": "HIST-08",
+    "contract_state": "rework",
+    "rain": true,
+    "night": true,
+    "filter": false,
+    "protected_batches": ["west", "middle", "east"]
+  },
+  "actions": [
+    "review_and_deliver",
+    "toggle_filter",
+    "save_and_reload",
+    "review_and_deliver",
+    "save_and_reload",
+    "start_same_story",
+    "review_and_deliver"
+  ]
+}
