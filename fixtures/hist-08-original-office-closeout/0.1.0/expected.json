@@ -1,0 +1,13 @@
+{
+  "suite": "hist-08-original-office-closeout/0.1.0",
+  "reports": {
+    "no-protected-upload": {"report_available": false, "format_valid": null, "passed": false, "removed_by_recipe": null, "next": "city.office.requires_lidar"},
+    "batch-but-no-eligible-raw": {"report_available": true, "format_valid": false, "passed": false, "removed_by_recipe": 0, "next": "city.rain_survey.cloud_rework"},
+    "filter-removes-all": {"report_available": true, "format_valid": true, "passed": false, "removed_by_recipe": 8, "next": "city.rain_survey.cloud_rework"},
+    "crop-excludes-all": {"report_available": true, "format_valid": true, "passed": false, "removed_by_recipe": 2, "next": "city.rain_survey.cloud_rework"},
+    "geometry-pass-recipe-off": {"report_available": true, "format_valid": true, "passed": false, "removed_by_recipe": 0, "next": "city.rain_survey.apply_filter"},
+    "geometry-fail-recipe-off": {"report_available": true, "format_valid": true, "passed": false, "removed_by_recipe": 0, "next": "city.rain_survey.apply_filter"},
+    "geometry-fail-recipe-on": {"report_available": true, "format_valid": true, "passed": false, "removed_by_recipe": 106, "next": "city.rain_survey.cloud_rework"},
+    "all-quality-gates-pass": {"report_available": true, "format_valid": true, "passed": true, "removed_by_recipe": 210, "next": "settlement_eligible"}
+  }
+}
