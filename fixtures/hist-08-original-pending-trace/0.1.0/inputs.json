@@ -1,0 +1,32 @@
+{
+  "suite": "hist-08-original-pending-trace/0.1.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "state_columns": ["pending_returns", "pending_slices", "protected_returns", "free_units"],
+  "slice_columns": ["tick", "measured_ranges_m", "rack_needs_calibration", "remaining_autonomy_s", "gimbalina_fled"],
+  "traces": {
+    "after_range_cutoff": {
+      "initial": [999, 9, 0, 0],
+      "slices": [
+        [40, [6.001, 6.0], true, 10, false],
+        [41, [6.001], false, 0, false],
+        [42, [5.99, 5.98], false, 10, false]
+      ]
+    },
+    "atomic_contract_limit": {
+      "initial": [15998, 110, 144000, 1],
+      "slices": [
+        [50, [6.0, 5.995, 6.001], false, 10, false],
+        [51, [5.99], false, 10, false],
+        [52, [6.01], false, 10, true]
+      ]
+    },
+    "zero_charge_needs_autonomy": {
+      "initial": [999, 9, 0, 0],
+      "slices": [
+        [60, [6.0], false, 0, false],
+        [61, [6.0], false, 10, true],
+        [62, [5.9], false, 10, false]
+      ]
+    }
+  }
+}
