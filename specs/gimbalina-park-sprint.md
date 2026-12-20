@@ -28,3 +28,5 @@ This reference does not select a route in either adaptation, grant a reward, mak
 [Fixture 0.1.0](../fixtures/park-sprint-replay/0.1.0/cases.json) pins the original local east/north gate offsets relative to the start, timed crossings (including the 27.75 s witness), stability boundaries, bicycle and handcart medals, and failure cases. Each prepared tuple contains physical elapsed seconds, the previous horizontal position, and the new horizontal position. Angles are residual pitch and roll in degrees. Uniform traces divide each gate-to-gate leg into the stated number of equal steps. Their initial approach ends exactly at the start and contributes neither time nor samples.
 
 Read the expected fields after computing the result. The replay tests the activity state only; it does not reproduce steering, Gimbalina’s stabilizer, park geometry in a port, traffic, records or rewards. Run `python -m unittest discover -s tests -p test_park_sprint_replay.py`.
+
+See the [original head-attitude reference](gimbalina-head-attitude.md) for the separate bicycle banking and residual-tilt inputs to this scorer.
