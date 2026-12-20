@@ -1,0 +1,14 @@
+{
+  "suite": "hist-09-original-layout/0.1.0",
+  "frame": "original fictional Sao Datum ENU metres",
+  "missions": ["HIST-09"],
+  "sites": [
+    {"id": "serra_divisa_marco_01", "published_prism_enu_m": [501345, 7401655, 128.700], "station_a_ground_enu_m": [501341, 7401647, 127.664], "station_b_ground_enu_m": [501349, 7401647, 127.888]},
+    {"id": "serra_divisa_marco_02", "published_prism_enu_m": [501430, 7401620, 130.100], "station_a_ground_enu_m": [501426, 7401612, 129.064], "station_b_ground_enu_m": [501434, 7401612, 129.288]},
+    {"id": "serra_divisa_marco_03", "published_prism_enu_m": [501515, 7401655, 133.460], "station_a_ground_enu_m": [501511, 7401647, 132.424], "station_b_ground_enu_m": [501519, 7401647, 132.648]},
+    {"id": "serra_divisa_marco_04", "published_prism_enu_m": [501600, 7401620, 134.860], "station_a_ground_enu_m": [501596, 7401612, 133.824], "station_b_ground_enu_m": [501604, 7401612, 134.048]},
+    {"id": "serra_divisa_marco_05", "published_prism_enu_m": [501685, 7401655, 138.220], "station_a_ground_enu_m": [501681, 7401647, 137.184], "station_b_ground_enu_m": [501689, 7401647, 137.408]},
+    {"id": "serra_divisa_marco_06", "published_prism_enu_m": [501770, 7401620, 139.620], "station_a_ground_enu_m": [501766, 7401612, 138.584], "station_b_ground_enu_m": [501774, 7401612, 138.808]}
+  ],
+  "upload_pad_ground_enu_m": [[501305, 7401608, 125.564], [501810, 7401608, 139.704]]
+}
