@@ -1,0 +1,7 @@
+# HIST-08 original Waterfront range stations
+
+The original **Night of Rain** range observations are marked `waterfront_rain_avenue`. [The original station selection](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/World/WaterfrontRainSurvey.cs#L57-L73) uses 31 station origins at 10 m intervals across the nominal 300 m avenue. Origin 0 is at easting 501,350 m. All origins sit 3.8 m north of the centreline at northing 7,400,839.8 m and Up 100 m. These are range-frame origins, not the four marked upload pads or the 99.65 m pavement level.
+
+The code maps easting to the closest station index, rounds exact half intervals to the even index, and clamps to 0–30. At easting 501,355 m it still uses 0; at 501,365 m it uses 2. The two outer approach pads map to 0 and 30, not to extra stations. Selecting a station is not permission to record or upload: the original pose solver also rejects a station outside 0–30 or an observation bearing a tunnel zero-velocity portal marker. This record does not change the tunnel's rules.
+
+The [source fixture](../fixtures/hist-08-original-range-stations/0.1.0/stations.json) checks four origins and 12 easting probes, including both kinds of midpoint tie and both clamped approaches. It does not test range inversion, covariance, acquisition timing, weather, Office review, mission scoring or live port geometry. See the [original avenue layout](hist-08-original-layout.md) for the separate lane, upload pads and raised checks.
