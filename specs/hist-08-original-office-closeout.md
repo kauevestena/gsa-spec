@@ -8,3 +8,5 @@ This reference documents the original work expected after offload. It is not an 
 4. A report passes only if the cloud passes, the filter is selected, and format is valid. Failed reports give the original filter prompt when the filter was off, or cloud rework when it was on. The latter may point to 25 m sections that need recollection. A passing quality report is eligible for the original settlement path, not proof of an awarded payout; [the contract-state transition and settlement both still have to succeed](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityContractDelivery.cs#L386-L413).
 
 The [boundary probes](../fixtures/hist-08-original-office-closeout/0.1.0/inputs.json) supply the geometry verdict from the separate scientific checks and isolate the original closeout decisions. They do not test storage, the actual filter, campaign state, GUI, timing or transfer integrity. No simulated rain flag enters the review.
+
+The [cumulative prepared Office fixture](hist-08-original-cumulative-office.md) checks the full-size result from the same protected evidence with both recipe settings.
