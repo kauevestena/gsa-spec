@@ -1,0 +1,21 @@
+{
+  "suite": "hist-08-original-pending-trace/0.1.0",
+  "result_columns": ["outcome", "pending_returns", "pending_slices", "units_taken", "cumulative_capacity_rejections", "retained_new_sample_ids", "new_slice_rack_needs_calibration"],
+  "traces": {
+    "after_range_cutoff": [
+      ["append", 1000, 10, 0, 0, [40960], true],
+      ["empty", 1000, 10, 0, 0, [], null],
+      ["capacity", 1000, 10, 0, 1, [], null]
+    ],
+    "atomic_contract_limit": [
+      ["append", 16000, 111, 0, 0, [51200, 51201], false],
+      ["capacity", 16000, 111, 0, 1, [], null],
+      ["empty", 16000, 111, 0, 1, [], null]
+    ],
+    "zero_charge_needs_autonomy": [
+      ["capacity", 999, 9, 0, 1, [], null],
+      ["capacity", 999, 9, 0, 2, [], null],
+      ["append", 1000, 10, 0, 2, [63488], false]
+    ]
+  }
+}
