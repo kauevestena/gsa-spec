@@ -1,0 +1,22 @@
+{
+  "suite": "hist-08-original-office-crop/0.1.0",
+  "mission": "HIST-08",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "bounds_east_north_m": [[501350, 7400834], [501650, 7400838]],
+  "road_up_m": 99.65,
+  "elevation_tolerance_m": 0.4,
+  "probes": [
+    {"id": "west-approach-pad", "point_enu_m": [501342, 7400836, 100], "in_lane": true, "in_office_crop": false},
+    {"id": "east-approach-pad", "point_enu_m": [501658, 7400836, 100], "in_lane": true, "in_office_crop": false},
+    {"id": "west-lower-corner", "point_enu_m": [501350, 7400834, 99.65], "in_lane": true, "in_office_crop": true},
+    {"id": "east-upper-corner", "point_enu_m": [501650, 7400838, 99.65], "in_lane": true, "in_office_crop": true},
+    {"id": "one-centimetre-west", "point_enu_m": [501349.99, 7400836, 99.65], "in_lane": true, "in_office_crop": false},
+    {"id": "one-centimetre-east", "point_enu_m": [501650.01, 7400836, 99.65], "in_lane": true, "in_office_crop": false},
+    {"id": "on-asphalt-outside-lane", "point_enu_m": [501500, 7400838.01, 99.65], "in_lane": false, "in_office_crop": false},
+    {"id": "lower-inside", "point_enu_m": [501500, 7400836, 99.26], "in_lane": true, "in_office_crop": true},
+    {"id": "upper-inside", "point_enu_m": [501500, 7400836, 100.04], "in_lane": true, "in_office_crop": true},
+    {"id": "lower-outside", "point_enu_m": [501500, 7400836, 99.24], "in_lane": true, "in_office_crop": false},
+    {"id": "upper-outside", "point_enu_m": [501500, 7400836, 100.06], "in_lane": true, "in_office_crop": false},
+    {"id": "raised-check-return", "point_enu_m": [501600, 7400836, 99.77], "in_lane": true, "in_office_crop": true}
+  ]
+}
