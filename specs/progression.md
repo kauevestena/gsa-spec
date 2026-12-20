@@ -148,6 +148,7 @@ The [original city contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fd
 Example: accept on day 1 at 16:15. The lane is closed, but opens on day 2 at 10:00, **17 h 45 min** after acceptance. The recommended deadline is day 2 at **22:15**, and expiry is day 3 at **04:15**. The next lane opening on day 3 at 10:00 is already too late for that contract. These are original timing witnesses, not a new port reward schedule or evidence that either port implements live expiry or settlement.
 
 Replay a closed-lane attempt, an open-window collection with a missing stop, and an approved inventory that still fails full-product acceptance for incomplete continuous coverage. Replay a corrected/control-aided full product with independent checks and verify settlement after reload. If provided, ordinary and calm entries must preserve the same declared acceptance stage and progression. Exact port geometry, port time/reward implementation and native client evidence remain open.
+The [original corridor layout](hist-05-original-layout.md) records the two 230 m legs, original inclusive lane bounds, and six roadside sign centers without choosing adaptation geometry.
 
 ## HIST-06 · The Tunnel — mission acceptance profile
 

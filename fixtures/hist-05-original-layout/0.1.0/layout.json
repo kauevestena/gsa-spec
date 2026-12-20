@@ -1,0 +1,33 @@
+{
+  "suite": "hist-05-original-layout/0.1.0",
+  "frame": "original fictional Sao Datum ENU metres",
+  "mission": "HIST-05",
+  "area": "port_waterfront_bus_corridor",
+  "lane_half_width_m": 2.25,
+  "legs_enu_m": [
+    {"id": "port", "start": [500900, 7401130, 100], "end": [500900, 7400900, 100]},
+    {"id": "waterfront", "start": [500900, 7400900, 100], "end": [501130, 7400900, 100]}
+  ],
+  "stop_signs": [
+    {"id": "bus_stop_port_01", "region": "port", "center_enu_m": [500906, 7401030, 102]},
+    {"id": "bus_stop_port_02", "region": "port", "center_enu_m": [500906, 7401070, 102]},
+    {"id": "bus_stop_port_03", "region": "port", "center_enu_m": [500906, 7401110, 102]},
+    {"id": "bus_stop_waterfront_01", "region": "waterfront", "center_enu_m": [501030, 7400906, 102]},
+    {"id": "bus_stop_waterfront_02", "region": "waterfront", "center_enu_m": [501070, 7400906, 102]},
+    {"id": "bus_stop_waterfront_03", "region": "waterfront", "center_enu_m": [501110, 7400906, 102]}
+  ],
+  "horizontal_probes": [
+    {"id": "shared-corner", "point_enu_m": [500900, 7400900, 100], "in_lane": true},
+    {"id": "port-inclusive-edge", "point_enu_m": [500902.25, 7401050, 100], "in_lane": true},
+    {"id": "port-outside-edge", "point_enu_m": [500902.251, 7401050, 100], "in_lane": false},
+    {"id": "waterfront-inclusive-edge", "point_enu_m": [501030, 7400897.75, 100], "in_lane": true},
+    {"id": "waterfront-outside-edge", "point_enu_m": [501030, 7400897.749, 100], "in_lane": false},
+    {"id": "square-port-end", "point_enu_m": [500897.75, 7401132.25, 100], "in_lane": true},
+    {"id": "beyond-port-end", "point_enu_m": [500900, 7401132.251, 100], "in_lane": false},
+    {"id": "square-waterfront-end", "point_enu_m": [501132.25, 7400897.75, 100], "in_lane": true},
+    {"id": "inner-corner-gap", "point_enu_m": [500902.251, 7400902.251, 100], "in_lane": false},
+    {"id": "height-does-not-select-lane", "point_enu_m": [500900, 7401050, 130], "in_lane": true},
+    {"id": "port-stop-not-lane", "point_enu_m": [500906, 7401030, 102], "in_lane": false},
+    {"id": "waterfront-stop-not-lane", "point_enu_m": [501030, 7400906, 102], "in_lane": false}
+  ]
+}
