@@ -12,6 +12,8 @@ Gimbalina accompanies Elias on the early survey routes and helps stabilize the c
 
 When an adaptation simulates this camera mount, residual motion can cause blur during exposure. An animation, costume or stress score alone must not change scientific observations or QC. See the original [mobility requirements](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F03-mobilidade/spec.md#L13-L15), [playable observation and recovery behavior](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-everyday-encounters.md#L21-L27) and [cosmetic boundary](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F18-atividades/spec.md#L13-L15).
 
+The optional [Gimbalina’s Park Sprint](gimbalina-park-sprint.md) is a separate Central Park handling exercise, not a survey acceptance test or a campaign prerequisite.
+
 ### Campaign voices
 
 In the [original authored campaign cues](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L659-L664), **Arnaldo** gives workshop advice: a hard curb strike can shift the sensor alignment, so check calibration at the bench. **Inspector Bia** coaches Elias on quality review: keep independent check references out of the trajectory fit so they can test the result.
