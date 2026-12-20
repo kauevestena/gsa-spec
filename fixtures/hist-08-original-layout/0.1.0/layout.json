@@ -1,0 +1,35 @@
+{
+  "suite": "hist-08-original-layout/0.1.0",
+  "mission": "HIST-08",
+  "area": "waterfront_rain_avenue",
+  "surface": "rain_avenue",
+  "centerline_enu_m": [[501350, 7400836, 99.65], [501650, 7400836, 99.65]],
+  "approach_extension_each_end_m": 8,
+  "survey_lane_half_width_m": 2,
+  "survey_lane_open_height_m": [98, 103],
+  "road_surface_width_m": 13.5,
+  "upload_pads_enu_m": [[501342, 7400836, 100], [501450, 7400836, 100], [501550, 7400836, 100], [501658, 7400836, 100]],
+  "check_panels": [
+    {"id": "RainCheckPanel0", "center_top_enu_m": [501400, 7400836, 99.69], "height_above_road_m": 0.04},
+    {"id": "RainCheckPanel1", "center_top_enu_m": [501500, 7400836, 99.73], "height_above_road_m": 0.08},
+    {"id": "RainCheckPanel2", "center_top_enu_m": [501600, 7400836, 99.77], "height_above_road_m": 0.12}
+  ],
+  "lane_probes": [
+    {"id": "center", "point_enu_m": [501500, 7400836, 100], "in_lane": true},
+    {"id": "west_edge", "point_enu_m": [501342, 7400836, 100], "in_lane": true},
+    {"id": "west_out", "point_enu_m": [501341.99, 7400836, 100], "in_lane": false},
+    {"id": "east_edge", "point_enu_m": [501658, 7400836, 100], "in_lane": true},
+    {"id": "east_out", "point_enu_m": [501658.01, 7400836, 100], "in_lane": false},
+    {"id": "north_edge", "point_enu_m": [501500, 7400838, 100], "in_lane": true},
+    {"id": "north_out", "point_enu_m": [501500, 7400838.01, 100], "in_lane": false},
+    {"id": "south_edge", "point_enu_m": [501500, 7400834, 100], "in_lane": true},
+    {"id": "south_out", "point_enu_m": [501500, 7400833.99, 100], "in_lane": false},
+    {"id": "west_north_corner", "point_enu_m": [501342, 7400838, 100], "in_lane": true},
+    {"id": "east_south_corner", "point_enu_m": [501658, 7400834, 100], "in_lane": true},
+    {"id": "lower_excluded", "point_enu_m": [501500, 7400836, 98], "in_lane": false},
+    {"id": "lower_inside", "point_enu_m": [501500, 7400836, 98.01], "in_lane": true},
+    {"id": "upper_excluded", "point_enu_m": [501500, 7400836, 103], "in_lane": false},
+    {"id": "upper_inside", "point_enu_m": [501500, 7400836, 102.99], "in_lane": true},
+    {"id": "inside_road_outside_lane", "point_enu_m": [501500, 7400842, 100], "in_lane": false}
+  ]
+}

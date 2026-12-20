@@ -1,0 +1,9 @@
+# HIST-08 original Waterfront rain survey layout
+
+This is the original **Night of Rain** avenue reference, not an MTA or OTA map. The coordinates are fictional São Datum ENU metres. See the [original core geometry](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/World/WaterfrontRainSurvey.cs#L8-L51) and the [original Act 2 catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md#L33-L39).
+
+- The nominal centerline runs west to east for **300 m** at northing 7,400,836 m. The authored lane predicate includes **8 m** approach at each end, so it spans **316 m**, not an extra 16 m of contracted survey. Its horizontal edges are inclusive: eastings 501,342–501,658 m with a 2 m half-width. Unlike the [original bus layout](hist-05-original-layout.md), it also requires `98 < U < 103` m. The 13.5 m road surface is wider than the 4 m survey lane.
+- Four authored upload pads sit on the centerline at 8 m before its nominal start, 100 m and 200 m from the start, and 8 m beyond the nominal end. These positions are not the conditions that authorize an upload.
+- The three 2 × 2 m raised check panels sit 50 m, 150 m and 250 m along the centerline. Their tops are 4, 8 and 12 cm above the 99.65 m road, not three different grades for the whole avenue.
+
+The [fixture](../fixtures/hist-08-original-layout/0.1.0/layout.json) includes 16 points exercising horizontal edges, strict vertical limits and the distinction between the road and scan lane. It does not prescribe captures, timing, support vehicles, weather, filtering, route acceptance, or completion in either port. Read the [briefing and recovery handoff](progression.md#hist-08--night-of-rain--briefing-and-recovery-handoff) and the [isolated rain-filter checks](hist-08-rain-filter-conformance.md) separately.
