@@ -1,0 +1,11 @@
+{
+  "suite": "hist-08-original-protected-input/0.1.0",
+  "results": {
+    "mixed-protected": {"batch_ids":["oldest-mixed","A","B","b"], "returns":[["A",0],["B",0],["C",0],["D",2],["E",3],["F",3]]},
+    "receipt-permutation-replay": {"batch_ids":["oldest-mixed","A","B","b"], "returns":[["A",0],["B",0],["C",0],["D",2],["E",3],["F",3]]},
+    "only-ineligible-slices": {"batch_ids":["A"], "returns":[]},
+    "no-protected-lidar-view": {"batch_ids":[], "returns":[]},
+    "no-active-contract": {"batch_ids":[], "returns":[]},
+    "one-receipt": {"batch_ids":["b"], "returns":[["E",0],["F",0]]}
+  }
+}

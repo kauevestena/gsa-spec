@@ -1,0 +1,23 @@
+{
+  "suite": "hist-08-original-protected-input/0.1.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "artifacts": [
+    {"id":"b", "contract":"HIST-08", "stage":"protected", "committed":true, "registered_at_s":20, "committed_at_s":22, "slices":[{"tick":21, "corridor":"waterfront_rain_avenue", "rack_needs_calibration":false, "sample_ids":["E","F"]}]},
+    {"id":"oldest-mixed", "contract":"HIST-08", "stage":"protected", "committed":true, "registered_at_s":10, "committed_at_s":42, "slices":[{"tick":37, "corridor":"waterfront_rain_avenue", "rack_needs_calibration":false, "sample_ids":["A","B"]},{"tick":31, "corridor":"waterfront_rain_avenue", "rack_needs_calibration":false, "sample_ids":["C"]},{"tick":50, "corridor":null, "rack_needs_calibration":false, "sample_ids":["bare-pose"]}]},
+    {"id":"A", "contract":"HIST-08", "stage":"protected", "committed":true, "registered_at_s":20, "committed_at_s":24, "slices":[{"tick":25, "corridor":"waterfront_rain_avenue", "rack_needs_calibration":true, "sample_ids":["needs-calibration"]},{"tick":26, "corridor":"port_viaduct", "rack_needs_calibration":false, "sample_ids":["wrong-range-frame"]}]},
+    {"id":"B", "contract":"HIST-08", "stage":"protected", "committed":true, "registered_at_s":20, "committed_at_s":26, "slices":[{"tick":28, "corridor":"waterfront_rain_avenue", "rack_needs_calibration":false, "sample_ids":["D"]}]},
+    {"id":"unlisted", "contract":"HIST-08", "stage":"protected", "committed":true, "registered_at_s":2, "committed_at_s":7, "slices":[{"tick":2, "corridor":"waterfront_rain_avenue", "rack_needs_calibration":false, "sample_ids":["not-on-receipt"]}]},
+    {"id":"pending", "contract":"HIST-08", "stage":"offloading", "committed":false, "registered_at_s":3, "committed_at_s":null, "slices":[{"tick":3, "corridor":"waterfront_rain_avenue", "rack_needs_calibration":false, "sample_ids":["not-yet-protected"]}]},
+    {"id":"not-committed", "contract":"HIST-08", "stage":"protected", "committed":false, "registered_at_s":4, "committed_at_s":null, "slices":[{"tick":4, "corridor":"waterfront_rain_avenue", "rack_needs_calibration":false, "sample_ids":["not-on-manifest"]}]},
+    {"id":"other-job", "contract":"HIST-07", "stage":"protected", "committed":true, "registered_at_s":5, "committed_at_s":6, "slices":[{"tick":5, "corridor":"waterfront_rain_avenue", "rack_needs_calibration":false, "sample_ids":["wrong-contract"]}]},
+    {"id":"photos", "contract":"HIST-08", "stage":"protected", "committed":true, "registered_at_s":6, "committed_at_s":7, "slices":[]}
+  ],
+  "cases": [
+    {"id":"mixed-protected", "contract":"HIST-08", "receipt_ids":["b","pending","B","not-committed","A","oldest-mixed","other-job","photos"]},
+    {"id":"receipt-permutation-replay", "contract":"HIST-08", "receipt_ids":["photos","oldest-mixed","other-job","B","not-committed","A","pending","b"]},
+    {"id":"only-ineligible-slices", "contract":"HIST-08", "receipt_ids":["A","photos"]},
+    {"id":"no-protected-lidar-view", "contract":"HIST-08", "receipt_ids":["pending","not-committed","other-job","photos"]},
+    {"id":"no-active-contract", "contract":null, "receipt_ids":["oldest-mixed","B","b"]},
+    {"id":"one-receipt", "contract":"HIST-08", "receipt_ids":["b"]}
+  ]
+}
