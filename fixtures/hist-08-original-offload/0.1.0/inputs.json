@@ -1,0 +1,21 @@
+{
+  "suite": "hist-08-original-offload/0.1.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "base": {"active_contract": true, "state_after_clock": "collecting", "pending_returns": 64, "pad": 2, "offset_enu_m": [0, 0, 0], "custody_outcome": "executed"},
+  "cases": [
+    {"id": "pad-3d-boundary", "set": {"offset_enu_m": [0, 0, 8]}},
+    {"id": "pad-looks-near-on-map", "set": {"offset_enu_m": [0, 0, 8.001]}},
+    {"id": "pad-diagonal-over-radius", "set": {"offset_enu_m": [6, 0, 6]}},
+    {"id": "manifest-height-not-a-gate", "set": {"pad": null, "global_unload_offset": [6, 8, 45]}},
+    {"id": "manifest-horizontal-over-radius", "set": {"pad": null, "global_unload_offset": [6, 8.001, 0]}},
+    {"id": "lane-center-but-no-unload", "set": {"offset_enu_m": [35, 0, 0]}},
+    {"id": "no-contract", "set": {"active_contract": false}},
+    {"id": "empty-before-expired", "set": {"pending_returns": 0, "state_after_clock": "expired"}},
+    {"id": "expired-with-data", "set": {"state_after_clock": "expired"}},
+    {"id": "processing-not-collecting", "set": {"state_after_clock": "processing"}},
+    {"id": "accepted-with-data", "set": {"state_after_clock": "accepted"}},
+    {"id": "rework-with-data", "set": {"state_after_clock": "rework"}},
+    {"id": "operation-failed", "set": {"custody_outcome": "failed"}},
+    {"id": "operation-idempotent", "set": {"custody_outcome": "idempotent_no_op"}}
+  ]
+}

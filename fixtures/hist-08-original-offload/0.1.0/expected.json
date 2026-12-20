@@ -1,0 +1,19 @@
+{
+  "suite": "hist-08-original-offload/0.1.0",
+  "results": {
+    "pad-3d-boundary": ["uploaded", 0],
+    "pad-looks-near-on-map": ["upload_location", 64],
+    "pad-diagonal-over-radius": ["upload_location", 64],
+    "manifest-height-not-a-gate": ["uploaded", 0],
+    "manifest-horizontal-over-radius": ["upload_location", 64],
+    "lane-center-but-no-unload": ["upload_location", 64],
+    "no-contract": ["upload_location", 64],
+    "empty-before-expired": ["nothing_to_upload", 0],
+    "expired-with-data": ["expired", 64],
+    "processing-not-collecting": ["processing_failed", 64],
+    "accepted-with-data": ["uploaded", 0],
+    "rework-with-data": ["uploaded", 0],
+    "operation-failed": ["upload_failed", 64],
+    "operation-idempotent": ["uploaded", 0]
+  }
+}
