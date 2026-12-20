@@ -1,0 +1,36 @@
+{
+  "suite":"hist-08-original-field-gate/0.1.0",
+  "source_revision":"bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "baseline":{
+    "mission":"HIST-08","product":"point_cloud","enabled":true,"platform":"pickup",
+    "owned":true,"disabled":false,"rain":true,"calm":false,"active":true,
+    "now_s":75600,"expires_at_s":102600,"rack_needs_calibration":false,
+    "enu_m":[501350,7400836,100]
+  },
+  "probes":[
+    {"id":"accepted-at-21","set":{}},
+    {"id":"calm-keeps-rain","set":{"calm":true}},
+    {"id":"six-hour-due-still-active","set":{"now_s":97200}},
+    {"id":"expiry-equality-still-active","set":{"now_s":102600}},
+    {"id":"after-expiry","set":{"now_s":102600.01}},
+    {"id":"inactive","set":{"active":false}},
+    {"id":"disabled","set":{"disabled":true}},
+    {"id":"unowned","set":{"owned":false}},
+    {"id":"kombi","set":{"platform":"kombi"}},
+    {"id":"van-still-l5","set":{"platform":"van"}},
+    {"id":"lidar-off","set":{"enabled":false}},
+    {"id":"dry-calm","set":{"rain":false,"calm":true}},
+    {"id":"wrong-product","set":{"product":"camera_images"}},
+    {"id":"wrong-mission","set":{"mission":"HIST-07"}},
+    {"id":"outer-pad-in-field-lane","set":{"enu_m":[501342,7400836,100]}},
+    {"id":"just-before-approach","set":{"enu_m":[501341.99,7400836,100]}},
+    {"id":"on-north-lane-edge","set":{"enu_m":[501350,7400838,100]}},
+    {"id":"outside-north-edge","set":{"enu_m":[501350,7400838.01,100]}},
+    {"id":"open-lower-height-bound","set":{"enu_m":[501350,7400836,98]}},
+    {"id":"open-upper-height-bound","set":{"enu_m":[501350,7400836,103]}},
+    {"id":"recorded-but-rack-needs-calibration","set":{"rack_needs_calibration":true}}
+  ],
+  "night_probes_hour":[19.999,20,23.5,0,5.999,6,12],
+  "sample_ticks":[12,17,23,24],
+  "measured_ranges_m":[5.99,6.0,6.01]
+}
