@@ -33,3 +33,26 @@ See the [original head-attitude reference](gimbalina-head-attitude.md) for the s
 
 See also the [original quick-start bicycle controls](gimbalina-sprint-controls.md)
 for flat physical input traces that exercise the same scorer.
+
+## Original promenade landmarks
+
+The [layout fixture](../fixtures/park-sprint-layout/0.1.0/layout.json) ties
+the original start and untimed grid to their local east/north/up offsets.
+The [replay gate coordinates](../fixtures/park-sprint-replay/0.1.0/cases.json)
+remain the source for the five scored crossings. Offset gate posts outside
+the scored half-width; the lane paint is a visual guide, not a barrier or
+an alternative crossing test.
+
+The original south-side promenade stalls are **CALDO DE CANA**, **CAFÉ DO
+PARQUE** and **OFICINA PEDAL**. Keep their names as signs, not mission
+prompts. Their footprint reaches north only to −13.4 m relative to the
+start, just outside the ±13 m sprint corridor. A local-space rehearsal in
+another engine may preserve the layout without reusing the original world
+coordinates as native map coordinates. Do not infer ground elevation,
+collision clearance in a live port, or playable access from these
+prepared offsets alone. See the [original course furniture][furniture]
+and [original race boundary][rules].
+
+Run `python -m unittest discover -s tests -p test_park_sprint_layout.py`.
+
+[furniture]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/Visuals/GimbalinaCourseVisuals.cs#L11-L76
