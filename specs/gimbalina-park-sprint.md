@@ -30,3 +30,6 @@ This reference does not select a route in either adaptation, grant a reward, mak
 Read the expected fields after computing the result. The replay tests the activity state only; it does not reproduce steering, Gimbalina’s stabilizer, park geometry in a port, traffic, records or rewards. Run `python -m unittest discover -s tests -p test_park_sprint_replay.py`.
 
 See the [original head-attitude reference](gimbalina-head-attitude.md) for the separate bicycle banking and residual-tilt inputs to this scorer.
+
+See also the [original quick-start bicycle controls](gimbalina-sprint-controls.md)
+for flat physical input traces that exercise the same scorer.
