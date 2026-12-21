@@ -88,6 +88,10 @@ This fixture is for read-only reference text. It does not define locations, unlo
 
 The [original local album](blooper-album.md) keeps up to 30 prepared, privacy-masked thumbnails. A full album requires explicit replacement of a named entry; a duplicate never evicts another thumbnail. These prepared cases do not capture or export images or award progress.
 
+### Fleet cosmetics
+
+The [original fleet catalog](fleet-cosmetic-catalog.md) records three paints, three stickers and three horns, including the chicken cackle. Catalog choices do not change surveying science. The reference does not add gameplay or purchases.
+
 ## Main loop: mobile mapping
 
 Accept a contract, plan coverage and platform, mount/calibrate sensors, drive or walk acquisition routes, download immutable observations, process the product, review QC and recollect if required, then deliver and earn Coords or equipment/region access. Driving, planning and measurement quality are the main challenges. Arcade and Technical provide different assistance, not different science. See [MMS requirements](mms.md) for the primary playable slice.
