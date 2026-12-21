@@ -218,6 +218,8 @@ Fieldwork can draw a pursuit in the normal route. Calm City removes the pursuit,
 
 This handoff records the briefing and narrative consequence. It does not choose an acceptance profile, station or route geometry, or certify either port as playable.
 
+The [protected Office replay](hist-09-protected-office.md) records the original all-six-mark gate using protected A/B observations only, without adding a port mission or settlement.
+
 The [original station layout](hist-09-original-layout.md) records the six historical prism points, their A/B ground stations and the two upload pads without selecting port geometry.
 The [original station-shot reference](hist-09-station-shot-conformance.md) records the east-origin azimuth, signed elevation, and instrument height used to reduce each individual reading.
 The [original per-mark Office replay](hist-09-boundary-pair-conformance.md) demonstrates two-station repeatability and horizontal discrepancy without editing the published record.

@@ -1,0 +1,85 @@
+{
+  "suite": "hist-09-protected-office/0.1.0",
+  "results": [
+    {
+      "id": "pending-only",
+      "reviewed": false,
+      "feedback_key": "city.office.upload_first"
+    },
+    {
+      "id": "sixth-pair-still-in-field",
+      "protected_shots_reviewed": 10,
+      "paired_marks": 5,
+      "resolved_marks": 5,
+      "displaced_marks": 5,
+      "maximum_repeat_m": 0.04,
+      "repeat_status": "insufficient_data",
+      "quality_passed": false,
+      "failure_keys": [
+        "city.boundary.recollect",
+        "city.boundary.unconfirmed"
+      ],
+      "recollect": [
+        {
+          "site_id": "serra_divisa_marco_06",
+          "reason_key": "city.boundary.recollect"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "all-six-protected-with-excluded-inputs",
+      "protected_shots_reviewed": 12,
+      "paired_marks": 6,
+      "resolved_marks": 6,
+      "displaced_marks": 6,
+      "maximum_repeat_m": 0.04,
+      "repeat_status": "passed",
+      "quality_passed": true,
+      "failure_keys": [],
+      "recollect": [],
+      "reviewed": true
+    },
+    {
+      "id": "resolved-but-not-displaced",
+      "protected_shots_reviewed": 14,
+      "paired_marks": 6,
+      "resolved_marks": 6,
+      "displaced_marks": 5,
+      "maximum_repeat_m": 0.04,
+      "repeat_status": "passed",
+      "quality_passed": false,
+      "failure_keys": [
+        "city.boundary.unconfirmed"
+      ],
+      "recollect": [
+        {
+          "site_id": "serra_divisa_marco_06",
+          "reason_key": "city.boundary.unconfirmed"
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "new-protected-b-needs-repeat",
+      "protected_shots_reviewed": 13,
+      "paired_marks": 6,
+      "resolved_marks": 5,
+      "displaced_marks": 5,
+      "maximum_repeat_m": 0.1,
+      "repeat_status": "failed",
+      "quality_passed": false,
+      "failure_keys": [
+        "city.boundary.recollect",
+        "city.boundary.unconfirmed"
+      ],
+      "recollect": [
+        {
+          "site_id": "serra_divisa_marco_04",
+          "reason_key": "city.boundary.recollect"
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "suite": "hist-09-protected-office/0.1.0",
+  "scope": "synthetic_reduced_enu_review_only_no_mission_settlement",
+  "original_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "references": [
+    {
+      "id": "serra_divisa_marco_01",
+      "published_prism_enu_m": [
+        501345,
+        7401655,
+        128.7
+      ]
+    },
+    {
+      "id": "serra_divisa_marco_02",
+      "published_prism_enu_m": [
+        501430,
+        7401620,
+        130.1
+      ]
+    },
+    {
+      "id": "serra_divisa_marco_03",
+      "published_prism_enu_m": [
+        501515,
+        7401655,
+        133.46
+      ]
+    },
+    {
+      "id": "serra_divisa_marco_04",
+      "published_prism_enu_m": [
+        501600,
+        7401620,
+        134.86
+      ]
+    },
+    {
+      "id": "serra_divisa_marco_05",
+      "published_prism_enu_m": [
+        501685,
+        7401655,
+        138.22
+      ]
+    },
+    {
+      "id": "serra_divisa_marco_06",
+      "published_prism_enu_m": [
+        501770,
+        7401620,
+        139.62
+      ]
+    }
+  ],
+  "shot_sets": {
+    "five": [
+      {
+        "site_id": "serra_divisa_marco_01",
+        "station": "A",
+        "physics_tick": 1,
+        "observed_enu_m": [
+          501347,
+          7401655,
+          128.72
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_01",
+        "station": "B",
+        "physics_tick": 2,
+        "observed_enu_m": [
+          501347,
+          7401655,
+          128.68
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_02",
+        "station": "A",
+        "physics_tick": 3,
+        "observed_enu_m": [
+          501432,
+          7401620,
+          130.12
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_02",
+        "station": "B",
+        "physics_tick": 4,
+        "observed_enu_m": [
+          501432,
+          7401620,
+          130.08
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_03",
+        "station": "A",
+        "physics_tick": 5,
+        "observed_enu_m": [
+          501517,
+          7401655,
+          133.48
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_03",
+        "station": "B",
+        "physics_tick": 6,
+        "observed_enu_m": [
+          501517,
+          7401655,
+          133.44
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_04",
+        "station": "A",
+        "physics_tick": 7,
+        "observed_enu_m": [
+          501602,
+          7401620,
+          134.88
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_04",
+        "station": "B",
+        "physics_tick": 8,
+        "observed_enu_m": [
+          501602,
+          7401620,
+          134.84
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_05",
+        "station": "A",
+        "physics_tick": 9,
+        "observed_enu_m": [
+          501687,
+          7401655,
+          138.24
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_05",
+        "station": "B",
+        "physics_tick": 10,
+        "observed_enu_m": [
+          501687,
+          7401655,
+          138.2
+        ]
+      }
+    ],
+    "six": [
+      {
+        "site_id": "serra_divisa_marco_06",
+        "station": "A",
+        "physics_tick": 11,
+        "observed_enu_m": [
+          501772,
+          7401620,
+          139.64
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_06",
+        "station": "B",
+        "physics_tick": 12,
+        "observed_enu_m": [
+          501772,
+          7401620,
+          139.6
+        ]
+      }
+    ],
+    "other": [
+      {
+        "site_id": "serra_divisa_marco_01",
+        "station": "B",
+        "physics_tick": 40,
+        "observed_enu_m": [
+          501347,
+          7401655,
+          128.57
+        ]
+      }
+    ],
+    "unreceipted": [
+      {
+        "site_id": "serra_divisa_marco_02",
+        "station": "B",
+        "physics_tick": 41,
+        "observed_enu_m": [
+          501432,
+          7401620,
+          129.97
+        ]
+      }
+    ],
+    "pending_new": [
+      {
+        "site_id": "serra_divisa_marco_03",
+        "station": "B",
+        "physics_tick": 42,
+        "observed_enu_m": [
+          501517,
+          7401655,
+          133.33
+        ]
+      }
+    ],
+    "low_pair": [
+      {
+        "site_id": "serra_divisa_marco_06",
+        "station": "A",
+        "physics_tick": 61,
+        "observed_enu_m": [
+          501770.9,
+          7401620,
+          139.64
+        ]
+      },
+      {
+        "site_id": "serra_divisa_marco_06",
+        "station": "B",
+        "physics_tick": 62,
+        "observed_enu_m": [
+          501770.9,
+          7401620,
+          139.6
+        ]
+      }
+    ],
+    "bad_b": [
+      {
+        "site_id": "serra_divisa_marco_04",
+        "station": "B",
+        "physics_tick": 80,
+        "observed_enu_m": [
+          501602,
+          7401620,
+          134.78
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "pending-only",
+      "active_contract": "hist-09",
+      "receipted_batch_ids": [],
+      "protected_batches": [],
+      "pending_shot_sets": [
+        "five",
+        "six"
+      ]
+    },
+    {
+      "id": "sixth-pair-still-in-field",
+      "active_contract": "hist-09",
+      "receipted_batch_ids": [
+        "five-p"
+      ],
+      "protected_batches": [
+        {
+          "batch_id": "five-p",
+          "contract": "hist-09",
+          "shot_set": "five"
+        }
+      ],
+      "pending_shot_sets": [
+        "six"
+      ]
+    },
+    {
+      "id": "all-six-protected-with-excluded-inputs",
+      "active_contract": "hist-09",
+      "receipted_batch_ids": [
+        "five-p",
+        "six-p",
+        "foreign-p"
+      ],
+      "protected_batches": [
+        {
+          "batch_id": "five-p",
+          "contract": "hist-09",
+          "shot_set": "five"
+        },
+        {
+          "batch_id": "six-p",
+          "contract": "hist-09",
+          "shot_set": "six"
+        },
+        {
+          "batch_id": "foreign-p",
+          "contract": "not-hist-09",
+          "shot_set": "other"
+        },
+        {
+          "batch_id": "unreceipted-p",
+          "contract": "hist-09",
+          "shot_set": "unreceipted"
+        }
+      ],
+      "pending_shot_sets": [
+        "pending_new"
+      ]
+    },
+    {
+      "id": "resolved-but-not-displaced",
+      "active_contract": "hist-09",
+      "receipted_batch_ids": [
+        "five-p",
+        "six-p",
+        "low-p"
+      ],
+      "protected_batches": [
+        {
+          "batch_id": "low-p",
+          "contract": "hist-09",
+          "shot_set": "low_pair"
+        },
+        {
+          "batch_id": "five-p",
+          "contract": "hist-09",
+          "shot_set": "five"
+        },
+        {
+          "batch_id": "six-p",
+          "contract": "hist-09",
+          "shot_set": "six"
+        }
+      ],
+      "pending_shot_sets": []
+    },
+    {
+      "id": "new-protected-b-needs-repeat",
+      "active_contract": "hist-09",
+      "receipted_batch_ids": [
+        "new-p",
+        "five-p",
+        "six-p"
+      ],
+      "protected_batches": [
+        {
+          "batch_id": "new-p",
+          "contract": "hist-09",
+          "shot_set": "bad_b"
+        },
+        {
+          "batch_id": "five-p",
+          "contract": "hist-09",
+          "shot_set": "five"
+        },
+        {
+          "batch_id": "six-p",
+          "contract": "hist-09",
+          "shot_set": "six"
+        }
+      ],
+      "pending_shot_sets": []
+    }
+  ]
+}
