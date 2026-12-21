@@ -88,6 +88,10 @@ This fixture is for read-only reference text. It does not define locations, unlo
 
 The [original local album](blooper-album.md) keeps up to 30 prepared, privacy-masked thumbnails. A full album requires explicit replacement of a named entry; a duplicate never evicts another thumbnail. These prepared cases do not capture or export images or award progress.
 
+### Temporary city events
+
+The [original city-event reference](urban-event-detours.md) names the Trio Elétrico, street marathon and pigeon flock. A closure needs a valid directed detour and ends within two physical minutes. The prepared route and elapsed-time cases do not spawn events or change surveying.
+
 ### Fleet cosmetics
 
 The [original fleet catalog](fleet-cosmetic-catalog.md) records three paints, three stickers and three horns, including the chicken cackle. Catalog choices do not change surveying science. The reference does not add gameplay or purchases.
