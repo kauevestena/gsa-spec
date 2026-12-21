@@ -22,7 +22,7 @@ Use time-stamped GNSS position/quality, IMU specific force and angular rate, DMI
 
 ### MMS-04 — Calibration (F13)
 
-Maintain distinct physical and estimated mounting, intrinsics and offsets. Apply SCI-02 on estimated trajectory. Calibration adjusts estimated parameters from observable residuals and declared controls; impacts can alter physical mounting without revealing truth. Support independent validation and preserve calibration versions. Reject unobservable configurations (e.g. constant velocity alone cannot separate longitudinal lever arm from timing offset). Arcade assistance runs the same science as Technical.
+Maintain distinct physical and estimated mounting, intrinsics and offsets. Apply SCI-02 on estimated trajectory. Calibration adjusts estimated parameters from observable residuals and declared controls; impacts can alter physical mounting without revealing truth. Support independent validation and preserve calibration versions. Reject unobservable configurations (e.g. constant velocity alone cannot separate longitudinal lever arm from timing offset). Arcade assistance runs the same science as Technical. The [original rack move reference](mount-revision-reference.md) shows how a changed physical mount, stale estimate, and earlier acquisition revision remain separate.
 
 ### MMS-05 — LiDAR and mobile point clouds (F15)
 
