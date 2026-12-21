@@ -8,7 +8,7 @@ This premise applies to campaign-facing material in both ports. It does not requ
 
 ### Gimbalina and the early camera
 
-Gimbalina accompanies Elias on the early survey routes and helps stabilize the camera. Rest and corn help her settle; if she gets too startled, she retreats to safety. Elias can recover her unharmed and resume collecting without losing observations already recorded. This is part of the campaign portrayal, not a prerequisite for standalone training.
+Gimbalina accompanies Elias on the early survey routes and helps stabilize the camera. Rest and corn help her settle; if she gets too startled, she retreats to safety. Elias can recover her unharmed and resume collecting without losing observations already recorded. This is part of the campaign portrayal, not a prerequisite for standalone training. The [original stress and recovery reference](gimbalina-recovery.md) supplies the timing and safe-return rules for prepared tests.
 
 When an adaptation simulates this camera mount, residual motion can cause blur during exposure. An animation, costume or stress score alone must not change scientific observations or QC. See the original [mobility requirements](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F03-mobilidade/spec.md#L13-L15), [playable observation and recovery behavior](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-everyday-encounters.md#L21-L27) and [cosmetic boundary](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F18-atividades/spec.md#L13-L15).
 
