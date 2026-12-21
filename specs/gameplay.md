@@ -73,6 +73,10 @@ The [original landmark catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc1
 
 These are catalog names, not new historical accounts or a requirement to place the landmarks or make them visitable. They do not define coordinates, an occupation or reward rule, or control and check points for any survey contract. See the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L302-L318) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L302-L318) names.
 
+### Golden eggs
+
+The [original golden egg reward reference](golden-egg-ledger.md) keeps blocked slots available for later, caps each campaign day at five eggs, and credits a day-and-slot ID only once. It does not place eggs or grant progress in a port.
+
 ### Projection cards
 
 Preserve the six original F18 examples in their catalog order: Mercator, Robinson, Gall-Peters, UTM Transverse Mercator, Lambert Conformal Conic, and Stereographic. The [versioned reference fixture](../fixtures/projection-card-catalog/0.1.0/catalog.json) retains the original English and Brazilian Portuguese card titles, applications, and distortions from the [pinned F18 specification](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F18-atividades/spec.md).
