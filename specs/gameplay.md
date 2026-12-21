@@ -34,6 +34,8 @@ The original [technical broadcasts](https://github.com/kauevestena/gsa/blob/bb4b
 
 These lines do not guarantee GNSS fix, expose the true pose, or authorize a calibration or mission step. The [shared navigation and calibration rules](mms.md#mms-03--integrated-navigation-f05f14) still determine measurement eligibility. This is one existing show, not a station roster, a live weather bulletin, or a requirement for audio playback.
 
+The [original bilingual broadcast archive](../fixtures/geodesy-fm-original/0.1.0/catalog.json) preserves Helena’s three authored lines alongside these plain-language summaries. Present the original wording as fictional radio dialogue, not as acceptance criteria: a signal does not make a moving receiver stationary, and the lever-arm line is not a universal centimetre-for-centimetre drift formula. Reading the transcript does not affect navigation or survey progress.
+
 ### São Datum News
 
 The [local news reference](sao-datum-news.md) preserves anchor Lucas’s three original bulletins: Calm Route corridors, a Port survey-mark investigation, and the municipal cadastre milestone. They are read-only story material, separate from Geodesy FM.
