@@ -56,6 +56,8 @@ The original Geopédia uses the pair to distinguish position references from hei
 
 For a port’s read-only catalog, test names, regions and optional Old Center notes against the [versioned landmark fixture](../fixtures/survey-landmark-catalog/0.1.0/catalog.json). The Zero Stone’s original English collectible label “São Datum Zero Stone” and its Geopédia heading “Zero Stone of São Datum” refer to the same ID. Use the historical heading for this catalog; the alternate label does not add a landmark. The fixture does not define a route or awards.
 
+The separate [occupation reference](survey-landmark-occupation.md) describes the original optional Old Center activity. It does not activate the catalog or place a mark in a port.
+
 ### Survey landmark names in the other regions
 
 The [original landmark catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Activities/MvpCollectiblesCoordinator.cs#L66-L76) also names six sites outside Old Center. Preserve these names and regions:
