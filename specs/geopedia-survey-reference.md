@@ -55,3 +55,11 @@ Registrar uma visita na atividade de ocupação não comprova que a posição f�
 Sources: [original entry registration](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Presentation/GeopediaAndMvpLocalizationCatalog.cs#L87-L98), [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1466-L1476), and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1466-L1476). The original equipment-level unlock is not enabled or changed by this archival fixture.
 
 This page does not place collectibles or alter unlocks, rewards, routes, or mission controls.
+
+## Time synchronization · Sincronização temporal
+
+The [versioned bilingual article](../fixtures/geopedia-time-sync/0.1.0/catalog.json) preserves the original Geopédia's [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1358-L1368) and [Brazilian Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1358-L1368) explanations. Its example is 0.02 s at 10 m/s, or approximately 0.20 m of along-track displacement in the straight, constant-speed example. That is an illustration, not an acceptance tolerance.
+
+[SCI-02](science.md#sci-02--observation-and-estimation) queries the estimated pose at sensor time **plus** estimated offset. Position is interpolated linearly and attitude uses shortest-path SLERP. Do not extrapolate beyond the valid trajectory. [MMS-04](mms.md#mms-04--calibration-f13) requires rejecting the unobservable case: one constant-velocity pass cannot separate a longitudinal mounting offset from a timing offset. A positive 0.02 s estimated offset shifts the **query** 0.02 s later; it does not tell you the sign of an observed error without a reference.
+
+This optional reference does not calibrate a sensor, approve a survey, or confer the original entry's equipment milestones. It does not change the survey clock, a narrative clock, or the coverage and control gates.
