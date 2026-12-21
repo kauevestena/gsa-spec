@@ -32,6 +32,10 @@ The original [technical broadcasts](https://github.com/kauevestena/gsa/blob/bb4b
 
 These lines do not guarantee GNSS fix, expose the true pose, or authorize a calibration or mission step. The [shared navigation and calibration rules](mms.md#mms-03--integrated-navigation-f05f14) still determine measurement eligibility. This is one existing show, not a station roster, a live weather bulletin, or a requirement for audio playback.
 
+### São Datum News
+
+The [local news reference](sao-datum-news.md) preserves anchor Lucas’s three original bulletins: Calm Route corridors, a Port survey-mark investigation, and the municipal cadastre milestone. They are read-only story material, separate from Geodesy FM.
+
 ### Fictional factions and neighborhood permission
 
 Preserve the five fictional factions and their bilingual names from the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L659-L687) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L659-L687) catalog. For any read-only port adaptation:
