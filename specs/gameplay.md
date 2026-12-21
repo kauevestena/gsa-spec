@@ -18,7 +18,9 @@ The optional [Gimbalina’s Park Sprint](gimbalina-park-sprint.md) is a separate
 
 In the [original authored campaign cues](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L659-L664), **Arnaldo** gives workshop advice: a hard curb strike can shift the sensor alignment, so check calibration at the bench. **Inspector Bia** coaches Elias on quality review: keep independent check references out of the trajectory fit so they can test the result.
 
-These cues can inform campaign dialogue. They do not require recorded voice, a physical character appearance, a new interface, or a mission gate.
+These cues can inform campaign dialogue. They do not require recorded voice, a physical character appearance, a new interface, or a mission gate. The [versioned mentor cue catalog](../fixtures/campaign-mentor-voices/0.1.0/catalog.json) preserves three original bilingual lines and their speaker IDs: Dona Clara's office greeting, Arnaldo's workshop advice, and Inspector Bia's independent-check reminder. The authoring source is pinned at [the recording manifest](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L659-L664).
+
+Treat these as dialogue, not sensor or campaign commands. Dona Clara does not replace City Hall as the client; reading the greeting does not accept the job. Arnaldo's line is a warning about a possible mounting shift, not evidence of a hit or a substitute for calibration. Bia's line preserves the independent check boundary in [SCI-02](science.md#sci-02--observation-and-estimation); it does not disclose check coordinates or approve a product.
 
 ### Geodesy FM · Geodésia FM
 
