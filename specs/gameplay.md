@@ -84,6 +84,10 @@ Preserve the six original F18 examples in their catalog order: Mercator, Robinso
 This fixture is for read-only reference text. It does not define locations, unlocks, rewards, player inventory, or campaign progress. The original collectible placement and unlock rules are unchanged. The separate [projection-card pickup reference](projection-card-unlocks.md) preserves only the original claim and Geopédia unlock behavior for prepared eligible pickups. A card does not change São Datum's local metric ENU or any survey coordinate, measurement, or acceptance result. The [Geopédia survey reference](geopedia-survey-reference.md) shows why the engine offset, ellipsoidal height, and orthometric height are different quantities.
 
 
+### Blooper Album
+
+The [original local album](blooper-album.md) keeps up to 30 prepared, privacy-masked thumbnails. A full album requires explicit replacement of a named entry; a duplicate never evicts another thumbnail. These prepared cases do not capture or export images or award progress.
+
 ## Main loop: mobile mapping
 
 Accept a contract, plan coverage and platform, mount/calibrate sensors, drive or walk acquisition routes, download immutable observations, process the product, review QC and recollect if required, then deliver and earn Coords or equipment/region access. Driving, planning and measurement quality are the main challenges. Arcade and Technical provide different assistance, not different science. See [MMS requirements](mms.md) for the primary playable slice.
