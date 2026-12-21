@@ -36,6 +36,10 @@ These lines do not guarantee GNSS fix, expose the true pose, or authorize a cali
 
 The [local news reference](sao-datum-news.md) preserves anchor Lucas’s three original bulletins: Calm Route corridors, a Port survey-mark investigation, and the municipal cadastre milestone. They are read-only story material, separate from Geodesy FM.
 
+### Orla Trópica FM · Tropica Waterfront FM
+
+The [waterfront radio reference](orla-tropica-radio.md) preserves DJ Sol’s three original cues, separate from Technical and Local News. The station’s forecast is part of the fictional broadcast archive, not a weather trigger or advice for an active survey.
+
 ### Fictional factions and neighborhood permission
 
 Preserve the five fictional factions and their bilingual names from the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L659-L687) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L659-L687) catalog. For any read-only port adaptation:
