@@ -44,4 +44,14 @@ The original bilingual Geopédia ([English](https://github.com/kauevestena/gsa/b
 
 On a straight, level teaching pass at **10 m/s** with fixed heading, a pose queried **0.02 s too late** is **0.20 m forward**. An estimated mount **0.20 m too far forward** at the correct time yields the same shift on this pass. At **5 m/s** the same timing error shifts the pose **0.10 m**, while the same mount error still shifts it **0.20 m**. The two speeds distinguish these two effects in this simplified example; they alone do not establish full calibration of a real rig. These values do not define a capture cadence or a mission gate.
 
+## Survey marks and historical geodesy · Marcos e geodésia histórica
+
+The [versioned bilingual entry](../fixtures/historical-geodesy-reference/0.1.0/catalog.json) preserves the original Geopédia’s warning: a mark’s catalogued coordinate and its physical position are separate. Verify a displaced mark before using it as control. The Zero Stone of São Datum is the local position reference; the Old Commerce Clock Bench is the height reference. “Clock Tower” (*Torre do Relógio*) in the original article refers to the same clock benchmark in the [shared landmark catalog](../fixtures/survey-landmark-catalog/0.1.0/catalog.json), not a third mark.
+
+A separate [occupation activity](survey-landmark-occupation.md) can record a visit. Completing it does not establish that the physical mark still occupies its catalogued position or is suitable as control. This read-only reference does not grant that activity, assert a mark has actually moved, or create a new tolerance or acceptance rule. São Datum’s local system and history are fictional; the article assigns no EPSG code.
+
+Registrar uma visita na atividade de ocupação não comprova que a posição física do marco coincide com a coordenada catalogada. Verifique um marco deslocado antes de usá-lo como controle. A atividade de ocupação continua separada deste texto de consulta.
+
+Sources: [original entry registration](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Presentation/GeopediaAndMvpLocalizationCatalog.cs#L87-L98), [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1466-L1476), and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1466-L1476). The original equipment-level unlock is not enabled or changed by this archival fixture.
+
 This page does not place collectibles or alter unlocks, rewards, routes, or mission controls.
