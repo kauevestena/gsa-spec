@@ -112,6 +112,12 @@ The [original fleet catalog](fleet-cosmetic-catalog.md) records three paints, th
 
 Accept a contract, plan coverage and platform, mount/calibrate sensors, drive or walk acquisition routes, download immutable observations, process the product, review QC and recollect if required, then deliver and earn Coords or equipment/region access. Driving, planning and measurement quality are the main challenges. Arcade and Technical provide different assistance, not different science. See [MMS requirements](mms.md) for the primary playable slice.
 
+### São Datum dispatch payphones
+
+The [original bilingual payphone archive](../fixtures/dispatch-payphone/0.1.0/catalog.json) preserves the **Dispatch Payphone / Orelhão de Despacho** signage, dispatcher title and no-compatible-offer response. The [original street scene](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityStreetInteractions.cs#L20-L26) places dispatch phones in the Old Center, Port, Waterfront and Serra. These are original district identities, not required coordinates in either port.
+
+Keep the original distinction between a [ringing phone](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityStreetInteractions.cs#L293-L307), a compatible [procedural offer and explicit acceptance](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityStreetInteractions.cs#L735-L768), and a story assignment. A visible or ringing phone is not a promise that the player has a compatible offer. When answering, the original prefers eligible local offers before checking elsewhere; the separate story marker is not a phone. The text archive does not open a dispatch screen, start a contract, alter the offer pool, or make the original keyboard shortcuts mandatory in either port.
+
 ## Supporting control-survey training (0.1.0)
 
 The requirements below describe one optional/introductory control workflow, not the primary campaign or a prerequisite for every mapping contract. The fixed scenario remains normative for the existing fixture release.
