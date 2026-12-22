@@ -72,6 +72,8 @@ This catalog does not place encounters or change any mission, territory, reward,
 
 For the separate original city parking interaction, see [parking offer and cosmetic-only boundaries](original-parking-offers.md). This does not introduce a new encounter or change any original price.
 
+The [original bicycle dog encounter](original-bicycle-dog.md) describes a separate, time-limited city interruption. Calm, a free treat, or dismounting ends it; it cannot edit photos already taken.
+
 [Mestre Bastos’s original dock warning](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L663) gives the player fictional context for that distinction. The [exact English and Portuguese dialogue](../fixtures/port-foreman-cue/0.1.0/cue.json) is optional reading, not a forecast of which yard is blocked, an instruction to switch modes mid-mission, or evidence that a port implements the encounter. Preserve the speaker and the original wording without changing the mode, access, weather, or acceptance rules.
 
 ### Old Center survey landmarks
