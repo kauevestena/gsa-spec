@@ -84,6 +84,8 @@ The [original bilingual article](../fixtures/geopedia-trajectory-drift/0.1.0/cat
 
 The [original filter](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Fusion/DmiKalmanAndPpkTrajectory.cs#L477-L479) reports the square root of the sum of three position variances. For example, component sigmas of 0.30, 0.40 and 0.00 m give a 3D sigma of 0.50 m. This is a model uncertainty, not measured error or a 95% radius; age in seconds is distinct from sigma in metres. Reading the archive does not replace product georeferencing, provide a GNSS measurement, change a survey requirement, or advance the campaign.
 
+The [original city navigation display](original-navigation-overlay.md) also records the bounded live trail, the estimate/vehicle symbols and the hide and reload behavior. The prepared 65-second trace is a diagnostic reference, not a product or a new shared navigation requirement.
+
 ## LiDAR occlusion and passes · Oclusão e passadas
 
 The [versioned bilingual article](../fixtures/geopedia-lidar-occlusion/0.1.0/catalog.json) preserves the original Geopédia [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1418-L1428) and [Brazilian Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1418-L1428) field advice. A different line of sight can observe a hidden surface; refreshing a preview cannot. This is consistent with [MMS-05](mms.md#mms-05--lidar-and-mobile-point-clouds-f15): occlusion can prevent a return, and display LOD does not supply scientific observations.
