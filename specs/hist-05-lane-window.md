@@ -7,3 +7,7 @@ The original Bus Corridor 360° briefing places the survey in the Port and Water
 The [12 reference cases](../fixtures/hist-05-lane-window/0.1.0/cases.json) separate a vehicle's current position and proposed destination. For example, at exactly 16:00 it can drive out if already inside, but cannot capture a sweep. A proposed move into the lane at 10:00 does not authorize a capture at the still-outside current position. Day two repeats the boundaries.
 
 Here “place and time pass” assumes the required platform and checks only the window and lane at the current shutter position. It does not establish observed navigation, available storage, six-face capture, accepted Office quality, any payout or Kombi unlock. Read [original lane geometry](hist-05-original-layout.md) and [Office face scope](hist-05-intermediate-face-conformance.md) separately.
+
+## Original localized briefing
+
+The [read-only briefing card](../fixtures/hist-05-original-briefing/0.1.0/card.json) preserves the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1190-L1194) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1190-L1194) mission title and summary. It is not a new mission trigger. The printed range is shorthand for the precise capture window above. The reference to unlocking the Kombi describes original campaign progression, not access or ownership granted by reading the briefing or running an isolated practice.
