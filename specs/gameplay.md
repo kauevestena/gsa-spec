@@ -44,6 +44,12 @@ The [local news reference](sao-datum-news.md) preserves anchor Lucas’s three o
 
 The [waterfront radio reference](orla-tropica-radio.md) preserves DJ Sol’s three original cues, separate from Technical and Local News. The station’s forecast is part of the fictional broadcast archive, not a weather trigger or advice for an active survey.
 
+### Original localized radio subtitles
+
+The [separate localization archive](../fixtures/original-radio-locales/0.1.0/catalog.json) preserves Geodesy FM’s short localized lines, Multipath Radio / Rádio Multicaminho, Carrier Wave / Onda Portadora, and the Radio Off label. It uses the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1040-L1077) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1040-L1077) localization, not the separate campaign recording manifest. Do not attribute these Geodesy FM lines to Helena or replace her authored broadcasts. No cue is added to the playable station selector or scheduling.
+
+Keep Multipath Radio’s caller and the host’s correction together and in order; the caller’s line is a joke about a bad position, not an explanation of it. The 2 km line is dialogue, not a different threshold or dwell rule. [SCI-03](science.md#sci-03--base-correction-and-solution-quality) still governs the inclusive 2,000 m limit and the shared timer. Carrier Wave’s boresight reminder does not record an actual incident or alter calibration. None of these archived lines changes the existing news, waterfront programming, weather, audio, or campaign progress.
+
 ### Fictional factions and neighborhood permission
 
 Preserve the five fictional factions and their bilingual names from the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L659-L687) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L659-L687) catalog. For any read-only port adaptation:
