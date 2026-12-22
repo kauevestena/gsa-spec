@@ -22,6 +22,10 @@ These cues can inform campaign dialogue. They do not require recorded voice, a p
 
 Treat these as dialogue, not sensor or campaign commands. Dona Clara does not replace City Hall as the client; reading the greeting does not accept the job. Arnaldo's line is a warning about a possible mounting shift, not evidence of a hit or a substitute for calibration. Bia's line preserves the independent check boundary in [SCI-02](science.md#sci-02--observation-and-estimation); it does not disclose check coordinates or approve a product.
 
+### Original field activity dispatch
+
+The [original activity dispatch catalog](../fixtures/original-field-dispatch/0.1.0/catalog.json) preserves two bilingual lines. Radio Dispatch reminds the field time-trial driver not to sacrifice frame overlap for speed. Dona Clara tells the player to stand still for five seconds to record a geodetic landmark. Keep the speakers distinct. The five seconds refer to the [original landmark occupation](survey-landmark-occupation.md), not the [shared RTK fix timer](science.md#sci-03--base-correction-and-solution-quality). Reading these lines does not start a clock, capture an image, count a landmark occupation, unlock a page, or credit Coords.
+
 ### Geodesy FM · Geodésia FM
 
 The original [technical broadcasts](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L673-L675) assign these three short cues to **Professor Helena** (`host_prof_helena`). Preserve the bilingual station name from the original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1043-L1044) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1043-L1044) localization. A port can present them as read-only transcripts under **Geodesy FM** / **Geodésia FM**:
