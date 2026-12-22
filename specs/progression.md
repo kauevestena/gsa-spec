@@ -231,7 +231,7 @@ The [raw-to-Office exercise](hist-09-raw-to-office.md) combines both steps with 
 
 ## HIST-10 · Ghost Construction — briefing handoff
 
-The original Portuguese title is [**Obra Fantasma**](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1220-L1221). Both titles refer to HIST-10.
+The original Portuguese title is [**Obra Fantasma**](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1220-L1221). Both titles refer to HIST-10. The [original localized briefing fixture](../fixtures/hist-10-original-briefing/0.1.0/card.json) preserves each title and summary verbatim. The English sentence mentions faction pressure; the original Portuguese sentence does not. This fixture preserves both voices and does not itself define a pursuit, complete the job, grant the vehicle, or change shop eligibility.
 
 At the start of Act 3, City Hall commissions Elias to document the perimeter of a clandestine worksite with LiDAR. Dona Clara leads the proposal and delivery beats; City Hall is the client. See the original [mission title](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1220-L1221), [contract](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L366-L369), [authored speaker](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L265-L266) and [beat assignments](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L291-L299).
 
