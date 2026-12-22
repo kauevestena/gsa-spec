@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0",
+  "mission": "HIST-05",
+  "scope": "original_elapsed_contract_clock_only",
+  "original_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "accepted_calendar_seconds": 79200,
+  "due_after_seconds": 108000,
+  "expires_after_seconds": 129600,
+  "cases": [
+    {"id": "accept-day-one-22", "calendar_seconds": 79200, "lane_open": false, "delivery_clock": "on_time"},
+    {"id": "day-two-10", "calendar_seconds": 122400, "lane_open": true, "delivery_clock": "on_time"},
+    {"id": "day-two-16", "calendar_seconds": 144000, "lane_open": false, "delivery_clock": "on_time"},
+    {"id": "due-day-three-04", "calendar_seconds": 187200, "lane_open": false, "delivery_clock": "on_time"},
+    {"id": "one-second-late", "calendar_seconds": 187201, "lane_open": false, "delivery_clock": "late"},
+    {"id": "expiry-at-reopening", "calendar_seconds": 208800, "lane_open": true, "delivery_clock": "late"},
+    {"id": "one-second-after-expiry", "calendar_seconds": 208801, "lane_open": true, "delivery_clock": "expired"}
+  ]
+}
