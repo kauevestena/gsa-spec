@@ -4,6 +4,8 @@ This read-only reference brings together three entries from the [original Geopé
 
 ## A coordinate offset is not a height conversion
 
+The [bilingual reference archive](../fixtures/geopedia-height-frame/0.1.0/catalog.json) preserves the [original frame and height entries](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L446-L468) alongside the existing two-point illustration. The local frame is fictional; using its offsets neither assigns an EPSG code nor changes height type. The inclined geoid is a separate, synthetic height-conversion model.
+
 São Datum uses the fictional right-handed `SAO_DATUM_LOCAL_V1` frame. Log coordinates as `[E,N,h]` in metres. Subtract the origin `[500000,7400000,100]` in binary64 before handing local offsets to an engine. Those offsets are not a new projection, a real UTM zone, or a replacement for the logged coordinates. The UTM card is a reading aid; it does not assign São Datum an EPSG code.
 
 | Teaching point | Logged `[E,N,h]` (m) | Offset `[e,n,u]` (m) | Synthetic `N_g` (m) | Orthometric `H` (m) |
