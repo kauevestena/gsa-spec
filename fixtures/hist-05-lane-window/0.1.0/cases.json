@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0",
+  "mission": "HIST-05",
+  "original_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "day_seconds": 86400,
+  "opens_at_second": 36000,
+  "closes_at_second": 57600,
+  "cases": [
+    {"id": "before-opening", "calendar_seconds": 35999, "inside": false, "candidate_inside": true, "sandbox": false, "open": false, "entry_allowed": false, "capture_here": "window_closed"},
+    {"id": "at-opening", "calendar_seconds": 36000, "inside": true, "candidate_inside": true, "sandbox": false, "open": true, "entry_allowed": true, "capture_here": "place_and_time_pass"},
+    {"id": "before-closing", "calendar_seconds": 57599, "inside": true, "candidate_inside": true, "sandbox": false, "open": true, "entry_allowed": true, "capture_here": "place_and_time_pass"},
+    {"id": "at-closing-new-entry", "calendar_seconds": 57600, "inside": false, "candidate_inside": true, "sandbox": false, "open": false, "entry_allowed": false, "capture_here": "window_closed"},
+    {"id": "at-closing-exit", "calendar_seconds": 57600, "inside": true, "candidate_inside": false, "sandbox": false, "open": false, "entry_allowed": true, "capture_here": "window_closed"},
+    {"id": "at-closing-stay", "calendar_seconds": 57600, "inside": true, "candidate_inside": true, "sandbox": false, "open": false, "entry_allowed": true, "capture_here": "window_closed"},
+    {"id": "sandbox-after-hours", "calendar_seconds": 57600, "inside": false, "candidate_inside": true, "sandbox": true, "open": false, "entry_allowed": true, "capture_here": "window_closed"},
+    {"id": "sandbox-inside-after-hours", "calendar_seconds": 57600, "inside": true, "candidate_inside": true, "sandbox": true, "open": false, "entry_allowed": true, "capture_here": "window_closed"},
+    {"id": "open-outside-lane", "calendar_seconds": 36000, "inside": false, "candidate_inside": true, "sandbox": false, "open": true, "entry_allowed": true, "capture_here": "outside_lane"},
+    {"id": "closed-unrelated-road", "calendar_seconds": 57600, "inside": false, "candidate_inside": false, "sandbox": false, "open": false, "entry_allowed": true, "capture_here": "window_closed"},
+    {"id": "second-day-opening", "calendar_seconds": 122400, "inside": true, "candidate_inside": false, "sandbox": false, "open": true, "entry_allowed": true, "capture_here": "place_and_time_pass"},
+    {"id": "second-day-closing", "calendar_seconds": 144000, "inside": true, "candidate_inside": false, "sandbox": false, "open": false, "entry_allowed": true, "capture_here": "window_closed"}
+  ]
+}

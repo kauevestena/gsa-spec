@@ -9,3 +9,5 @@ This [reference fixture](../fixtures/hist-05-original-layout/0.1.0/layout.json) 
 The 12 horizontal witnesses cover the corner, exact versus just-outside edges, padded ends, and the distinction between surveying inside the lane and imaging a roadside sign. The [HIST-05 handoff](progression.md#hist-05--bus-corridor--adaptation-handoff-proposed) separately defines time and delivery checks. This geometry alone does not establish a playable port route, stop observations, image coverage, or campaign credit.
 
 Verify with `python -m unittest discover -s tests -p test_hist05_original_layout.py`.
+
+Use the separate [lane-entry and shutter window](hist-05-lane-window.md) cases for off-peak access, exit and capture eligibility.
