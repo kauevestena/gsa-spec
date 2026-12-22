@@ -31,6 +31,8 @@ The original Geopédia entry **Consecutive Frame Overlap** (*Sobreposição Entr
 
 For teaching only, place equal 10 m × 2 m rectangles along a straight strip. At 2 Hz, successive frames are 0.5 s apart. At 6 m/s, centers move 3 m and the shared area is 14/20 m² (**70%**). At 8 m/s they move 4 m and share 12/20 m² (**60%**, meets the illustrative minimum). At 10 m/s they move 5 m and share 10/20 m² (**50%**). The simplified footprints illustrate why changing speed matters at fixed cadence; they do not represent the original camera's actual footprints, an approved route, an image-quality result, or mission progress.
 
+The [bilingual archive](../fixtures/geopedia-overlap/0.1.0/catalog.json) preserves the original text and adds a denominator check: footprints of 24 m² and 16 m² sharing 12 m² give **50%**, not 75%. Two valid disjoint footprints have **0%** measured overlap. If the second footprint is missing, the original API uses a numeric zero sentinel **with** `HasSufficientGeometry: false`; Geopédia shows **insufficient geometry**, not a measured percentage. Neither the example nor its display rules change the original missions.
+
 ## Sidewalk Width and Curb Height · Largura da Calçada e Altura da Guia
 
 This teaching extension illustrates the [original HIST-03 relative checks](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Quality/QualityEvaluator.cs#L719-L763); it is not a claim that the original Geopédia had this title. Use the [shared synthetic checkpoint pairs](../fixtures/hist-03-relative-pairs/README.md). Measure width in the horizontal plane. Measure signed curb height as the top elevation minus the foot elevation. The width and height pairs can have different endpoints.
