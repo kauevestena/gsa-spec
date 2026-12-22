@@ -20,7 +20,8 @@ physical second the prepared van still records ten IMU epochs and the
 initialized trail gains another sample, evicting the oldest when full.
 Loading a career resets the diagnostic; it neither reuses the former trail
 nor revises previously saved acquisitions. It must initialize anew when
-eligible observations arrive. None of this changes the shared RTK dwell,
+eligible observations arrive. The [initialization reference](original-navigation-initialization.md)
+shows why a GNSS position alone does not draw an estimated trail. None of this changes the shared RTK dwell,
 tunnel rules, GNSS acceptance, delivery or payment.
 
 In Portuguese: *ocultar o traçado não desliga os sensores; recarregar a carreira
