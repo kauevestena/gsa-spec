@@ -30,6 +30,8 @@ Reference the original [mission record](https://github.com/kauevestena/gsa/blob/
 
 The [original bilingual Commerce Street transcript](../fixtures/hist-01-original-voices/0.1.0/catalog.json) also records Arnaldo's control/check explanation and Inspector Bia's correction. The proposal, preparation and independent-check lines can be previewed without accepting a job. Only present the original correction as an in-game finding when story QC actually requires rework; previewing the dialogue must not imply a blurred capture or a missing privacy mask. The original delivery line is not part of the briefing: it is only an outcome after approved story delivery is committed. This archive adds no requirement, reward, unlock or independent-check disclosure.
 
+The [original bilingual Commerce Street title and summary](../fixtures/hist-01-original-briefing/0.1.0/card.json) preserve the handcart, twenty facades, protected offload, privacy masking and QC rework as briefing text. The English wording describes atomic offload; the Portuguese wording says to offload securely. Neither changes the existing custody rules, accepts a contract, evaluates QC, settles a delivery or unlocks HIST-02.
+
 | Beat | Legacy event | Proposed acceptance in each adaptation |
 | --- | --- | --- |
 | Proposal | board_opened | Offer the job on a fresh campaign; acceptance does not require a previous story completion. |
