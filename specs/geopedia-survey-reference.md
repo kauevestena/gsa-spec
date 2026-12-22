@@ -167,3 +167,9 @@ The [original bilingual Geopédia entry](../fixtures/geopedia-sky-dgnss/0.1.0/ca
 In the prepared example, 3 km of horizontal separation gives 0.06 m of decorrelation sigma even if the base and rover are 40 m apart vertically. A simulated common East error of +0.40 m cancels, but +0.30 m of rover-only multipath remains when the independent error and residual draw are set to zero. A 100–160 s rental includes exactly 100 and 160 s; that checks time eligibility only, not availability, matching epochs, or baseline limits. This is a synthetic illustration, not a calibration for real receivers or a new mission rule.
 
 The existing [SCI-03](science.md#sci-03--base-correction-and-solution-quality) portable prototype keeps its own correction and RTK dwell rules; DGNSS is outside that slice. Reading the archive neither rents a base nor changes a live fix or an Office result.
+
+## Original catalog crosswalk
+
+The [read-only index](../fixtures/geopedia-original-index/0.1.0/catalog.json) lists the 30 article headings registered in the [original Geopédia catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Presentation/GeopediaAndMvpLocalizationCatalog.cs#L62-L101), in original order and in both languages. It is a source index, not a list of articles currently present in either port.
+
+Twenty-one headings have archived article text. Two historic marks and six projection cards link to their existing **collectible** catalogs, preserving those catalogs' names separately from their Geopédia headings. The remaining LiDAR density entry is listed but held; the index does not choose a grid, document a new threshold, or change the current mission-specific requirements. Neither opening the index nor following a source fixture grants a collectible or advances the campaign.
