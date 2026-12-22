@@ -1,0 +1,9 @@
+# HIST-05: Entering the bus lane versus capturing a sweep
+
+The original Bus Corridor 360° briefing places the survey in the Port and Waterfront off-peak window. The [original clock rule](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/World/BusSurveyCorridor.cs#L31-L34) opens at 10:00 inclusive and closes at 16:00 exclusive, on each game day.
+
+[Movement and the shutter apply different rules](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityBusCorridor.cs#L43-L75). Outside the window, normal travel cannot cross from outside to inside the lane. A vehicle already in the lane can stay or leave; a move entirely outside the lane is unaffected. Sandbox bypasses the entry restriction only. It does not make a closed-window sweep eligible, even if the vehicle is inside.
+
+The [12 reference cases](../fixtures/hist-05-lane-window/0.1.0/cases.json) separate a vehicle's current position and proposed destination. For example, at exactly 16:00 it can drive out if already inside, but cannot capture a sweep. A proposed move into the lane at 10:00 does not authorize a capture at the still-outside current position. Day two repeats the boundaries.
+
+Here “place and time pass” assumes the required platform and checks only the window and lane at the current shutter position. It does not establish observed navigation, available storage, six-face capture, accepted Office quality, any payout or Kombi unlock. Read [original lane geometry](hist-05-original-layout.md) and [Office face scope](hist-05-intermediate-face-conformance.md) separately.
