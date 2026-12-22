@@ -32,6 +32,8 @@ The [original bilingual Commerce Street transcript](../fixtures/hist-01-original
 
 The [original bilingual Commerce Street title and summary](../fixtures/hist-01-original-briefing/0.1.0/card.json) preserve the handcart, twenty facades, protected offload, privacy masking and QC rework as briefing text. The English wording describes atomic offload; the Portuguese wording says to offload securely. Neither changes the existing custody rules, accepts a contract, evaluates QC, settles a delivery or unlocks HIST-02.
 
+The [original bilingual tutorial step labels](../fixtures/hist-01-original-tutorial-labels/0.1.0/steps.json) preserve how the original tutorial introduces the survey: field capture, protected offload and office processing, rework if needed, and approved delivery with a ledger receipt. These are instructions from the scripted tutorial, not automatic transitions or evidence that a player failed QC or was paid. The original [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L176-L186) and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L176-L186) labels follow the order of the [original tutorial runner](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/StoryCampaignAndTutorial.cs#L765-L946). Keep them separate from the City Hall commission, the campaign dialogue and the training payout.
+
 | Beat | Legacy event | Proposed acceptance in each adaptation |
 | --- | --- | --- |
 | Proposal | board_opened | Offer the job on a fresh campaign; acceptance does not require a previous story completion. |
