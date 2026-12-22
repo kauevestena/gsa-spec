@@ -114,6 +114,8 @@ Use the original [mission](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde6
 
 Exercise a failed unadjusted pass, recovery using published controls, and reevaluation using the same withheld check pairs. A common translation of both endpoints leaves a relative measurement unchanged. Include a differential error that exceeds 0.20 m so the fixture distinguishes a biased absolute position from a failed relative survey. The final site, reference geometry and native client evidence remain open.
 
+The [original localized briefing](../fixtures/hist-03-original-briefing/0.1.0/card.json) preserves the English and Brazilian Portuguese title and summary from [the English catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L154-L158) and [the Portuguese catalog](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L154-L158). “Unlocks the scooter” means eligibility to buy it after accepted delivery in the ports; reading the briefing does not complete the survey or grant a vehicle.
+
 The [synthetic relative-pair fixture](../fixtures/hist-03-relative-pairs/README.md) witnesses the signed curb-height and horizontal-width metric, including a common shift, the inclusive 0.20 m limit and incomplete observations. It is not full contract approval.
 
 The University also posts [optional sidewalk-network commissions](proc-calcadas-offers.md), distinct from HIST-03 progression.
