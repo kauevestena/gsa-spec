@@ -66,6 +66,8 @@ Preserve the five fictional factions and their bilingual names from the original
 | Flat Earth Society | Sociedade da Terra Plana | Interferes with navigation observations and survey imagery. |
 | EasyMap Inc. | MapaFácil S/A | A rival contractor that competes for mapping jobs. |
 
+The [bilingual faction catalog](../fixtures/sao-datum-faction-catalog/0.1.0/catalog.json) gives the ports a read-only reference for these names and roles. The neighborhood association is explicitly separate, and reference data must not activate an encounter, grant permission, or mark a mission playable.
+
 These are roles in the fiction, not claims about people or places outside the game. The [original faction specification](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F16-faccoes/spec.md#L29-L39) makes the neighborhood association a legitimate, separate contact for survey permission. Permission belongs to the applicable contract and territory; the association is not a sixth faction. The original implementation guide notes that EasyMap’s contract rivalry is [still narrative](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-hazards.md#L80-L82); a reference entry does not make an encounter playable.
 
 This catalog does not place encounters or change any mission, territory, reward, or quality criterion. Calm City can suppress hostile interruptions without approving a product or replacing its independent checks. Keep contract-specific weather and survey rules as documented in [progression](progression.md).
