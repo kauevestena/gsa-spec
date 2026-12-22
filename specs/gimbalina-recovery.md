@@ -6,5 +6,10 @@ At continuous maximum stress for **5 seconds**, Gimbalina retreats to safety unh
 
 The [prepared state cases](../fixtures/gimbalina-recovery/0.1.0/cases.json) cover cooldown at its boundary, rest, an interrupted 5-second hold, restoration during a hold, and an unharmed Office return. They use already classified inputs and elapsed physical seconds. They do not decide where hazards happen, move Gimbalina, spend corn in a port, define camera motion, or change its [head-attitude model](gimbalina-head-attitude.md) or the separate [Park Sprint](gimbalina-park-sprint.md).
 
+### Original mascot subtitle
+
+The [bilingual recording cue](../fixtures/gimbalina-voice/0.1.0/cue.json) preserves Gimbalina’s original reaction after a corn treat. A port can label it as a quote from the original script in recovery practice. The subtitle does not give corn, change stress or cooldown, guarantee zero camera jitter, alter a saved capture, or imply a live recording. The [original script entry][mascot] supplies the speaker and both languages; the prepared state cases above still govern recovery.
+
+[mascot]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/Act1ClosureAndFullCampaignScripts.cs#L665
 [state]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Mobility/GimbalinaStabilizer.cs#L31-L160
 [witness]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Core.Tests/GimbalinaStressTests.cs#L105-L129
