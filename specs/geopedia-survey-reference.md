@@ -21,6 +21,8 @@ Control observations contribute to the fit. Independent check references do not.
 
 ## Green in the field does not mean approved
 
+The [bilingual field-coverage archive](../fixtures/geopedia-field-coverage/0.1.0/catalog.json) preserves the [original article](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L374-L384) alongside the existing HIST-01 image-evidence witness. This is photographic support and valid facade evidence, not a point-cloud density grid and not a new redaction or acceptance rule.
+
 The original bilingual Geopédia entry is **Coverage & Field vs Official QC** (*Cobertura de Campo vs CQ Oficial*). Its green tablet sectors are provisional; Office QC measures the union of unique valid cells clipped to useful required support. Repeated views cannot add the same cell twice. Blur, privacy and unconfirmed triangles can still exclude evidence when the applicable product checks are run. The field map does not replace any of those checks.
 
 The [existing HIST-01 fixture](hist-01-image-coverage-conformance.md) demonstrates a separate issue even after filtering. The synthetic Office case `area-passes-id-missing` covers **76/80** equal-area cells, or **304/320 m² = 95%**. That passes this contract’s 90% area gate, but it documents only **19/20** required facades. The last facade has no valid image evidence, so the separate inventory gate fails. This is an isolated teaching example using already-evaluated evidence, not a new mission, a new threshold, or a declaration that an entire product passed QC.
