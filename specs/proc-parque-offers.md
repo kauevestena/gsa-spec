@@ -8,6 +8,12 @@ The original [mission specification][f10] lists a calm photographic contract com
 - The original [city board][board] considers eligible variants; the [city wrapper][wrapper] supplies the actual board clock. Its due time is at least 28,800 game seconds, then 14,400 further game seconds before expiry. The standalone generator has shorter values; do not treat those as the playable city-board clock.
 - The [fixture][fixture] pins four example seeds and their original target IDs. Three targets quote **295 Coords and 90 XP**; four quote **320 Coords and 95 XP**. These are original base quotes, not promised net settlements or a new balance target. Keep the accepted targets tied to that accepted offer.
 
+## The clock depends on where the offer was created
+
+For both park routes, the [standalone generator][generator-clock] gives a due offset of 7,200 game seconds and an expiry offset of 12,600. The playable [city board wrapper][wrapper] keeps neither offset: it sets 28,800 and 43,200. For a sample acceptance at 22:00, the city board therefore displays 06:00 due and 10:00 expiry on the next day. The raw generator alone would give 00:00 and 01:30. Treat the day change explicitly rather than comparing two time-of-day labels.
+
+The [prepared clock examples][clock-fixture] distinguish the two paths without changing either clock, judging a late delivery, or implying a live job in either port.
+
 ## The photo review
 
 The original [city requirements][review] expect every selected target, at least **85%** coverage of the park reference planes, at least **80%** valid images, privacy redaction and a valid delivery format. Meeting the area percentage cannot replace an omitted bench. An unselected bench is not a substitute. The [prepared review cases][fixture] test these independent conditions, not capture geometry, new story progression, or whether an engine currently exposes the job.
@@ -21,3 +27,6 @@ The original [city requirements][review] expect every selected target, at least 
 [wrapper]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L237-L249
 [review]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityContractDelivery.cs#L17-L43
 [fixture]: ../fixtures/proc-parque-offers/0.1.0/offers.json
+
+[generator-clock]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/MvpCampaignAndProceduralGenerator.cs#L490-L493
+[clock-fixture]: ../fixtures/proc-parque-clock/0.1.0/cases.json
