@@ -1,0 +1,221 @@
+{
+  "schema": "hist-03-original-protected-adjusted-input/0.1.0",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "mission_id": "HIST-03",
+  "scope": "protected_selection_and_adjusted_photo_count_not_reconstruction_or_settlement",
+  "photos": {
+    "A-01": {
+      "valid": true,
+      "targets": [
+        "sidewalk_seg_01_curb"
+      ],
+      "adjusted_pose": true
+    },
+    "B-01": {
+      "valid": true,
+      "targets": [
+        "sidewalk_seg_01_curb"
+      ],
+      "adjusted_pose": true
+    },
+    "bad-01": {
+      "valid": false,
+      "targets": [
+        "sidewalk_seg_01_curb"
+      ],
+      "adjusted_pose": true
+    },
+    "outside-01": {
+      "valid": true,
+      "targets": [
+        "unrelated_building"
+      ],
+      "adjusted_pose": true
+    },
+    "no-control-01": {
+      "valid": true,
+      "targets": [
+        "sidewalk_seg_01_back"
+      ],
+      "adjusted_pose": false
+    }
+  },
+  "cases": [
+    {
+      "id": "no-offload",
+      "active_batches": [],
+      "batches": [],
+      "pending": [
+        "A-01",
+        "B-01"
+      ],
+      "expected": {
+        "selected": [],
+        "adjusted": [],
+        "adjusted_photo_count": 0,
+        "feedback": "city.office.upload_first"
+      }
+    },
+    {
+      "id": "first-protected-opposite-pending",
+      "active_batches": [
+        "upload-1"
+      ],
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "A-01"
+          ]
+        }
+      ],
+      "pending": [
+        "B-01"
+      ],
+      "expected": {
+        "selected": [
+          "A-01"
+        ],
+        "adjusted": [
+          "A-01"
+        ],
+        "adjusted_photo_count": 1,
+        "feedback": null
+      }
+    },
+    {
+      "id": "both-protected",
+      "active_batches": [
+        "upload-1",
+        "upload-2"
+      ],
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "A-01"
+          ]
+        },
+        {
+          "id": "upload-2",
+          "samples": [
+            "B-01"
+          ]
+        }
+      ],
+      "pending": [],
+      "expected": {
+        "selected": [
+          "A-01",
+          "B-01"
+        ],
+        "adjusted": [
+          "A-01",
+          "B-01"
+        ],
+        "adjusted_photo_count": 2,
+        "feedback": null
+      }
+    },
+    {
+      "id": "selection-is-not-adjusted-count",
+      "active_batches": [
+        "upload-1"
+      ],
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "A-01",
+            "bad-01",
+            "outside-01",
+            "no-control-01"
+          ]
+        }
+      ],
+      "pending": [
+        "B-01"
+      ],
+      "expected": {
+        "selected": [
+          "A-01",
+          "bad-01",
+          "no-control-01",
+          "outside-01"
+        ],
+        "adjusted": [
+          "A-01"
+        ],
+        "adjusted_photo_count": 1,
+        "feedback": null
+      }
+    },
+    {
+      "id": "unregistered-and-repeated-id",
+      "active_batches": [
+        "upload-1",
+        "upload-2"
+      ],
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "A-01"
+          ]
+        },
+        {
+          "id": "upload-2",
+          "samples": [
+            "A-01",
+            "bad-01"
+          ]
+        },
+        {
+          "id": "inactive",
+          "samples": [
+            "B-01"
+          ]
+        }
+      ],
+      "pending": [],
+      "expected": {
+        "selected": [
+          "A-01",
+          "bad-01"
+        ],
+        "adjusted": [
+          "A-01"
+        ],
+        "adjusted_photo_count": 1,
+        "feedback": null
+      }
+    },
+    {
+      "id": "no-adjusted-input",
+      "active_batches": [
+        "upload-1"
+      ],
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "no-control-01",
+            "outside-01"
+          ]
+        }
+      ],
+      "pending": [
+        "A-01"
+      ],
+      "expected": {
+        "selected": [
+          "no-control-01",
+          "outside-01"
+        ],
+        "adjusted": [],
+        "adjusted_photo_count": 0,
+        "feedback": null
+      }
+    }
+  ]
+}
