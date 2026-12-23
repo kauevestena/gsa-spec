@@ -20,6 +20,7 @@ The original GSA is the MMS design reference. The 0.1.0 fixture package is a fou
 | [Fieldwork loop](specs/gameplay.md) | Safe zones, base installation, hazardous fieldwork, recovery |
 | [Mission progression](specs/progression.md) | Control training and MMS campaign sequencing |
 | [Optional drainage commissions](specs/proc-drenagem-offers.md) | Original City Hall route offers and Office review boundaries |
+| [Optional Central Park photo commissions](specs/proc-parque-offers.md) | Original insurer, calm routes and photo-review boundaries |
 | [Data contracts](specs/data.md) | Profiles, missions, observations, save and evidence exchange |
 | [Conformance](specs/conformance.md) | Adapter protocol, traceability, pass criteria |
 | [Upstream mapping](specs/upstream.md) | Reuse, adaptation and engine ownership |
