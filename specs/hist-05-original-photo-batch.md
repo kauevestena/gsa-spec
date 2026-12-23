@@ -9,3 +9,5 @@ The [original sample conversion](https://github.com/kauevestena/gsa/blob/bb4b6fc
 The separate [original photo custody recovery reference](hist-05-original-photo-recovery.md) checks authoritative manifest and digest boundaries, loss and restart. It does not change this metadata fixture or introduce a new acceptance gate.
 
 The [daylight reference thumbnail fixture](hist-05-reference-thumbnail.md) separately reproduces the original non-sensitive synthetic fallback RGB bytes, not native image acquisition or privacy approval.
+
+The [reference packet identity and clocks](hist-05-reference-packet.md) separately record per-face supplied sequence, continuous sample/estimated-pose calendar timestamp, and physical navigation provenance. The batch metadata fixture remains unchanged.
