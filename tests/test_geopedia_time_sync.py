@@ -32,6 +32,17 @@ class GeopediaTimeSyncTest(unittest.TestCase):
         )
 
 
+    def test_original_article_has_one_canonical_section(self):
+        guide = (ROOT / 'specs/geopedia-survey-reference.md').read_text(encoding='utf-8')
+        heading = '## Time synchronization · Sincronização temporal'
+        self.assertEqual(guide.splitlines().count(heading), 1)
+        section = guide.split(heading + '\n', 1)[1].split('\n## ', 1)[0]
+        for witness in ('../fixtures/geopedia-time-sync/0.1.0/catalog.json',
+                        'sensor time plus the estimated offset', 'shortest-path SLERP',
+                        'do not clamp to an endpoint or extrapolate', '**0.10 m**',
+                        'not an acceptance tolerance'):
+            self.assertIn(witness, section)
+
     def test_straight_pass_example_is_not_an_offset_estimator(self):
         speed = Decimal("10")
         offset = Decimal("0.02")
@@ -43,4 +54,5 @@ class GeopediaTimeSyncTest(unittest.TestCase):
         # yield the same shift at this one constant speed.
         assert speed * (epoch + offset) == speed * epoch + Decimal("0.20")
         # At a second speed, the mounting offset no longer explains the shift.
+        assert Decimal("5") * offset == Decimal("0.10")
         assert Decimal("5") * offset != Decimal("0.20")
