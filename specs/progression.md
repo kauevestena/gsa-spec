@@ -44,6 +44,8 @@ The [original bilingual tutorial step labels](../fixtures/hist-01-original-tutor
 
 ### Story dispatch, field offload, and office review
 
+The [original street terminal and Survey HQ prompts](original-street-handoff-prompts.md) preserve eight bilingual contextual instructions and nineteen prepared cases. They select display text only; no offload, recovery, review, settlement or campaign action is implied.
+
 Keep these actions distinct even if a port shows them on one screen or at one location:
 
 | Action | Original GSA reference | Adaptation check |
