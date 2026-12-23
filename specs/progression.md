@@ -136,6 +136,8 @@ The [synthetic relative-pair fixture](../fixtures/hist-03-relative-pairs/README.
 
 The [original Accessible Sidewalk field and Office presentation](hist-03-original-field-office-presentation.md) preserves the blue-control instruction, separate photographed/reconstructed counts, positive adjusted-photo count, measured-width/curb rows and primary rework cues. No new acceptance or control/checkpoint decisions are introduced.
 
+The [original protected and adjusted photo input](hist-03-original-protected-adjusted-input.md) distinguishes selected protected photos from those successfully adjusted and scoped to sidewalk targets. Pending views remain excluded from Office processing.
+
 The University also posts [optional sidewalk-network commissions](proc-calcadas-offers.md), distinct from HIST-03 progression.
 
 ## HIST-04 · Avenue Traffic Signs — adaptation handoff (proposed)
