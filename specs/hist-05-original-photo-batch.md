@@ -7,3 +7,5 @@ The [original sample conversion](https://github.com/kauevestena/gsa/blob/bb4b6fc
 [Prepared cases](../fixtures/hist-05-original-photo-batch/0.1.0/cases.json) separate physical sample timing, study quality flags, source order, sensor inventory and the calendar receipt. No mission, deadline, timer, price or acquisition threshold changes.
 
 The separate [original photo custody recovery reference](hist-05-original-photo-recovery.md) checks authoritative manifest and digest boundaries, loss and restart. It does not change this metadata fixture or introduce a new acceptance gate.
+
+The [daylight reference thumbnail fixture](hist-05-reference-thumbnail.md) separately reproduces the original non-sensitive synthetic fallback RGB bytes, not native image acquisition or privacy approval.
