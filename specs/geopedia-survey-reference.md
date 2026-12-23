@@ -44,11 +44,17 @@ This teaching extension illustrates the [original HIST-03 relative checks](https
 
 The limit applies to this independent relative check. It is not a complete mission acceptance test, and none of these coordinates are live mission references.
 
+<a name="time-synchronization--sincronização-temporal-1"></a>
+
 ## Time synchronization · Sincronização temporal
 
-The original bilingual Geopédia ([English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1358-L1368), [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1358-L1368)) describes an offset between the sensor clock and the estimated trajectory. The original [camera lookup](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/EstimatedBodyTrajectory.cs#L57-L77) and [LiDAR lookup](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Lidar/KombiProfilerAndOctreeStore.cs#L63-L72) both query at sensor time plus the estimated offset. [Shared calibration](mms.md#mms-04--calibration-f13) keeps that offset separate from the sensor’s position on the vehicle. If the corrected time is outside the logged trajectory, report no usable pose instead of clamping to an endpoint.
+The [versioned bilingual article](../fixtures/geopedia-time-sync/0.1.0/catalog.json) preserves the original Geopédia's [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1358-L1368) and [Brazilian Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1358-L1368) explanations.
 
-On a straight, level teaching pass at **10 m/s** with fixed heading, a pose queried **0.02 s too late** is **0.20 m forward**. An estimated mount **0.20 m too far forward** at the correct time yields the same shift on this pass. At **5 m/s** the same timing error shifts the pose **0.10 m**, while the same mount error still shifts it **0.20 m**. The two speeds distinguish these two effects in this simplified example; they alone do not establish full calibration of a real rig. These values do not define a capture cadence or a mission gate.
+The original [camera lookup](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/EstimatedBodyTrajectory.cs#L57-L77) and [LiDAR lookup](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Lidar/KombiProfilerAndOctreeStore.cs#L63-L72) both query at sensor time plus the estimated offset. [SCI-02](science.md#sci-02--observation-and-estimation) specifies linear position interpolation and shortest-path SLERP for attitude. Outside the valid trajectory interval, report no usable pose; do not clamp to an endpoint or extrapolate.
+
+On a straight, level teaching pass at **10 m/s** with fixed heading, a pose queried **0.02 s too late** is **0.20 m forward**. An estimated mount **0.20 m too far forward** at the correct time yields the same shift on this pass. At **5 m/s** the same timing error shifts the pose **0.10 m**, while the same mount error still shifts it **0.20 m**. The two speeds distinguish these two effects in this simplified example; they alone do not establish full calibration of a real rig. As a query convention, a positive offset means later; that alone does not tell you the sign of an observed error. [MMS-04](mms.md#mms-04--calibration-f13) rejects the unobservable constant-velocity case. These values are illustrations, not an acceptance tolerance, capture cadence or mission gate.
+
+This optional reference does not calibrate a sensor, approve a survey, or confer the original entry's equipment milestones. It does not change the survey clock, a narrative clock, or the coverage and control gates.
 
 ## Survey marks and historical geodesy · Marcos e geodésia histórica
 
@@ -61,14 +67,6 @@ Registrar uma visita na atividade de ocupação não comprova que a posição f�
 Sources: [original entry registration](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Presentation/GeopediaAndMvpLocalizationCatalog.cs#L87-L98), [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1466-L1476), and [Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1466-L1476). The original equipment-level unlock is not enabled or changed by this archival fixture.
 
 This page does not place collectibles or alter unlocks, rewards, routes, or mission controls.
-
-## Time synchronization · Sincronização temporal
-
-The [versioned bilingual article](../fixtures/geopedia-time-sync/0.1.0/catalog.json) preserves the original Geopédia's [English](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/en_US.po#L1358-L1368) and [Brazilian Portuguese](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1358-L1368) explanations. Its example is 0.02 s at 10 m/s, or approximately 0.20 m of along-track displacement in the straight, constant-speed example. That is an illustration, not an acceptance tolerance.
-
-[SCI-02](science.md#sci-02--observation-and-estimation) queries the estimated pose at sensor time **plus** estimated offset. Position is interpolated linearly and attitude uses shortest-path SLERP. Do not extrapolate beyond the valid trajectory. [MMS-04](mms.md#mms-04--calibration-f13) requires rejecting the unobservable case: one constant-velocity pass cannot separate a longitudinal mounting offset from a timing offset. A positive 0.02 s estimated offset shifts the **query** 0.02 s later; it does not tell you the sign of an observed error without a reference.
-
-This optional reference does not calibrate a sensor, approve a survey, or confer the original entry's equipment milestones. It does not change the survey clock, a narrative clock, or the coverage and control gates.
 
 ## DMI and zero-velocity update · DMI e atualização de velocidade zero
 
