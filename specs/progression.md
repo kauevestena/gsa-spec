@@ -268,4 +268,6 @@ Approved Office delivery completes the campaign once. It is not completion merel
 
 The [original sector-review reference](hist-11-sector-delivery-conformance.md) keeps the four protected uploads and both quality checks per sector distinct from the later settlement. The [original delivery window](hist-11-calendar-window.md) ties the deadline and late adjustment to acceptance and delivery on the in-game calendar.
 
+The [original bilingual finale field and Office cues](hist-11-original-field-cues.md) preserve the district instructions, buffer and report templates, calendar labels and postgame visual-filter label. They do not complete a mission, change a clock, or grant the display unlock.
+
 The original post-campaign point-cloud view draws from the city scene, not the collected survey data. It is an optional view, not the scientific product or a change to the survey report. See the [original point-view renderer](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityPointCloudMode.cs#L53-L65). This handoff does not set the finale's route or acceptance rules, or certify playable HIST-11 in either port. The [city point-view reference](hist-11-postgame-point-view.md) records the separate visibility flags, the postgame gate and the render-only refresh rule.
