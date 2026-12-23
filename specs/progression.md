@@ -163,6 +163,8 @@ Verify that capture can recover from glare without loosening the survey threshol
 
 The [original protected sign-inventory inputs](hist-04-original-protected-input.md) distinguish selected protected photos from requested-sign observations. The selected distinct image set supplies the image fraction; pending or foreign-contract data does not silently enter review. This fixture does not select a control fit or change spacing, privacy or delivery requirements.
 
+The [original field and Office presentation](hist-04-original-field-office-presentation.md) separates photographed signs and device counts from matched required signs and valid reviewed photos. Its primary-failure guidance preserves the original recollection/upload wording without selecting a spacing calculation or reusing the generic sidewalk-specific relative-RMSE display label for signs.
+
 ## HIST-05 · Bus Corridor — adaptation handoff (proposed)
 
 The original [campaign specification](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md), [playable corridor guide](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-hazards.md) and [360° quality parameters](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/parametros.md#sensores-e-qualidade) describe different acceptance stages. Preserve both; this handoff does not select an exact adaptation under D-08 or claim playable parity in either engine.
