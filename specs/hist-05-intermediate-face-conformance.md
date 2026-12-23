@@ -7,3 +7,5 @@ The two synthetic selections test the inclusive 9/10 pass and a 9/11 failure aft
 Use `python tools/check_bus_face_scope.py` to check the [inputs](../fixtures/hist-05-intermediate-face-scope/0.1.0/inputs.json) and [expected reviews](../fixtures/hist-05-intermediate-face-scope/0.1.0/expected.json). Bind optional adapter evidence using `--input-digest` and validate `--results FILE` with the [evidence schema](../fixtures/hist-05-intermediate-face-scope/0.1.0/schema.json). This fixture checks neither privacy nor format approval, custody, triangulation, the independent six-stop and 6 m checks, the full corridor product, native gameplay, delivery or payout.
 
 The preceding [original Office recipe selection](hist-05-original-office-selection.md) explains how eligible protected batches, source order and optional frame pruning produce the selected sweep; it does not change this fraction fixture or create any new QC gate.
+
+The separate [reference stop-ray range](hist-05-stop-ray-range.md) preserves the original per-ray 250 m closest-point limit after the shared forward and acute-angle geometry gates. It does not modify the image-fraction fixture.
