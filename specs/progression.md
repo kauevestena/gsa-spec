@@ -109,6 +109,8 @@ The [original two-pass replay](../fixtures/hist-02-two-pass/README.md) supplies 
 
 The [original field and Office presentation](hist-02-original-field-office-presentation.md) distinguishes photographed IDs, pending device frames, protected reconstructed targets and reviewed images. The original weather forecast rounds up minutes but is not a deadline or delivery result.
 
+The [original photo custody witnesses](hist-02-original-photo-custody.md) distinguish pending frames from the active contract's protected batches. Office review must not implicitly inspect later pending frames; an immutable protected photograph revision is separate from field counts and settlement.
+
 Keep the inventory and reward ledger separate from facade training. For acceptance, replay a failed rain-affected submission, mitigation, approval and reload in ordinary mode, and approval in calm mode. Verify that the bicycle purchase unlock follows accepted HIST-02 delivery. Native client playtesting, final geography and time-based reward balancing remain open.
 
 ## HIST-03 · Accessible sidewalk — adaptation handoff (proposed)
