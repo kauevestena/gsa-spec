@@ -159,6 +159,8 @@ The [original bilingual HIST-04 dialogue](../fixtures/hist-04-original-voices/0.
 
 Verify that capture can recover from glare without loosening the survey thresholds, and that delivery, replay and reload preserve the unlocks. Actual sector access, geography and native client playtesting remain open. The [original sign spacing fixture](hist-04-original-spacing.md) records the playable 3D reference check without choosing a port-specific fit.
 
+The [original protected sign-inventory inputs](hist-04-original-protected-input.md) distinguish selected protected photos from requested-sign observations. The selected distinct image set supplies the image fraction; pending or foreign-contract data does not silently enter review. This fixture does not select a control fit or change spacing, privacy or delivery requirements.
+
 ## HIST-05 · Bus Corridor — adaptation handoff (proposed)
 
 The original [campaign specification](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F10-missoes/spec.md), [playable corridor guide](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-hazards.md) and [360° quality parameters](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/parametros.md#sensores-e-qualidade) describe different acceptance stages. Preserve both; this handoff does not select an exact adaptation under D-08 or claim playable parity in either engine.

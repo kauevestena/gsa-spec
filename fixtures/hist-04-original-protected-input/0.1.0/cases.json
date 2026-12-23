@@ -1,0 +1,277 @@
+{
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "scope": "protected_selection_full_selected_image_fraction_and_requested_target_input_not_reconstruction_or_settlement",
+  "photos": {
+    "a": {
+      "valid": true,
+      "targets": [
+        "sign_01"
+      ]
+    },
+    "b": {
+      "valid": true,
+      "targets": [
+        "sign_01",
+        "sign_02"
+      ]
+    },
+    "c": {
+      "valid": true,
+      "targets": [
+        "other_building"
+      ]
+    },
+    "d": {
+      "valid": false,
+      "targets": [
+        "sign_02"
+      ]
+    },
+    "e": {
+      "valid": false,
+      "targets": [
+        "other_building"
+      ]
+    },
+    "f": {
+      "valid": true,
+      "targets": [
+        "sign_12"
+      ]
+    },
+    "g": {
+      "valid": true,
+      "targets": [
+        "sign_03"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "pending_only",
+      "active_batches": [],
+      "batches": [
+        {
+          "id": "foreign",
+          "samples": [
+            "f"
+          ]
+        }
+      ],
+      "pending": [
+        "a",
+        "b"
+      ],
+      "prune": false,
+      "expected": {
+        "selected": [],
+        "valid_images": 0,
+        "image_count": 0,
+        "reconstruction_inputs": [],
+        "feedback": "city.office.upload_first"
+      }
+    },
+    {
+      "id": "selected_scope",
+      "active_batches": [
+        "one"
+      ],
+      "batches": [
+        {
+          "id": "one",
+          "samples": [
+            "a",
+            "c",
+            "d",
+            "e"
+          ]
+        },
+        {
+          "id": "foreign",
+          "samples": [
+            "f"
+          ]
+        }
+      ],
+      "pending": [
+        "b"
+      ],
+      "prune": false,
+      "expected": {
+        "selected": [
+          "a",
+          "c",
+          "d",
+          "e"
+        ],
+        "valid_images": 2,
+        "image_count": 4,
+        "reconstruction_inputs": [
+          "a"
+        ],
+        "feedback": null
+      }
+    },
+    {
+      "id": "prune_mixed",
+      "active_batches": [
+        "one"
+      ],
+      "batches": [
+        {
+          "id": "one",
+          "samples": [
+            "a",
+            "c",
+            "d",
+            "e"
+          ]
+        }
+      ],
+      "pending": [
+        "b"
+      ],
+      "prune": true,
+      "expected": {
+        "selected": [
+          "a",
+          "c"
+        ],
+        "valid_images": 2,
+        "image_count": 2,
+        "reconstruction_inputs": [
+          "a"
+        ],
+        "feedback": null
+      }
+    },
+    {
+      "id": "all_rejected",
+      "active_batches": [
+        "one"
+      ],
+      "batches": [
+        {
+          "id": "one",
+          "samples": [
+            "d",
+            "e"
+          ]
+        }
+      ],
+      "pending": [
+        "a"
+      ],
+      "prune": true,
+      "expected": {
+        "selected": [
+          "d",
+          "e"
+        ],
+        "valid_images": 0,
+        "image_count": 2,
+        "reconstruction_inputs": [],
+        "feedback": null
+      }
+    },
+    {
+      "id": "duplicate_and_pending",
+      "active_batches": [
+        "one",
+        "two"
+      ],
+      "batches": [
+        {
+          "id": "one",
+          "samples": [
+            "a",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "id": "two",
+          "samples": [
+            "a",
+            "b",
+            "g"
+          ]
+        }
+      ],
+      "pending": [
+        "f"
+      ],
+      "prune": false,
+      "expected": {
+        "selected": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "g"
+        ],
+        "valid_images": 4,
+        "image_count": 5,
+        "reconstruction_inputs": [
+          "a",
+          "b",
+          "g"
+        ],
+        "feedback": null
+      }
+    },
+    {
+      "id": "after_explicit_offload",
+      "active_batches": [
+        "one",
+        "two",
+        "three"
+      ],
+      "batches": [
+        {
+          "id": "one",
+          "samples": [
+            "a",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "id": "two",
+          "samples": [
+            "a",
+            "b",
+            "g"
+          ]
+        },
+        {
+          "id": "three",
+          "samples": [
+            "f"
+          ]
+        }
+      ],
+      "pending": [],
+      "prune": false,
+      "expected": {
+        "selected": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "f",
+          "g"
+        ],
+        "valid_images": 5,
+        "image_count": 6,
+        "reconstruction_inputs": [
+          "a",
+          "b",
+          "f",
+          "g"
+        ],
+        "feedback": null
+      }
+    }
+  ]
+}
