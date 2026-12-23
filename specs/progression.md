@@ -150,6 +150,8 @@ The City Hall briefing names the scooter survey corridor **Commerce Avenue** ([E
 
 The [original bilingual HIST-04 dialogue](../fixtures/hist-04-original-voices/0.1.0/catalog.json) records the exact five English and Portuguese lines with the verified speakers. The first four may appear in a read-only preview. The HIST-04 delivery line is not part of the briefing: show it as the player's outcome only after approved delivery commits. The survey-car line records purchase eligibility, not ownership, and a briefing does not grant district access. This transcript does not select a sign-spacing accuracy metric or turn either locale's wording into a new masking policy.
 
+The [original bilingual Avenue Traffic Signs title and summary](../fixtures/hist-04-original-briefing/0.1.0/card.json) preserve **Placas da Avenida**, the scooter, twelve signs, local controls, and the Act 1 consequence. The wording is a read-only description of the assignment, not authorization to start a mission, grant a car or sector access, or select the disputed control fit or sign-spacing metric.
+
 | Requirement | Adapter acceptance |
 | --- | --- |
 | Entry | Offer HIST-04 after committed HIST-03 delivery. Acquisition requires an owned campaign scooter or declared equivalent. Unlocking purchase and owning the scooter are separate steps. |
