@@ -130,6 +130,8 @@ The [original localized briefing](../fixtures/hist-03-original-briefing/0.1.0/ca
 
 The [synthetic relative-pair fixture](../fixtures/hist-03-relative-pairs/README.md) witnesses the signed curb-height and horizontal-width metric, including a common shift, the inclusive 0.20 m limit and incomplete observations. It is not full contract approval.
 
+The [original Accessible Sidewalk field and Office presentation](hist-03-original-field-office-presentation.md) preserves the blue-control instruction, separate photographed/reconstructed counts, positive adjusted-photo count, measured-width/curb rows and primary rework cues. No new acceptance or control/checkpoint decisions are introduced.
+
 The University also posts [optional sidewalk-network commissions](proc-calcadas-offers.md), distinct from HIST-03 progression.
 
 ## HIST-04 · Avenue Traffic Signs — adaptation handoff (proposed)
