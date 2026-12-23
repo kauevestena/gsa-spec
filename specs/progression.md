@@ -256,6 +256,8 @@ This briefing does not determine the adaptation's route, survey thresholds or ac
 The [original Port worksite Office replay](hist-10-works-delivery-conformance.md) keeps each side’s coverage, protected field upload, and underlying cloud quality separate.
 The [original field-transfer timing replay](hist-10-field-transfer-conformance.md) separately records what starts, interrupts, and completes the countdown before storage is asked to commit.
 
+The [original bilingual field and Office cues](hist-10-original-field-cues.md) preserve the city instructions, conditional transfer/interception messages, per-side report templates and direction labels. They do not trigger a transfer, alter Calm City or claim approved delivery.
+
 ## HIST-11 · The Great Survey — finale handoff
 
 The original Portuguese title is [**O Grande Levantamento**](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/game/localization/pt_BR.po#L1226-L1227). Both titles refer to HIST-11. The [localized briefing card](../fixtures/hist-11-original-briefing/0.1.0/card.json) preserves the exact English and Brazilian Portuguese title and summary as read-only text. The four regions and the Engineering MMS Van describe the original assignment, not an unlock, a deadline change or a playable trigger.
