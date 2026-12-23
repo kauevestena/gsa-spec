@@ -42,6 +42,10 @@ while all coordinates are wrong in absolute terms. The
 pairs; finding zero relative error on 02–04 still does not excuse missing
 sign 05. No available pair gives insufficient data.
 
+### Prepared 3D checkpoint exercise
+
+The [six synthetic coordinate cases](../fixtures/proc-placas-offers/0.1.0/relative-pairs.json) use seed 0's exact selected IDs but fictional ENU positions, not the original map or the disputed historical HIST-04 spacing. Each original pair is 5 m. Raising sign 05 by 2 m leaves the horizontal lengths unchanged, but the second 3D distance becomes √29 m and the combined relative RMSE is approximately 0.272 m, failing the 0.15 m limit. Removing sign 04 leaves **no adjacent selected pair**; never bridge 02 directly to 05. Removing only sign 05 leaves one exact pair, so relative RMSE is zero but the complete inventory still fails. A common translation preserves both relative lengths, not absolute accuracy. The 0.149 and 0.151 m cases bracket the original threshold. The horizontal-only value is a diagnostic contrast, never the sign-inventory acceptance metric. All examples are practice; other delivery requirements remain separate.
+
 The [six prepared offers](../fixtures/proc-placas-offers/0.1.0/offers.json)
 and `python -m unittest discover -s tests -p test_proc_placas_offers.py`
 check the original selection, gating and example review rules. This
