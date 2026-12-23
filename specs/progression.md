@@ -234,6 +234,8 @@ This handoff records the briefing and narrative consequence. It does not choose 
 
 The [protected Office replay](hist-09-protected-office.md) records the original all-six-mark gate using protected A/B observations only, without adding a port mission or settlement.
 
+The [original bilingual city field and Office cues](hist-09-original-field-cues.md) separately preserve the field instructions, capture feedback, loss and pursuit notices, and evaluated station-pair result templates. They do not change the agreed title, trigger hazards, approve measurements, or grant progression.
+
 The [original station layout](hist-09-original-layout.md) records the six historical prism points, their A/B ground stations and the two upload pads without selecting port geometry.
 The [original station-shot reference](hist-09-station-shot-conformance.md) records the east-origin azimuth, signed elevation, and instrument height used to reduce each individual reading.
 The [original per-mark Office replay](hist-09-boundary-pair-conformance.md) demonstrates two-station repeatability and horizontal discrepancy without editing the published record.
