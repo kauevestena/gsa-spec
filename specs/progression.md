@@ -18,7 +18,7 @@ The prototype sets a single-epoch shot at completion after a 120-tick occupation
 
 The next shared playable milestone is a camera-based mobile mapping contract (MMS-01 in [MMS requirements](mms.md)), not a chain of control-outpost missions. Start with an affordable handcart or bicycle camera platform, then introduce vehicle-mounted panoramic imaging, GNSS/IMU/DMI navigation and progressively richer LiDAR and calibration equipment. Contracts drive progression through acquisition, processing, QC and delivery. Control surveys and portable base setup support these products when needed; they may also be optional tutorials or contracts.
 
-Reuse the legacy five-beat structure, fleet tiers, calm option and idempotent rewards. The original campaign's exact geography and story adaptation remain engine decisions subject to shared design. `control-outpost-02` remains the reserved successor ID required by the existing 0.1.0 fixtures; it does not define the MMS campaign order.
+Reuse the legacy five-beat structure, fleet tiers, calm option and idempotent rewards. The [original failure, rework and Calm Route recording cues](original-campaign-response-voices.md) preserve bilingual mentor voice without changing mission state. The original campaign's exact geography and story adaptation remain engine decisions subject to shared design. `control-outpost-02` remains the reserved successor ID required by the existing 0.1.0 fixtures; it does not define the MMS campaign order.
 
 ## HIST-01 · Commerce Street Facades — adaptation handoff (proposed)
 
