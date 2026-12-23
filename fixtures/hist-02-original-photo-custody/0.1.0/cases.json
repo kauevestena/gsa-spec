@@ -1,0 +1,157 @@
+{
+  "schema": "hist-02-original-photo-custody/0.1.0",
+  "mission_id": "HIST-02",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "scope": "protected_photo_selection_not_quality_or_settlement",
+  "cases": [
+    {
+      "id": "no-offload",
+      "batches": [],
+      "pending": [
+        "A-01",
+        "B-01"
+      ],
+      "office_batch_ids": [],
+      "expected": {
+        "selected": [],
+        "feedback": "city.office.upload_first"
+      }
+    },
+    {
+      "id": "one-view-offloaded-opposite-still-pending",
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "A-01"
+          ]
+        }
+      ],
+      "pending": [
+        "B-01"
+      ],
+      "office_batch_ids": [
+        "upload-1"
+      ],
+      "expected": {
+        "selected": [
+          "A-01"
+        ],
+        "feedback": null
+      }
+    },
+    {
+      "id": "opposite-view-offloaded",
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "A-01"
+          ]
+        },
+        {
+          "id": "upload-2",
+          "samples": [
+            "B-01"
+          ]
+        }
+      ],
+      "pending": [],
+      "office_batch_ids": [
+        "upload-1",
+        "upload-2"
+      ],
+      "expected": {
+        "selected": [
+          "A-01",
+          "B-01"
+        ],
+        "feedback": null
+      }
+    },
+    {
+      "id": "repeat-id-does-not-add-view",
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "A-01"
+          ]
+        },
+        {
+          "id": "upload-2",
+          "samples": [
+            "A-01",
+            "A-02"
+          ]
+        }
+      ],
+      "pending": [
+        "B-02"
+      ],
+      "office_batch_ids": [
+        "upload-1",
+        "upload-2"
+      ],
+      "expected": {
+        "selected": [
+          "A-01",
+          "A-02"
+        ],
+        "feedback": null
+      }
+    },
+    {
+      "id": "catalog-artifact-not-in-active-contract",
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "A-01"
+          ]
+        },
+        {
+          "id": "unregistered-upload",
+          "samples": [
+            "B-01"
+          ]
+        }
+      ],
+      "pending": [],
+      "office_batch_ids": [
+        "upload-1"
+      ],
+      "expected": {
+        "selected": [
+          "A-01"
+        ],
+        "feedback": null
+      }
+    },
+    {
+      "id": "two-qualified-views-still-not-settlement",
+      "batches": [
+        {
+          "id": "upload-1",
+          "samples": [
+            "A-01",
+            "B-01"
+          ]
+        }
+      ],
+      "pending": [
+        "A-12"
+      ],
+      "office_batch_ids": [
+        "upload-1"
+      ],
+      "expected": {
+        "selected": [
+          "A-01",
+          "B-01"
+        ],
+        "feedback": null
+      }
+    }
+  ]
+}
