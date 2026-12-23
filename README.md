@@ -23,6 +23,7 @@ The original GSA is the MMS design reference. The 0.1.0 fixture package is a fou
 | [Optional Central Park photo commissions](specs/proc-parque-offers.md) | Original insurer, calm routes and photo-review boundaries |
 | [Optional Serra utility inventory](specs/proc-energia-offers.md) | Original foothill and ridge offers, protected photos and Office review |
 | [Optional Serra earthworks handoff](specs/proc-obras-handoff.md) | Original generator versus single-sector city transfer and Office review |
+| [Optional municipal pavement handoff](specs/proc-pavimento-handoff.md) | Original Van-only regional offers, city clock, transfer and Office review |
 | [Optional Port tunnel offer handoff](specs/proc-tunel-handoff.md) | Original generator witnesses and disabled unsupported city row |
 | [Data contracts](specs/data.md) | Profiles, missions, observations, save and evidence exchange |
 | [Conformance](specs/conformance.md) | Adapter protocol, traceability, pass criteria |
