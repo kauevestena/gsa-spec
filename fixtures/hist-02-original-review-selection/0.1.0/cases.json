@@ -1,0 +1,214 @@
+{
+  "schema": "hist-02-original-review-selection/0.1.0",
+  "mission_id": "HIST-02",
+  "source_revision": "bb4b6fc15fde66c893e6b1059a47b3425388e0f4",
+  "scope": "protected_unique_image_fraction_not_inventory_or_settlement",
+  "photos": {
+    "A-01": {
+      "valid": true
+    },
+    "A-02": {
+      "valid": true
+    },
+    "A-03": {
+      "valid": true
+    },
+    "A-04": {
+      "valid": true
+    },
+    "B-01": {
+      "valid": true
+    },
+    "R-01": {
+      "valid": false
+    },
+    "R-02": {
+      "valid": false
+    }
+  },
+  "cases": [
+    {
+      "id": "nothing-protected",
+      "protected_photo_ids": [],
+      "pending_photo_ids": [
+        "A-01",
+        "B-01"
+      ],
+      "recipes": [
+        "all",
+        "prune-rejected"
+      ],
+      "expected": [
+        {
+          "recipe": "all",
+          "selected_photo_ids": [],
+          "valid_photo_count": 0,
+          "valid_image_fraction": null,
+          "fraction_passed": null
+        },
+        {
+          "recipe": "prune-rejected",
+          "selected_photo_ids": [],
+          "valid_photo_count": 0,
+          "valid_image_fraction": null,
+          "fraction_passed": null
+        }
+      ]
+    },
+    {
+      "id": "three-usable-of-four",
+      "protected_photo_ids": [
+        "A-01",
+        "A-02",
+        "A-03",
+        "R-01"
+      ],
+      "pending_photo_ids": [
+        "B-01"
+      ],
+      "recipes": [
+        "all",
+        "prune-rejected",
+        "all"
+      ],
+      "expected": [
+        {
+          "recipe": "all",
+          "selected_photo_ids": [
+            "A-01",
+            "A-02",
+            "A-03",
+            "R-01"
+          ],
+          "valid_photo_count": 3,
+          "valid_image_fraction": 0.75,
+          "fraction_passed": false
+        },
+        {
+          "recipe": "prune-rejected",
+          "selected_photo_ids": [
+            "A-01",
+            "A-02",
+            "A-03"
+          ],
+          "valid_photo_count": 3,
+          "valid_image_fraction": 1,
+          "fraction_passed": true
+        },
+        {
+          "recipe": "all",
+          "selected_photo_ids": [
+            "A-01",
+            "A-02",
+            "A-03",
+            "R-01"
+          ],
+          "valid_photo_count": 3,
+          "valid_image_fraction": 0.75,
+          "fraction_passed": false
+        }
+      ]
+    },
+    {
+      "id": "exact-eighty-percent",
+      "protected_photo_ids": [
+        "A-01",
+        "A-02",
+        "A-03",
+        "A-04",
+        "R-01"
+      ],
+      "pending_photo_ids": [],
+      "recipes": [
+        "all"
+      ],
+      "expected": [
+        {
+          "recipe": "all",
+          "selected_photo_ids": [
+            "A-01",
+            "A-02",
+            "A-03",
+            "A-04",
+            "R-01"
+          ],
+          "valid_photo_count": 4,
+          "valid_image_fraction": 0.8,
+          "fraction_passed": true
+        }
+      ]
+    },
+    {
+      "id": "all-rejected-kept",
+      "protected_photo_ids": [
+        "R-01",
+        "R-02"
+      ],
+      "pending_photo_ids": [
+        "B-01"
+      ],
+      "recipes": [
+        "all",
+        "prune-rejected"
+      ],
+      "expected": [
+        {
+          "recipe": "all",
+          "selected_photo_ids": [
+            "R-01",
+            "R-02"
+          ],
+          "valid_photo_count": 0,
+          "valid_image_fraction": 0,
+          "fraction_passed": false
+        },
+        {
+          "recipe": "prune-rejected",
+          "selected_photo_ids": [
+            "R-01",
+            "R-02"
+          ],
+          "valid_photo_count": 0,
+          "valid_image_fraction": 0,
+          "fraction_passed": false
+        }
+      ]
+    },
+    {
+      "id": "repeated-id-not-extra",
+      "protected_photo_ids": [
+        "A-01",
+        "A-01",
+        "R-01"
+      ],
+      "pending_photo_ids": [
+        "B-01"
+      ],
+      "recipes": [
+        "all",
+        "prune-rejected"
+      ],
+      "expected": [
+        {
+          "recipe": "all",
+          "selected_photo_ids": [
+            "A-01",
+            "R-01"
+          ],
+          "valid_photo_count": 1,
+          "valid_image_fraction": 0.5,
+          "fraction_passed": false
+        },
+        {
+          "recipe": "prune-rejected",
+          "selected_photo_ids": [
+            "A-01"
+          ],
+          "valid_photo_count": 1,
+          "valid_image_fraction": 1,
+          "fraction_passed": true
+        }
+      ]
+    }
+  ]
+}
