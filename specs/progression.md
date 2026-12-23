@@ -111,6 +111,8 @@ The [original field and Office presentation](hist-02-original-field-office-prese
 
 The [original photo custody witnesses](hist-02-original-photo-custody.md) distinguish pending frames from the active contract's protected batches. Office review must not implicitly inspect later pending frames; an immutable protected photograph revision is separate from field counts and settlement.
 
+The [original protected-photo review selection](hist-02-original-review-selection.md) uses all protected unique images by default. Explicit rejected-frame pruning may change the selected image fraction but does not create missing inventory geometry or grant approval.
+
 Keep the inventory and reward ledger separate from facade training. For acceptance, replay a failed rain-affected submission, mitigation, approval and reload in ordinary mode, and approval in calm mode. Verify that the bicycle purchase unlock follows accepted HIST-02 delivery. Native client playtesting, final geography and time-based reward balancing remain open.
 
 ## HIST-03 · Accessible sidewalk — adaptation handoff (proposed)
