@@ -15,3 +15,22 @@ The [playable city requirements](https://github.com/kauevestena/gsa/blob/bb4b6fc
 A four-target example has a **base** quote of 320 Coords, 95 XP and one City Hall reputation; the final credit can differ. [Settlement](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/CityContractDelivery.cs#L406-L442) must not advance story state, and an accepted receipt can credit the career only once. The [fixture](../fixtures/proc-drenagem-offers/0.1.0/offers.json) pins original offers and review boundaries, not a new bonus schedule or a guaranteed purchase budget.
 
 The [expanded fixture](../fixtures/proc-drenagem-offers/0.2.0/offers.json) also pins seed 21 (all six eastern drains) and seed 22 (all six western drains). The generator gives each a base quote of 370 Coords and 105 XP. They are distinct original contracts, not a higher payment for resubmitting the same field batch. A port must collect and protect a fresh batch for the accepted offer and award it no more than once. The shorter examples, original starter platform, and Office quality thresholds are unchanged.
+
+## Compare the original offer clocks
+
+At an example acceptance of 22:00, the standalone generator gives the
+western route 00:00 due and 01:30 expiry on the next game day. The eastern
+route gives 00:20 and 01:50. The original city board uses 06:00 and 10:00
+for either route because it raises both due offsets to eight game hours
+and adds four more hours before expiry.
+
+The [prepared inventory clock cases](../fixtures/proc-inventory-clocks/0.1.0/cases.json)
+also cover a due time before midnight and an expiry after midnight. They
+use the original [route estimates][inventory-routes],
+[standalone calculation][inventory-generator] and
+[city-board wrapper][inventory-board]. They neither grade a delivery nor
+change any story, shared, or port timer.
+
+[inventory-generator]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/MvpCampaignAndProceduralGenerator.cs#L490-L493
+[inventory-routes]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/MvpCampaignAndProceduralGenerator.cs#L414-L435
+[inventory-board]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L237-L247

@@ -25,3 +25,23 @@ Pay the approved optional delivery only once to the career ledger. The [original
 The [offer examples](../fixtures/proc-calcadas-offers/0.1.0/offers.json) and `python -m unittest discover -s tests -p test_proc_calcadas_offers.py` document source-bound identities and platform gating, not native gameplay, scientific acceptance, settlement or payout. Geography and presentation remain adaptation choices. See [HIST-03](progression.md#hist-03--accessible-sidewalk--adaptation-handoff-proposed) for the separate story assignment.
 
 The [coverage examples](../fixtures/proc-calcadas-offers/0.2.0/offers.json) retain those four cases and pin one original seed for each remaining target subset. All four three-segment selections and the full four-segment selection appear for each loop. These ten cases are not a new mission board or a promise of ten guaranteed payouts: the original generator has other seed identities that can select the same segments, and any accepted offer still requires its own verified evidence.
+
+## Compare the original offer clocks
+
+At an example acceptance of 22:00, the standalone generator gives loop A
+00:00 due and 01:30 expiry on the next game day. Loop B gives 00:26:40 and
+01:56:40, keeping the original seconds. The original city board uses 06:00
+and 10:00 for either loop because it raises both due offsets to eight
+game hours and adds four more hours before expiry. These are clock
+values, not a claim about how many digits the interface shows.
+
+The [prepared inventory clock cases](../fixtures/proc-inventory-clocks/0.1.0/cases.json)
+also cover a due time before midnight and an expiry after midnight. They
+use the original [route estimates][inventory-routes],
+[standalone calculation][inventory-generator] and
+[city-board wrapper][inventory-board]. They neither grade a delivery nor
+change any story, shared, or port timer.
+
+[inventory-generator]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/MvpCampaignAndProceduralGenerator.cs#L490-L493
+[inventory-routes]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Campaign/MvpCampaignAndProceduralGenerator.cs#L414-L435
+[inventory-board]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L237-L247
