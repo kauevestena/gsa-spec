@@ -67,3 +67,42 @@ port behavior unchanged.
 The [service fee reference cases](../fixtures/original-fleet-service-quotes/0.1.0/cases.json) preserve the original [FleetServiceAndInsuranceCoordinator](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Economy/FleetServicesAndInsurance.cs) and [original economy tests](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Missions.Tests/M4EconomyServicesAndCosmeticsTests.cs#L141-L192). They preserve the original ten core quoted fees: fuel or corn 10/50, maintenance 1% per started ten damage points, policy 2% and matching active-policy claim deductible 10%, base setup 20, storage 1%, valet 10, escort 10%, disguise 200, and community authorization 5%. Positive percentages use the source's minimum-one and midpoint-away-from-zero rounding. Example: a 14,000-Coords Kombi plus 5,000 in sensors produces a 380-Coords policy quote and a 1,900-Coords active matching claim deductible. A 20-point damage example quotes 280. The original custody test confirms that restoring insured vehicle and sensors cannot restore lost pending batches; previously protected batches survive.
 
 The optional negotiation quote uses 10% per rank only when expressly requested in the helper, never for a claim. A quote alone does not prove that the city's separate service action is eligible, discounted, paid, or executed. The reference uses prepared contract values, does not select campaign rewards, does not change wallet balances or prices in either port, and grants no protection, authorization, insurance or restoration.
+
+## Original core skill tree (non-scientific benefits)
+
+The [prepared skill-budget reference](../fixtures/original-skill-tree/0.1.0/cases.json)
+preserves the original coordinator's six skill tracks, XP conversion, rank
+cap, and rejection ordering. Every 500 accumulated XP earns one skill point
+(integer division; negative XP is treated as zero). Spent points are the sum
+of the six ranks; available points are the nonnegative difference. Increasing
+one rank consumes one available point, with rank three the maximum. A maxed
+track is rejected before the available-points check, even if the budget is
+empty. No XP or Coords are awarded by this reference.
+
+| Track | Original listed benefit |
+| --- | --- |
+| Defensive Driving | Impact/fine reduction |
+| Navigation | Autonomy efficiency |
+| Calibration | Calibration fee reduction |
+| Processing | Processing time reduction |
+| Negotiation | Service fee discount where explicitly eligible |
+| Night Shift | Night stamina bonus |
+
+The original inspection advertises a fraction of 0.10 × rank for each
+track, and `skill.guarantee.no_qc_mutation` for every track. The source's
+[scientific-invariance check][shop] compares quality pass status, sample and
+matched counts, ordered metric identifiers, statuses, boolean results,
+numeric presence and numeric values (absolute tolerance 1e-12). This is a
+comparison of reports, not an acceptance threshold or an estimator setting.
+Do not use skill rank to change survey quality, coverage, independent
+checks, or mission eligibility.
+
+The [original skill-tree test][skill-test] buys one rank in all six tracks
+using a prepared 3,500-XP state, then a second Defensive Driving rank:
+seven earned and seven spent, no point remaining. The fixture also covers
+boundaries at 499/500 and 999/1,000 XP, max-rank precedence and over-spent
+budget clamping. It is a prepared core reference, not a live port purchase,
+save migration, campaign XP policy, or a declaration that all six effects
+are implemented in a port. Existing mission rewards and XP are unchanged.
+
+[skill-test]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Missions.Tests/M4EconomyServicesAndCosmeticsTests.cs#L73-L135
