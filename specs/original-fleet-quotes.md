@@ -106,3 +106,36 @@ save migration, campaign XP policy, or a declaration that all six effects
 are implemented in a port. Existing mission rewards and XP are unchanged.
 
 [skill-test]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Missions.Tests/M4EconomyServicesAndCosmeticsTests.cs#L73-L135
+
+## Original core sensor and grade quotes
+
+The [prepared sensor quote reference](../fixtures/original-sensor-quotes/0.1.0/cases.json)
+separates the original `QuoteSensorUpgrade` and `QuoteGradeUpgrade`
+helpers in the [fleet manager][shop]. Both require level four for an
+explicit LiDAR slot or a sensor ID containing "lidar", case-insensitively.
+The grade helper also takes the maximum of this requirement and its
+explicit minimum platform level. A blocked quote still computes a price;
+its eligibility must be checked separately. The source uses the LiDAR
+rejection key even if an explicit minimum is above four.
+
+The original catalog constants are 180 Coords for the navigation GNSS
+upgrade and 5,000 for basic LiDAR. The basic helper discounts on global
+reputation only. The grade helper instead discounts on the larger of
+global or the specified client's reputation (a blank or absent client
+does not contribute). Both use the same 15% cap and midpoint-away
+rounding as the original platform price formula. In the [original
+core test][skill-test], a prepared 3,500-Coords RTK centimetric quote with
+the capped discount costs 2,975; this is a **test input**, not a universal
+RTK catalog price.
+
+The 22 cases preserve the original quote, LiDAR and grade boundaries,
+distinct discount sources, cap, midpoint and zero-price behavior.
+The [original fleet tests][sensor-tests] demonstrate LiDAR is blocked
+on the bicycle even with high reputation. A quote does not purchase,
+own or install equipment; the original basic purchase path separately
+rejects duplicate ownership and requires a successful ledger debit.
+The reference does not establish sensor availability in a port, change
+its price or grade, grant scientific capability, change calibration,
+or award XP or campaign rewards.
+
+[sensor-tests]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Missions.Tests/FleetShopAndProgressionTests.cs#L54-L100
