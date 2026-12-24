@@ -139,3 +139,11 @@ its price or grade, grant scientific capability, change calibration,
 or award XP or campaign rewards.
 
 [sensor-tests]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Missions.Tests/FleetShopAndProgressionTests.cs#L54-L100
+
+## Original DGNSS base rental
+
+The separate [DGNSS base-rental and recording reference](original-dgnss-base-rental.md)
+preserves the original 20-Coords fee, low-balance Calm subsidy and
+validated-mark recording checks. A quote does not establish a correction
+source; it neither waives the scientific conditions nor changes RTK
+fix timing or campaign settlement.
