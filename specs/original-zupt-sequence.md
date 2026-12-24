@@ -1,0 +1,12 @@
+# Original stationary ZUPT evidence sequence
+
+The [prepared observations](../fixtures/original-zupt-sequence/0.1.0/cases.json) complement the [DMI/ZUPT Geopédia archive](geopedia-survey-reference.md#dmi-and-zero-velocity-update--dmi-e-atualização-de-velocidade-zero) and the shared [navigation contract](mms.md). The pinned [original detector][source] consumes observed wheel speed, observed IMU angular velocity, and observed specific force, not the vehicle's truth position or speed.
+
+The original predicate requires |DMI speed| < 0.05 m/s, the **vector norm** of angular velocity < 0.01 rad/s, and |‖specific force‖ − 9.80665| < 0.1 m/s². All inequalities are strict. Accumulate the positive supplied elapsed time only when all three conditions hold. Any failure resets the continuous duration to zero. The detector triggers at 2.0 seconds (the original comparison allows 10⁻⁹ s for roundoff), and continues triggering on further qualifying observations. The reported observation sigma is 0.01 m/s. This is a velocity observation, not an absolute position correction.
+
+At 20 Hz, 39 qualifying 0.05 s intervals give 1.95 s and do not trigger; the fortieth triggers. Inserting one failed sample requires another full two seconds. A wheel stopped spinning during a skid cannot establish a stop on its own: the original [test][tests] includes a skid IMU that fails the predicate. Nor does a matching sensor pattern prove real-world stationarity in all circumstances. An ideal body translating uniformly can exhibit zero angular velocity and a gravity-only specific-force magnitude; an unreliable wheel is a limitation, not an independent truth measurement.
+
+The twelve prepared sequences exercise both signed speed bounds, angular-vector magnitude, force magnitude on both sides of gravity, elapsed duration and interruption. Force boundaries are bracketed to avoid an accidental floating-point equality. These examples evaluate the original detector predicate only. They do not estimate bias, propagate a Kalman state, claim an actual position fix, introduce a new required campaign stop, or alter any mission, price, tunnel, or RTK rule.
+
+[source]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Fusion/DmiKalmanAndPpkTrajectory.cs#L126-L207
+[tests]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Core.Tests/M5KombiDmiKalmanPpkAndLidarOctreeTests.cs
