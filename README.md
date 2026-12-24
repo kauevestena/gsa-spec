@@ -20,6 +20,7 @@ The original GSA is the MMS design reference. The 0.1.0 fixture package is a fou
 | [Fieldwork loop](specs/gameplay.md) | Safe zones, base installation, hazardous fieldwork, recovery |
 | [Mission progression](specs/progression.md) | Control training and MMS campaign sequencing |
 | [Original collectible coordinates](specs/original-collectible-coordinates.md) | Fictional landmark/card positions and daily egg candidate rotation, not port placement |
+| [Original fleet quotes](specs/original-fleet-quotes.md) | Exact campaign vehicle prices, reputation discounts and city story gates |
 | [Optional drainage commissions](specs/proc-drenagem-offers.md) | Original City Hall route offers and Office review boundaries |
 | [Optional Central Park photo commissions](specs/proc-parque-offers.md) | Original insurer, calm routes and photo-review boundaries |
 | [Optional Serra utility inventory](specs/proc-energia-offers.md) | Original foothill and ridge offers, protected photos and Office review |
