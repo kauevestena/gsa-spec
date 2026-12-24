@@ -181,3 +181,5 @@ The index links 21 headings directly to their existing article archives. The [se
 ## Original technical LiDAR preview
 
 The [original Technical tablet preview](original-lidar-preview-diagnostic.md) reports scheduled primary rays and retained display points separately. Neither is proof of scientific acquisition, density or a successful delivery.
+
+The [original unlock chronology](geopedia-original-unlocks.md) preserves the separate coordinator calls and persistent entry IDs, without making previewing the index an award or changing any engine's progression.
