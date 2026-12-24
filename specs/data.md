@@ -16,3 +16,7 @@ Breaking wire or semantic changes increment the affected schema version. Balance
 ## MMS extensions
 
 The existing wire contracts remain scoped to release 0.1.0. New MMS profile, observation, trajectory, product, contract and QC schemas must be versioned separately, with explicit sample IDs, physical timestamps, calibration and processing revision, and references accessible only to the evaluator. See [MMS requirements](mms.md). Do not overload the portable RTK mission schema to represent an MMS contract.
+
+## Planned scientific exports (E1)
+
+The [original F20 export reference](original-export-reference.md) records the proposed fictional coordinate anchor, LAS quantization, trajectory CSV fields and protected-product boundary. This remains an expansion, not an implemented export or a first-contract requirement.
