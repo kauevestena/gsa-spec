@@ -1,0 +1,13 @@
+# Original initial-camera feature visibility reference
+
+These [prepared feature cases](../fixtures/original-camera-visibility/0.1.0/cases.json) preserve the original [visibility implementation][source], [initial profile][profile] and [observation tests][tests]. They are not a replacement for the shared [camera and reconstruction rules](mms.md) or [convergence gate](camera-conformance.md#convergence-gate).
+
+The original initial camera excludes the ground-tagged objects. It requires the candidate centre to be in front of the camera (camera-frame forward depth > 0), no farther than its 100 m profile depth limit, and visibly projected in the image. The original then samples five points on the box face toward the camera, selected by the dominant centre-to-camera component normalized by the corresponding half-size: its centre and four points 65% of the way from that centre towards each corner. Each ray must project visibly, be within range, and be unoccluded to count. At least three of five rays must qualify. All four face corners must have forward depth strictly greater than 0.05 m when constructing the bounds. The minimum of the *unclipped* pre-distortion perspective bounding width and height must be at least 16 pixels; the stored bounds are clipped to the image afterwards.
+
+Examples: exactly three of five samples and a 16×18 pixel bounding box pass; two visible rays do not, and a 15.9 pixel minimum fails even if all samples are visible. The 100 m centre-depth boundary is inclusive, while a centre at zero depth fails. A tagged privacy-review target may be visible but requires the privacy review flag in the output. Visibility alone does not establish a measured 3D point, adequate overlap or a successful reconstruction. A two-view ray pair still follows the shared acute-angle rule, and the independent quality and privacy requirements remain unchanged.
+
+The fixture supplies prepared synthesis-only gates and dimensions, not a raycaster or an actual photograph. The accepted prepared output contains only feature attributes the original observation exposes (ray counts, minimum projected dimension, privacy flag); it does not carry the source depth, true geometry or occlusion oracle to reconstruction or player truth. No changes to camera, mission, acquisition, privacy, storage, price or progression logic.
+
+[source]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/CameraVisibilityEvaluator.cs
+[profile]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/CameraSensorProfile.cs
+[tests]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Core.Tests/CameraObservationTests.cs
