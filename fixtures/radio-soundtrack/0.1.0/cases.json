@@ -1,0 +1,94 @@
+{
+  "version": "0.1.0",
+  "scope": "shared_radio_playback_and_asset_provenance_not_soundtrack_content",
+  "source": "original F17 and original-radio-locales/0.1.0",
+  "default_music_volume": 45,
+  "stations": [
+    {
+      "selection": 0,
+      "key": "radio.station.off"
+    },
+    {
+      "selection": 1,
+      "key": "radio.station.geodesia"
+    },
+    {
+      "selection": 2,
+      "key": "radio.station.multicaminho"
+    },
+    {
+      "selection": 3,
+      "key": "radio.station.onda"
+    }
+  ],
+  "tracks": [],
+  "selection_cases": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 0
+    }
+  ],
+  "playback_cases": [
+    {
+      "station": 0,
+      "music_volume": 45,
+      "authorized_local_track": true,
+      "playback_allowed": false
+    },
+    {
+      "station": 1,
+      "music_volume": 0,
+      "authorized_local_track": true,
+      "playback_allowed": false
+    },
+    {
+      "station": 1,
+      "music_volume": 45,
+      "authorized_local_track": false,
+      "playback_allowed": false
+    },
+    {
+      "station": 2,
+      "music_volume": 45,
+      "authorized_local_track": true,
+      "playback_allowed": true
+    },
+    {
+      "station": 3,
+      "music_volume": 100,
+      "authorized_local_track": true,
+      "playback_allowed": true
+    }
+  ],
+  "required_track_fields": [
+    "track_id",
+    "station_key",
+    "relative_path",
+    "title",
+    "creator",
+    "rights_basis",
+    "provenance",
+    "sha256",
+    "duration_s"
+  ],
+  "unchanged": [
+    "mission_progress",
+    "mission_timer",
+    "rewards",
+    "acceptance",
+    "sensor_observations",
+    "sfx_volume"
+  ]
+}
