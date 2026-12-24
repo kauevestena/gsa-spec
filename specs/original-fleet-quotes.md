@@ -1,0 +1,63 @@
+# Original São Datum fleet quotes and city purchase gates
+
+The [original platform profiles][profiles], [fleet catalog and quote
+routine][shop] and [playable city purchase wrapper][city] define distinct
+facts. The [prepared reference](../fixtures/original-fleet-quotes/0.1.0/cases.json)
+preserves all seven offered profiles, their original base prices, core
+reputation and story restrictions, and the city-facing story requirements.
+This is an original campaign balance reference; it does not change a
+training wallet, authorize a transaction, or assert that a port has
+implemented the later platforms.
+
+| Platform | Level | Base Coords | Original core quote prerequisite | Additional city story gate |
+| --- | ---: | ---: | --- | --- |
+| Handcart | 0 | 0 | None; already owned | None |
+| Bicycle | 1 | 400 | HIST-02 | None |
+| Scooter | 2 | 1,200 | HIST-03 | None |
+| Survey car | 3 | 4,500 | Global reputation ≥ 10 | HIST-04 |
+| Kombi | 4 | 14,000 | City Hall reputation ≥ 20 | HIST-05 |
+| Pickup | 5 | 30,000 | Global reputation ≥ 40 | HIST-07 |
+| MMS van | 6 | 60,000 | Global reputation ≥ 60 | HIST-10 |
+
+The original manager initially owns on-foot and handcart modes, with the
+handcart active. On-foot is not a separate shop offer. For bicycle and
+scooter the original core coordinator accepts the required mission from
+the supplied completed set or the progression story-unlock set. The
+playable city separately checks the four later story prerequisites before
+calling the same purchase coordinator. Sandbox bypasses only that city
+wrapper, not the underlying core quote restrictions. The city completion
+set in the fixture is a prepared result of the original completion query;
+it is not a substitute for a passed contract.
+
+## Price and ownership are separate
+
+The platform quote uses global reputation only:
+`d = clamp(max(0, global_rep) / 1000, 0, 0.15)`.
+The discount in Coords is the base price multiplied by `d`, rounded to
+the nearest integer with an exact midpoint rounded away from zero.
+The final quote is base price minus that discount, never negative.
+For example, the original survey car at reputation 16 costs 4,428 Coords,
+and at reputation 9 its quoted price is 4,459 even while the reputation
+gate rejects purchase. City Hall reputation 20 qualifies the Kombi but
+does not lower its 14,000-Coords quote if global reputation is zero.
+Client-specific service discounts elsewhere are not this platform quote.
+
+The [original core tests][tests] independently exercise car/Kombi
+reputation and restored ownership. A quote is not purchase evidence:
+the original purchase function also rejects duplicate ownership and
+requires a successful ledger debit before adding or equipping a platform.
+The city performs its own story check first. A pre-existing owned vehicle
+does not become an additional reward, and this fixture does not determine
+how a port physically deploys it or replaces historic saves.
+
+The 25 prepared cases cover exact prices, story and reputation boundaries,
+sandbox scope, midpoint and cap, and duplicate ownership. They model
+eligibility **before debit**, not a balance, award, client playtest,
+equipment purchase, sensor installation, or scientific acceptance. They
+leave the original survey thresholds, settlement rewards, and existing
+port behavior unchanged.
+
+[profiles]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Mobility/PlatformProfile.cs#L72-L199
+[shop]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Missions/Economy/FleetShopAndProgression.cs
+[city]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Engine/World/SaoDatumTablet.cs#L490-L517
+[tests]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Missions.Tests/M4EconomyServicesAndCosmeticsTests.cs#L73-L133
