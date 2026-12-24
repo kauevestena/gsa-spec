@@ -1,0 +1,12 @@
+# Original automatic stereo shutter reference
+
+The [prepared sequences](../fixtures/original-auto-camera-stereo/0.1.0/cases.json) preserve the stereo portion of the original [automatic shutter controller][source] and [tests][tests]. They complement the [coverage decision reference](original-auto-camera-coverage.md). This is not a new stereo reconstruction or mission gate.
+
+An automatic stereo trigger is suppressed by manual mode, an active failed-shot cooldown or a latched obstruction block. For each visible target, a first view can trigger if no recorded view exists. With fewer than the required views (default two), a later automatic trigger requires horizontal separation of at least 2.2 m from **every** existing recorded viewpoint. A target with two recorded views stops triggering at the default setting, while a different visible target can still qualify. Vertical displacement alone does not increase horizontal baseline.
+
+Recording a valid outcome and deciding to auto-trigger are different operations. The original records quality-passed feature viewpoints only for relevant IDs (if a filter is specified); it ignores IDs beginning with `coverage/`. It suppresses a recorded viewpoint less than 0.75 × 2.2 m (approximately 1.65 m) from an existing one. It can therefore record a valid manual or otherwise supplied result at 1.66 m even though the automatic second-shot trigger needs 2.2 m. The exact 1.65 m floating-point boundary is not used in these examples. The recording operation itself does not impose a maximum of two; that limit belongs to automatic triggering. Rebuilding the viewpoint list clears and repopulates it from quality-passed samples using **estimated** positions, while preserving the current manual mode, cooldown and latch.
+
+These prepared tests isolate state decisions and the original distinction between record spacing and automatic trigger baseline. They do not acquire, triangulate or qualify real observations, grant product or campaign credit, change mission rules or modify the shared acute-angle requirement. A qualifying baseline alone is not proof of acceptable intersection geometry, independent quality or privacy.
+
+[source]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/AutoCameraTriggerController.cs
+[tests]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Core.Tests/AutoCameraTriggerTests.cs
