@@ -23,7 +23,7 @@ For an analytical check, set origins A=(0, 0, 0) and B=(10, 0, 0) metres ENU, wi
 | 5 × tan(5.1° / 2) | 5.1° | Accept (5, y, 0) with zero separation |
 | 5 | 90° | Accept (5, 5, 0) with zero separation |
 
-The [original feature-inventory implementation](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/FeatureInventoryTriangulator.cs#L470-L485) used the oriented angle for its test. That is a historical reference, not the rule for the ports. These synthetic cases do not establish a Bus Corridor route outcome or change tunnel survey rules.
+The [original feature-inventory implementation](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/FeatureInventoryTriangulator.cs#L470-L485) used the oriented angle for its test. That is a historical reference, not the rule for the ports. These synthetic cases do not establish a Bus Corridor route outcome or change tunnel survey rules. The [three-view range/angle worksheet](hist-05-pair-range-lesson.md) illustrates why a qualifying wider pair is not necessarily more accurate, without changing the gate, range or mission approval.
 
 Run `python tools/check_camera.py` to validate the fixture package. Emit one evidence document with suite, implementation, full implementation revision, runtime, SHA-256 of the raw inputs.json bytes, and a cases object keyed by every input case ID. Run `python tools/check_camera.py --results camera-results.json`. The evaluator compares metre fields to 1e-6 m, pixels and unit vectors to 1e-8, and diagnostic strings exactly. Pin the spec commit in each adapter. Cross-engine parity requires both adapters to pass the same suite and digest.
 
