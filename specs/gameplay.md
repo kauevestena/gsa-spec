@@ -74,6 +74,8 @@ These are roles in the fiction, not claims about people or places outside the ga
 
 The [original territory-score trace](../fixtures/original-territory-score/0.1.0/trace.json) pins the original score-only temporal behavior: active collection, reductions, idle threshold, zone exit, suppression and recovery. It is a separate domain witness; it neither places zones on the port maps nor implements interruptions, mission credit or rewards. The original tracker applies decay to the whole sample that reaches the idle threshold, not merely the fraction after it. Calm suppression decays the current score without advancing its idle timer.
 
+The [original zone membership fixture](../fixtures/original-territory-zones/0.1.0/catalog.json) preserves the thirteen original ENU rectangles, faction and region identifiers, inclusive edges, and region-filtered lookup. Hills and Serra overlap in source coordinates; the caller's authoritative region is required and must not be inferred from coordinates alone. These are original source rectangles, not port-map placement or encounter permission.
+
 This catalog does not place encounters or change any mission, territory, reward, or quality criterion. Calm City can suppress hostile interruptions without approving a product or replacing its independent checks. Keep contract-specific weather and survey rules as documented in [progression](progression.md).
 
 For the separate original city parking interaction, see [parking offer and cosmetic-only boundaries](original-parking-offers.md). This does not introduce a new encounter or change any original price.
