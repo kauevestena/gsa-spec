@@ -14,6 +14,15 @@ The original city scene's [occlusion callback][city-ray] first checks the indepe
 
 The [prepared city callback cases](../fixtures/original-city-camera-occlusion/0.1.0/cases.json) cover these ordered checks. They describe the original city's callback, not an engine-independent requirement to reproduce its collision layer, native objects or smoke bypass. They do not establish live visibility, capture readiness, observation quality or mission acceptance.
 
+### Original commerce traffic and marathon precheck
+
+The original [dynamic obstruction helper][dynamic-ray] checks a separate axis-aligned ENU box for each commerce car (size **4.0 × 1.9 × 1.55 m**, centre 0.8 m above its position) and, if active, the marathon group (size **3.2 × 3.2 × 1.8 m**, centre 0.9 m above its position). It does not rotate these boxes with a vehicle heading. A ray of length at most 0.0001 m is clear. The [original ray-box intersection][ray-box] starts at distance zero, treating a unit-direction component with absolute value below 10⁻¹² as parallel to that slab. A hit blocks only if its **entry distance is strictly greater than 0.1 m and strictly less than ray length minus 0.1 m**. An origin inside a box has entry distance zero and is not blocked by that box. A different box can still obstruct it.
+
+For a 10 m ray, an entry 9 cm from either end is not an obstruction under this precheck; 11 cm is. These margins are distinct from the static first-hit 10 mm endpoint margin above. The [16 prepared cases](../fixtures/original-city-dynamic-occlusion/0.1.0/cases.json) cover the original axis-aligned extents, parallel/diagonal rays, origin inside a volume, multiple objects and active marathon. The enclosing city callback still controls its original save-smoke bypass. This is source-pinned reference geometry, not a requirement that a port invent dynamic actors or infer their position from an image, and not proof of native visibility, a capture, quality acceptance or progression.
+
+[dynamic-ray]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Engine/World/CityEarlyHazardsAndAutoCapture.cs#L336-L358
+[ray-box]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Sensors/Camera/CameraVisibilityEvaluator.cs#L168-L196
+
 [city-ray]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Engine/World/SaoDatumCityScene.cs#L1728-L1742
 
 [source]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/CameraVisibilityEvaluator.cs
