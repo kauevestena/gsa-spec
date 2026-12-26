@@ -14,7 +14,7 @@ class OriginalTerritoryScore(unittest.TestCase):
         t = self.data
         self.assertEqual(t["scope"], "original_score_and_idle_state_only")
         self.assertEqual(t["source"], {
-            "revision": "1f7aa32c804eb4b7e59c6071059f27b480e4560a7b",
+            "revision": "1f7aa32c804eb4b7e59c6071059f27b480e4560a",
             "path": "src/Gsa.Core/Traffic/FactionsAndTerritoryAttention.cs",
             "blob": "5541f92d766a5f6a7485dcb22b16a40527af2a10",
             "method": "TerritoryAttentionTracker.Step",
