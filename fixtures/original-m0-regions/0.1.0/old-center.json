@@ -1,0 +1,1200 @@
+{
+  "schema_version": 1,
+  "id": "old_center",
+  "bounds_enu": {
+    "min": [
+      500000,
+      7400000,
+      90
+    ],
+    "max": [
+      501000,
+      7401000,
+      150
+    ]
+  },
+  "areas": [
+    {
+      "id": "commerce_street_facades",
+      "polygon_enu": [
+        [
+          500001,
+          7400001
+        ],
+        [
+          500499,
+          7400001
+        ],
+        [
+          500499,
+          7400499
+        ],
+        [
+          500001,
+          7400499
+        ]
+      ]
+    },
+    {
+      "id": "commerce_street_drainage",
+      "polygon_enu": [
+        [
+          500010,
+          7400010
+        ],
+        [
+          500230,
+          7400010
+        ],
+        [
+          500230,
+          7400050
+        ],
+        [
+          500010,
+          7400050
+        ]
+      ]
+    },
+    {
+      "id": "commerce_street_sidewalks",
+      "polygon_enu": [
+        [
+          500005,
+          7400005
+        ],
+        [
+          500235,
+          7400005
+        ],
+        [
+          500235,
+          7400055
+        ],
+        [
+          500005,
+          7400055
+        ]
+      ]
+    },
+    {
+      "id": "commerce_street_signs",
+      "polygon_enu": [
+        [
+          500010,
+          7400060
+        ],
+        [
+          500490,
+          7400060
+        ],
+        [
+          500490,
+          7400100
+        ],
+        [
+          500010,
+          7400100
+        ]
+      ]
+    },
+    {
+      "id": "central_park_calm",
+      "polygon_enu": [
+        [
+          500220,
+          7400220
+        ],
+        [
+          500360,
+          7400220
+        ],
+        [
+          500360,
+          7400360
+        ],
+        [
+          500220,
+          7400360
+        ]
+      ]
+    },
+    {
+      "id": "old_center_ring_avenue",
+      "polygon_enu": [
+        [
+          500510,
+          7400010
+        ],
+        [
+          500990,
+          7400010
+        ],
+        [
+          500990,
+          7400990
+        ],
+        [
+          500510,
+          7400990
+        ]
+      ]
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "commerce_facade_planes",
+      "area_id": "commerce_street_facades"
+    },
+    {
+      "id": "commerce_drainage_surface",
+      "area_id": "commerce_street_drainage"
+    },
+    {
+      "id": "commerce_sidewalk_surface",
+      "area_id": "commerce_street_sidewalks"
+    },
+    {
+      "id": "commerce_sign_planes",
+      "area_id": "commerce_street_signs"
+    },
+    {
+      "id": "central_park_planes",
+      "area_id": "central_park_calm"
+    },
+    {
+      "id": "old_center_ring_surface",
+      "area_id": "old_center_ring_avenue"
+    }
+  ],
+  "features": [
+    {
+      "id": "facade_01",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500020,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_02",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500030,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_03",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500040,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_04",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500050,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_05",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500060,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_06",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500070,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_07",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500080,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_08",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500090,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_09",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500100,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_10",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500110,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_11",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500120,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_12",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500130,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_13",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500140,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_14",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500150,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_15",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500160,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_16",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500170,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_17",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500180,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_18",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500190,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_19",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500200,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "facade_20",
+      "area_id": "commerce_street_facades",
+      "surface_id": "commerce_facade_planes",
+      "class": "building_facade",
+      "material": "concrete",
+      "position_enu": [
+        500210,
+        7400005,
+        101
+      ],
+      "tags": [
+        "facade",
+        "privacy_review"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_01",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500020,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_02",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500035,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_03",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500050,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_04",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500065,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_05",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500080,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_06",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500095,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_07",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500110,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_08",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500125,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_09",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500140,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_10",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500155,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_11",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500170,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "manhole_12",
+      "area_id": "commerce_street_drainage",
+      "surface_id": "commerce_drainage_surface",
+      "class": "manhole",
+      "material": "metal",
+      "position_enu": [
+        500185,
+        7400025,
+        100
+      ],
+      "tags": [
+        "drainage",
+        "manhole"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sidewalk_seg_01",
+      "area_id": "commerce_street_sidewalks",
+      "surface_id": "commerce_sidewalk_surface",
+      "class": "sidewalk_segment",
+      "material": "concrete",
+      "position_enu": [
+        500025,
+        7400015,
+        100.1
+      ],
+      "tags": [
+        "sidewalk",
+        "accessibility",
+        "local_control"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sidewalk_seg_02",
+      "area_id": "commerce_street_sidewalks",
+      "surface_id": "commerce_sidewalk_surface",
+      "class": "sidewalk_segment",
+      "material": "concrete",
+      "position_enu": [
+        500050,
+        7400015,
+        100.1
+      ],
+      "tags": [
+        "sidewalk",
+        "accessibility",
+        "local_control"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sidewalk_seg_03",
+      "area_id": "commerce_street_sidewalks",
+      "surface_id": "commerce_sidewalk_surface",
+      "class": "sidewalk_segment",
+      "material": "concrete",
+      "position_enu": [
+        500075,
+        7400015,
+        100.1
+      ],
+      "tags": [
+        "sidewalk",
+        "accessibility",
+        "local_control"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sidewalk_seg_04",
+      "area_id": "commerce_street_sidewalks",
+      "surface_id": "commerce_sidewalk_surface",
+      "class": "sidewalk_segment",
+      "material": "concrete",
+      "position_enu": [
+        500100,
+        7400015,
+        100.1
+      ],
+      "tags": [
+        "sidewalk",
+        "accessibility",
+        "local_control"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sidewalk_seg_05",
+      "area_id": "commerce_street_sidewalks",
+      "surface_id": "commerce_sidewalk_surface",
+      "class": "sidewalk_segment",
+      "material": "concrete",
+      "position_enu": [
+        500125,
+        7400015,
+        100.1
+      ],
+      "tags": [
+        "sidewalk",
+        "accessibility",
+        "local_control"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sidewalk_seg_06",
+      "area_id": "commerce_street_sidewalks",
+      "surface_id": "commerce_sidewalk_surface",
+      "class": "sidewalk_segment",
+      "material": "concrete",
+      "position_enu": [
+        500150,
+        7400015,
+        100.1
+      ],
+      "tags": [
+        "sidewalk",
+        "accessibility",
+        "local_control"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sidewalk_seg_07",
+      "area_id": "commerce_street_sidewalks",
+      "surface_id": "commerce_sidewalk_surface",
+      "class": "sidewalk_segment",
+      "material": "concrete",
+      "position_enu": [
+        500175,
+        7400015,
+        100.1
+      ],
+      "tags": [
+        "sidewalk",
+        "accessibility",
+        "local_control"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sidewalk_seg_08",
+      "area_id": "commerce_street_sidewalks",
+      "surface_id": "commerce_sidewalk_surface",
+      "class": "sidewalk_segment",
+      "material": "concrete",
+      "position_enu": [
+        500200,
+        7400015,
+        100.1
+      ],
+      "tags": [
+        "sidewalk",
+        "accessibility",
+        "local_control"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_01",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500035,
+        7400035,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_02",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500095,
+        7400080,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_03",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500165,
+        7400050,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_04",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500215,
+        7400140,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_05",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500280,
+        7400180,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_06",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500340,
+        7400110,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_07",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500390,
+        7400230,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_08",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500120,
+        7400280,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_09",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500240,
+        7400330,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_10",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500360,
+        7400370,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_11",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500440,
+        7400420,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "sign_12",
+      "area_id": "commerce_street_signs",
+      "surface_id": "commerce_sign_planes",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500180,
+        7400450,
+        102.5
+      ],
+      "tags": [
+        "sign",
+        "inventory_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "park_bench_01",
+      "area_id": "central_park_calm",
+      "surface_id": "central_park_planes",
+      "class": "park_feature",
+      "material": "wood",
+      "position_enu": [
+        500260,
+        7400260,
+        100.5
+      ],
+      "tags": [
+        "park",
+        "calm_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "park_bench_02",
+      "area_id": "central_park_calm",
+      "surface_id": "central_park_planes",
+      "class": "park_feature",
+      "material": "wood",
+      "position_enu": [
+        500285,
+        7400265,
+        100.5
+      ],
+      "tags": [
+        "park",
+        "calm_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "park_bench_03",
+      "area_id": "central_park_calm",
+      "surface_id": "central_park_planes",
+      "class": "park_feature",
+      "material": "wood",
+      "position_enu": [
+        500310,
+        7400290,
+        100.5
+      ],
+      "tags": [
+        "park",
+        "calm_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "park_bench_04",
+      "area_id": "central_park_calm",
+      "surface_id": "central_park_planes",
+      "class": "park_feature",
+      "material": "wood",
+      "position_enu": [
+        500325,
+        7400325,
+        100.5
+      ],
+      "tags": [
+        "park",
+        "calm_target"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "ring_sign_01",
+      "area_id": "old_center_ring_avenue",
+      "surface_id": "old_center_ring_surface",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500600,
+        7400120,
+        102
+      ],
+      "tags": [
+        "sign",
+        "ring_road"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "ring_sign_02",
+      "area_id": "old_center_ring_avenue",
+      "surface_id": "old_center_ring_surface",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500850,
+        7400420,
+        102
+      ],
+      "tags": [
+        "sign",
+        "ring_road"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "ring_sign_03",
+      "area_id": "old_center_ring_avenue",
+      "surface_id": "old_center_ring_surface",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500760,
+        7400720,
+        102
+      ],
+      "tags": [
+        "sign",
+        "ring_road"
+      ],
+      "dynamic": false
+    },
+    {
+      "id": "ring_sign_04",
+      "area_id": "old_center_ring_avenue",
+      "surface_id": "old_center_ring_surface",
+      "class": "traffic_sign",
+      "material": "metal",
+      "position_enu": [
+        500560,
+        7400880,
+        102
+      ],
+      "tags": [
+        "sign",
+        "ring_road"
+      ],
+      "dynamic": false
+    }
+  ]
+}
