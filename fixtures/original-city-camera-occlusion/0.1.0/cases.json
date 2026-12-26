@@ -1,0 +1,109 @@
+{
+  "schema_version": "0.1.0",
+  "scope": "original_city_callback_prepared_reference_not_mission_gate",
+  "source": {
+    "original_revision": "1f7aa32c804eb4b7e59c6071059f27b480e4560a",
+    "implementation_path": "src/Gsa.Engine/World/SaoDatumCityScene.cs",
+    "implementation_blob": "5e888a02d18e9a2795c3b68ca8f1baaa5a8c238a",
+    "lines": [
+      1728,
+      1742
+    ]
+  },
+  "rules": {
+    "near_zero_squared_m2": 1e-08,
+    "endpoint_margin_m": 0.01
+  },
+  "cases": [
+    {
+      "id": "commerce_first",
+      "ray_length_m": 10,
+      "hit_distance_m": null,
+      "hit_is_requested_target": false,
+      "commerce_car_blocks": true,
+      "city_save_smoke": false,
+      "expected_occluded": true
+    },
+    {
+      "id": "commerce_smoke_only",
+      "ray_length_m": 10,
+      "hit_distance_m": null,
+      "hit_is_requested_target": false,
+      "commerce_car_blocks": true,
+      "city_save_smoke": true,
+      "expected_occluded": false
+    },
+    {
+      "id": "near_zero",
+      "ray_length_m": 5e-05,
+      "hit_distance_m": 0,
+      "hit_is_requested_target": false,
+      "commerce_car_blocks": false,
+      "city_save_smoke": false,
+      "expected_occluded": false
+    },
+    {
+      "id": "no_hit",
+      "ray_length_m": 10,
+      "hit_distance_m": null,
+      "hit_is_requested_target": false,
+      "commerce_car_blocks": false,
+      "city_save_smoke": false,
+      "expected_occluded": false
+    },
+    {
+      "id": "target_first",
+      "ray_length_m": 10,
+      "hit_distance_m": 5,
+      "hit_is_requested_target": true,
+      "commerce_car_blocks": false,
+      "city_save_smoke": false,
+      "expected_occluded": false
+    },
+    {
+      "id": "unrelated_11mm_before",
+      "ray_length_m": 10,
+      "hit_distance_m": 9.989,
+      "hit_is_requested_target": false,
+      "commerce_car_blocks": false,
+      "city_save_smoke": false,
+      "expected_occluded": true
+    },
+    {
+      "id": "unrelated_9mm_before",
+      "ray_length_m": 10,
+      "hit_distance_m": 9.991,
+      "hit_is_requested_target": false,
+      "commerce_car_blocks": false,
+      "city_save_smoke": false,
+      "expected_occluded": false
+    },
+    {
+      "id": "non_target_at_end",
+      "ray_length_m": 10,
+      "hit_distance_m": 10,
+      "hit_is_requested_target": false,
+      "commerce_car_blocks": false,
+      "city_save_smoke": false,
+      "expected_occluded": false
+    },
+    {
+      "id": "non_target_near_origin",
+      "ray_length_m": 10,
+      "hit_distance_m": 0.1,
+      "hit_is_requested_target": false,
+      "commerce_car_blocks": false,
+      "city_save_smoke": false,
+      "expected_occluded": true
+    },
+    {
+      "id": "target_with_commerce",
+      "ray_length_m": 10,
+      "hit_distance_m": 8,
+      "hit_is_requested_target": true,
+      "commerce_car_blocks": true,
+      "city_save_smoke": false,
+      "expected_occluded": true
+    }
+  ]
+}
