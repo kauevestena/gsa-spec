@@ -8,6 +8,14 @@ Examples: exactly three of five samples and a 16×18 pixel bounding box pass; tw
 
 The fixture supplies prepared synthesis-only gates and dimensions, not a raycaster or an actual photograph. The accepted prepared output contains only feature attributes the original observation exposes (ray counts, minimum projected dimension, privacy flag); it does not carry the source depth, true geometry or occlusion oracle to reconstruction or player truth. No changes to camera, mission, acquisition, privacy, storage, price or progression logic.
 
+## Original city raycast adapter
+
+The original city scene's [occlusion callback][city-ray] first checks the independent commerce-car obstruction (except in the city save smoke). It then treats a ray whose squared Godot-space length is less than `1e-8 m²` as clear, and queries the world collision layer. No hit is clear. If the first hit belongs to the requested semantic target, it is also clear. Otherwise the hit must be strictly closer than the intended point minus **0.01 m** to block it. For example, a non-target hit 9 mm before a 10 m endpoint is clear, while a hit 11 mm before it is blocking. Use those brackets rather than assuming exact floating-point equality at the 10 mm boundary.
+
+The [prepared city callback cases](../fixtures/original-city-camera-occlusion/0.1.0/cases.json) cover these ordered checks. They describe the original city's callback, not an engine-independent requirement to reproduce its collision layer, native objects or smoke bypass. They do not establish live visibility, capture readiness, observation quality or mission acceptance.
+
+[city-ray]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Engine/World/SaoDatumCityScene.cs#L1728-L1742
+
 [source]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/CameraVisibilityEvaluator.cs
 [profile]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/CameraSensorProfile.cs
 [tests]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Core.Tests/CameraObservationTests.cs
