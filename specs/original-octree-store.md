@@ -1,0 +1,14 @@
+# Original point-cloud chunk, octree and visual-LOD reference
+
+The [original store][source] and [M5 test][test] limit immutable chunks to 65,536 samples, octree primary leaves to 4,096 references and subdivision depth to 16. At depth 16, additional references are kept in overflow pages of at most 4,096, not rejected or merged. The 6,000 near-coincident sample example therefore has 4,096 primary references and an overflow page of 1,904 when those samples occupy the same terminal leaf.
+
+The [prepared fixtures](../fixtures/original-octree-store/0.1.0/cases.json) separate storage from scientific and visual access. A sample is a little-endian 48-byte record: signed 64-bit ID, four binary64 values (physical timestamp, East, North, Up), binary32 intensity and 32-bit flags (classification bits 0–15, return number bits 16–23, rain bit 24). Hash the serialized bytes with SHA-256. The original scientific query uses the original doubles and inclusive box faces, never rounded coordinates or visual representatives. Three records separated by 1 μm in East demonstrate why narrowing a full map coordinate to binary32 is invalid.
+
+The original LRU budget is at most 256 MiB, accounting for resident decoded chunk weights, not total process memory, index overhead, or backing-store bytes. With the regression's 4,000,000-byte budget, 150,000 samples form chunks of 65,536, 65,536 and 18,928 (3,145,728, 3,145,728 and 908,544 bytes). Even one full and one small chunk together exceed that budget. Accessing the first evicted chunk reloads and verifies its immutable bytes before admission; a resident hit only updates recency. A corrupted evicted chunk must fail hash verification before it can enter the cache or supply results. The fixture supplies a detached explicit access order, not an octree traversal guarantee.
+
+Visual queries clamp the requested budget to 250,000; the original breadth-first representative selection may return fewer points, and its representatives are not necessarily unique across levels. Visual counts cannot establish coverage, density or accuracy. Scientific queries include overflow pages and return unchanged records. Invalidation clears derived access until rebuilt; ingesting a new revision invalidates and replaces the preceding source/index. The original regression replaces 26,000 samples with 100 in revision two.
+
+This read-only engineering reference does not require an engine to allocate the full cache for a classroom exercise, does not redefine a point-cloud file format outside the original internal record, and does not change HIST-06/HIST-10/HIST-11 quality, rewards, or acceptance.
+
+[source]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Sensors/Lidar/KombiProfilerAndOctreeStore.cs
+[test]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/tests/Gsa.Core.Tests/M5KombiDmiKalmanPpkAndLidarOctreeTests.cs

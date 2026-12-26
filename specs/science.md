@@ -2,6 +2,8 @@
 
 SCI-01–04 are the existing 0.1.0 foundation. The main product additionally requires camera observation and reconstruction, integrated navigation, calibration, LiDAR and product QC as specified in [MMS requirements](mms.md). These use the same frame, clock and information boundaries; they are not optional legacy modes.
 
+The [original octree, chunk and visual-LOD reference](original-octree-store.md) preserves scientific point records independently of the visual budget.
+
 ## SCI-01 · Reference frame and time
 
 World interchange uses right-handed `[E,N,h]` in metres with binary64 values. The third element is the ellipsoidal height, with Up positive. The fictional datum is `SAO_DATUM_LOCAL_V1`, with origin `[500000,7400000,100]`. Subtract this origin in binary64 before any conversion to engine-local coordinates. The adapter owns axis swaps, handedness, scale and rebasing. Stable semantic IDs survive rebasing and streaming. The datum has no EPSG code. For height reporting, `N_g = 10 + 0.001(E-500000) + 0.0005(N-7400000)` and `H=h-N_g`, in metres. Carry both heights with distinct labels.
