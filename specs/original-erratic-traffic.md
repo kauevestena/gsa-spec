@@ -1,0 +1,20 @@
+# São Datum erratic traffic · Trânsito errático de São Datum
+
+This original Old Center encounter is a traffic hazard, not a surveying mission or an opportunity to attack a motorist. Preserve its fictional HUD cues: “Unsteady driver nearby. Slow down and give them room.” / “Motorista dirigindo de forma errática. Reduza a velocidade e mantenha distância.” The checkpoint completion cue is “The checkpoint stopped an erratic driver.” / “A blitz retirou um motorista errático de circulação.” See the [original English][en] and [Portuguese][pt] localization.
+
+The original [contextual probabilities][prob] are **2% by day**, **8% at night**, **12% on a weekend within 85 m horizontally of the Music Bar** (inclusive). Weekend-bar probability takes precedence over night; the probabilities are not added. Calm city or a Calm contract suppresses classification. The [city caller][city] classifies a new agent **once**, with a uniform roll strictly below the selected probability; it does not roll every frame. A protected update clears an existing erratic state and marks the agent classified, so leaving the protection does not reclassify that same agent. Normal traffic remains.
+
+The original live driver waits **2.5 physical seconds** before applying erratic motion. The documented flashing headlights, horn and warning are cues, not a new observation-quality threshold. The [original approach rule][approach] chooses an infraction once on an eligible signal approach, with a roll strictly below 0.20; it still observes the underlying pedestrian/spacing safeguards. The [blitz sweep][sweep] removes an erratic agent whose movement segment passes at or within **10.5 m horizontally** of the checkpoint, rather than checking only the end position. The original checkpoint and Music Bar are fictional local coordinates listed in the [road network][network]; ports need not reproduce these coordinates or native NPCs.
+
+A removed vehicle opens a vacancy. The [original replacement rule][replacement] tries an eligible nonwestern segment of at least 12 m at its midpoint, at least 80 m horizontally from the player, behind the camera when its pose is available, and with vehicle spacing of at least 8 m. A blocked vacancy is retried rather than materializing beside the player. No reward is granted for an attack or for reading the notice. Neither the prepared cue nor any traffic event by itself approves, edits, erases or settles a survey.
+
+The [prepared cases](../fixtures/original-erratic-traffic/0.1.0/cases.json) preserve contextual probability, classification, warning timing and geometric checkpoint/respawn boundaries. Do not treat a prepared random roll, sweep or replacement candidate as actual MTA/Godot traffic, placement or a gameplay test. These are source-reference cases only; the existing mission acceptance, protection, calendar, navigation, price and custody rules remain unchanged.
+
+[en]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/game/localization/en_US.po#L1895-L1899
+[pt]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/game/localization/pt_BR.po#L1895-L1899
+[prob]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Traffic/UrbanHazardsAndCalmPolicy.cs#L25-L77
+[city]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Traffic/CityTrafficSimulation.cs#L14-L56
+[approach]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Traffic/TrafficBenchSimulator.cs#L299-L327
+[sweep]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Traffic/TrafficBenchSimulator.cs#L220-L247
+[network]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Traffic/OldCenterTrafficNetwork.cs#L5-L9
+[replacement]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Traffic/TrafficBenchSimulator.cs#L632-L676

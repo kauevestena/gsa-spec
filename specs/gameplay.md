@@ -124,6 +124,8 @@ The [original local album](blooper-album.md) keeps up to 30 prepared, privacy-ma
 
 The [original city-event reference](urban-event-detours.md) names the Trio Elétrico, street marathon and pigeon flock. A closure needs a valid directed detour and ends within two physical minutes. The prepared route and elapsed-time cases do not spawn events or change surveying.
 
+The [original erratic traffic reference](original-erratic-traffic.md) preserves contextual classification, warning cues, the checkpoint and replacement boundaries, without making a port’s traffic simulation playable or changing survey acceptance.
+
 ### Fleet cosmetics
 
 The [original fleet catalog](fleet-cosmetic-catalog.md) records three paints, three stickers and three horns, including the chicken cackle. Catalog choices do not change surveying science. The reference does not add gameplay or purchases.
