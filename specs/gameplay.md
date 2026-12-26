@@ -80,6 +80,8 @@ The [original territory survey-context fixture](../fixtures/original-territory-s
 
 The [prepared countermeasure-to-score trace](../fixtures/original-territory-countermeasure-score/0.1.0/trace.json) joins the original F16 effective gain, score decay and displayed meter classification in 12 semantic samples. An active authorization or Calm flag suppresses the response and causes the recorded score to decay, not reset; idle time is frozen during suppression. This reference does not execute a service, create permission, place a zone, trigger an encounter, or apply a survey quality decision.
 
+The [original Calm City and calm-contract coordinator](original-calm-policy.md) combines the two flags, clears pending hostile events and does not restore them when protection ends. See the [prepared trace](../fixtures/original-calm-policy/0.1.0/trace.json).
+
 This catalog does not place encounters or change any mission, territory, reward, or quality criterion. Calm City can suppress hostile interruptions without approving a product or replacing its independent checks. Keep contract-specific weather and survey rules as documented in [progression](progression.md).
 
 For the separate original city parking interaction, see [parking offer and cosmetic-only boundaries](original-parking-offers.md). This does not introduce a new encounter or change any original price.

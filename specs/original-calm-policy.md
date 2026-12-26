@@ -1,0 +1,7 @@
+# Original Calm City and calm-contract coordinator
+
+The [original coordinator and dog tracker](https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Traffic/UrbanHazardsAndCalmPolicy.cs) have two independent protection flags. City-wide Calm City and an active calm contract are combined by logical OR. The reserved area identifier belongs only to the calm contract; disabling the contract clears it, even if an area argument was supplied. The indicator is `hud.calm_protection.active` or `hud.calm_protection.inactive`.
+
+Activating either protection clears all pending hostile event identifiers and suppresses existing dog trackers without resetting their elapsed time or distance. Protected queue requests are rejected. Once both flags are false, an earlier cleared event does not return, and new events may be queued. Ordinary duplicates are rejected; resolving a pending set returns the identifiers in ordinal order once and clears it. Registering a dog while protected yields a suppressed record even beyond the ordinary trigger radius. The existing 30 m inclusive dog trigger and 10 s timeout remain unchanged.
+
+The [18 prepared trace steps](../fixtures/original-calm-policy/0.1.0/trace.json) exercise this state only, including a two-flag overlap, queue clearing, a separately registered protected dog, re-entry after protection ends, and exact timeout. This is not a live map placement, traffic event, encounter, payment, permissions grant, change to survey QC, or new campaign gate.
