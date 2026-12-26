@@ -1,0 +1,13 @@
+# Original L6 physical scan clock and dynamic snapshot reference
+
+[Original L6][profile] has two sensors, 16 channels each, 100 azimuths per scan and 5 scans/s: **3,200 primary rays per scan, 16,000 per physical second**. This is the scheduled primary ray budget, not accepted returns, point-density QC or the [reduced City visual preview](original-lidar-preview-diagnostic.md).
+
+The [original detached optimizer][source] schedules a scan at time zero and increments the next scheduled epoch by 0.2 s, independently of the renderer. The prepared finite replay rounds duration × render FPS to an integer (ties to even), with each render window ending at (tick+1)/FPS. An epoch can run at or before the window end plus 1 ns and strictly before duration minus 1 ns. When an estimated pose is unavailable at the next epoch, stop that window without advancing the epoch. Do not extrapolate a missing pose or imply a successful scan. The [original M7 test][test] compares a supplied 2 s trajectory at 20/60/120 FPS and requires identical timestamps, counts and georeferenced results. With successful scans this yields ten epochs at 0.0 through 1.8 s, 32,000 primary rays, and 40/120/240 render ticks.
+
+Dynamic snapshots are ranked by absolute timestamp skew, not only past time. Accept skew at most 0.05 s plus the original 1 ns tolerance; select the smallest skew, retaining first input on an exact tie. If no eligible snapshot exists, skip the dynamic contribution, not the static scan. The original helper returns one dropped-snapshot indication when called without a match; the scheduler only calls it for a nonempty supplied snapshot list. The 99 s stale example contributes one expired epoch per successful scan; with no dynamic snapshots supplied, there is no expiry counter. Static/dynamic hit arbitration is a separate ray-casting operation.
+
+The [fixtures](../fixtures/original-l6-scan-clock/0.1.0/cases.json) isolate the scheduler and nearest-snapshot decision, with full successful scan rates supplied by the original profile. The cases distinguish low-FPS render window rounding, missing start pose, end-of-trajectory, tolerance and tie order. They do not simulate actual occlusion, range noise, commercial density, a live queue, acquisition resources or mission acceptance.
+
+[source]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Sensors/Lidar/EngineeringVanLidarAndAcquisitionOptimizer.cs
+[profile]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Sensors/Lidar/LidarProfile.cs
+[test]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/tests/Gsa.Core.Tests/M7Wave1CityVanLidarAndPavementTests.cs

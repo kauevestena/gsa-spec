@@ -3,6 +3,7 @@
 SCI-01–04 are the existing 0.1.0 foundation. The main product additionally requires camera observation and reconstruction, integrated navigation, calibration, LiDAR and product QC as specified in [MMS requirements](mms.md). These use the same frame, clock and information boundaries; they are not optional legacy modes.
 
 The [original octree, chunk and visual-LOD reference](original-octree-store.md) preserves scientific point records independently of the visual budget.
+The [original L6 physical scan clock](original-l6-scan-clock.md) separates scheduled rays from rendering and rejects expired dynamic snapshots.
 
 ## SCI-01 · Reference frame and time
 
