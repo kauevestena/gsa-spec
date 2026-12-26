@@ -12,6 +12,8 @@ Gimbalina accompanies Elias on the early survey routes and helps stabilize the c
 
 When an adaptation simulates this camera mount, residual motion can cause blur during exposure. An animation, costume or stress score alone must not change scientific observations or QC. See the original [mobility requirements](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F03-mobilidade/spec.md#L13-L15), [playable observation and recovery behavior](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/docs/city-everyday-encounters.md#L21-L27) and [cosmetic boundary](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F18-atividades/spec.md#L13-L15).
 
+The [original level-five pickup rig and slope reference](original-pickup-rig.md) separates paired LiDAR configuration and prepared dry/wet traction examples from live route completion and fleet acquisition.
+
 At the original engineering MMS van tier, Gimbalina is a happy retired dashboard mascot. Her bobble is visual only and does not introduce sensor stabilization error. See the [original van rig reference](original-van-rig.md) for the separate level-six configuration and replay; it is not a purchase or an automatic retirement trigger.
 
 The optional [Gimbalina’s Park Sprint](gimbalina-park-sprint.md) is a separate Central Park handling exercise, not a survey acceptance test or a campaign prerequisite.

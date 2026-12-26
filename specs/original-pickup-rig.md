@@ -1,0 +1,12 @@
+# Original pickup rig and unobstructed slope step
+
+The original [level-five pickup coordinator][source] and [mobility regression][test] configure two L5 LiDAR slots, dual GNSS, an IMU, wheel DMI, workstation, storage bay, power pack and roof camera. At level 4 the prepared configuration is refused; at levels 5 and 6 it has ten mounts, 256 W and 27,680 g under the 800 W / 45,000 g rack budget. The [L5 profile][lidar] lists 16 W per unit. The [pickup profile][platform] has a 20 m/s limit, 8,000 virtual storage units and 4,200 physical seconds of autonomy. These values describe a prepared rig, not a purchase or unlock.
+
+The [five prepared slope-step cases](../fixtures/original-pickup-rig/0.1.0/cases.json) isolate the original unobstructed step. Effective grip is the input surface grip multiplied by 1.65 in 4WD or 0.48 in 2WD. The traction limit is effective grip times 6 m/s². Slope resistance is 9.81 sin(slope) m/s². A traction limit below 1.02 times resistance yields the stalled acceleration branch; the reported stalled flag also requires final speed at or below 0.05 m/s. The other branch limits requested acceleration by traction, then subtracts 45% of slope resistance and speed-proportional drag. The resulting speed is constrained to the original surface-dependent cap. The step debits physical autonomy at full rate when throttle is positive and a quarter rate when zero. This is the **detached slope simulator**, not a rewrite of the city locomotion resource rules.
+
+At a prepared 0.20 rad slope and grip 0.45, the 4WD vehicle moves in the first 0.2 s step while 2WD stalls. The dry 0.85 grip example produces lower slip. These are simulation values, not calibrated real vehicle dynamics, a native steering test, a completed Serra route, a collision test or a mission-acceptance threshold. No tunnel or fleet economy rule changes.
+
+[source]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Mobility/PickupFourByFourMobility.cs
+[test]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/tests/Gsa.Core.Tests/M6SerraPickupPairedLidarAndEventsTests.cs
+[lidar]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Sensors/Lidar/LidarProfile.cs
+[platform]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Mobility/PlatformProfile.cs
