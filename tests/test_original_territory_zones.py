@@ -13,7 +13,7 @@ class OriginalTerritoryZones(unittest.TestCase):
     def test_original_rectangles_and_region_ids(self):
         self.assertEqual(self.catalog["scope"], "original_region_filtered_zone_membership_only")
         self.assertEqual(self.catalog["source"], {
-            "revision": "1f7aa32c804eb4b7e59c6071059f27b480e4560a7b",
+            "revision": "1f7aa32c804eb4b7e59c6071059f27b480e4560a",
             "blob": "5541f92d766a5f6a7485dcb22b16a40527af2a10",
             "path": "src/Gsa.Core/Traffic/FactionsAndTerritoryAttention.cs",
             "catalog": "FactionCatalog.DefaultTerritoryZones",
