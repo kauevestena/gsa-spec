@@ -1,0 +1,207 @@
+{
+  "schema_version": "0.1.0",
+  "source_revision": "1f7aa32c804eb4b7e59c6071059f27b480e4560a",
+  "scope": "prepared original locomotion Step displacement, before any later engine-level external-contact rollback; not native movement or live inventory",
+  "movement_threshold_m": 1e-09,
+  "zero_threshold_s": 1e-09,
+  "profiles": {
+    "car": {
+      "autonomy_s": 3600,
+      "capacity_units": 1600
+    },
+    "kombi": {
+      "autonomy_s": 3600,
+      "capacity_units": 4000
+    },
+    "pickup": {
+      "autonomy_s": 4200,
+      "capacity_units": 8000
+    },
+    "van": {
+      "autonomy_s": 5400,
+      "capacity_units": 16000
+    }
+  },
+  "cases": [
+    {
+      "id": "mounted-moving",
+      "mode": "car",
+      "autonomy_before_s": 3600,
+      "physical_step_s": 0.016666666666666666,
+      "step_delta_enu_m": [
+        0.2,
+        0,
+        0
+      ],
+      "autonomy_after_s": 3599.983333333333
+    },
+    {
+      "id": "mounted-still",
+      "mode": "car",
+      "autonomy_before_s": 20,
+      "physical_step_s": 0.5,
+      "step_delta_enu_m": [
+        0,
+        0,
+        0
+      ],
+      "autonomy_after_s": 20
+    },
+    {
+      "id": "mounted-vertical-only",
+      "mode": "car",
+      "autonomy_before_s": 20,
+      "physical_step_s": 0.5,
+      "step_delta_enu_m": [
+        0,
+        0,
+        1
+      ],
+      "autonomy_after_s": 20
+    },
+    {
+      "id": "reverse",
+      "mode": "car",
+      "autonomy_before_s": 20,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        -0.4,
+        0,
+        0
+      ],
+      "autonomy_after_s": 19.75
+    },
+    {
+      "id": "diagonal",
+      "mode": "car",
+      "autonomy_before_s": 20,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        0.3,
+        0.4,
+        0
+      ],
+      "autonomy_after_s": 19.75
+    },
+    {
+      "id": "walking-does-not-drain",
+      "mode": "on_foot",
+      "autonomy_before_s": 20,
+      "physical_step_s": 0.5,
+      "step_delta_enu_m": [
+        0.5,
+        0,
+        0
+      ],
+      "autonomy_after_s": 20
+    },
+    {
+      "id": "exact-motion-epsilon",
+      "mode": "car",
+      "autonomy_before_s": 20,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        1e-09,
+        0,
+        0
+      ],
+      "autonomy_after_s": 20
+    },
+    {
+      "id": "above-motion-epsilon",
+      "mode": "car",
+      "autonomy_before_s": 20,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        1.01e-09,
+        0,
+        0
+      ],
+      "autonomy_after_s": 19.75
+    },
+    {
+      "id": "below-motion-epsilon",
+      "mode": "car",
+      "autonomy_before_s": 20,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        9.9e-10,
+        0,
+        0
+      ],
+      "autonomy_after_s": 20
+    },
+    {
+      "id": "exhaustion-clamps",
+      "mode": "car",
+      "autonomy_before_s": 0.1,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        0.5,
+        0,
+        0
+      ],
+      "autonomy_after_s": 0
+    },
+    {
+      "id": "subnanosecond-clamps",
+      "mode": "car",
+      "autonomy_before_s": 0.2500000005,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        0.5,
+        0,
+        0
+      ],
+      "autonomy_after_s": 0
+    },
+    {
+      "id": "no-refill-at-zero",
+      "mode": "car",
+      "autonomy_before_s": 0,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        0.5,
+        0,
+        0
+      ],
+      "autonomy_after_s": 0
+    },
+    {
+      "id": "kombi-moving",
+      "mode": "kombi",
+      "autonomy_before_s": 3600,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        0.5,
+        0,
+        0
+      ],
+      "autonomy_after_s": 3599.75
+    },
+    {
+      "id": "pickup-moving",
+      "mode": "pickup",
+      "autonomy_before_s": 4200,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        0.5,
+        0,
+        0
+      ],
+      "autonomy_after_s": 4199.75
+    },
+    {
+      "id": "van-moving",
+      "mode": "van",
+      "autonomy_before_s": 5400,
+      "physical_step_s": 0.25,
+      "step_delta_enu_m": [
+        0.5,
+        0,
+        0
+      ],
+      "autonomy_after_s": 5399.75
+    }
+  ]
+}
