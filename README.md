@@ -16,6 +16,7 @@ The original GSA is the MMS design reference. The 0.1.0 fixture package is a fou
 | Start here | Contents |
 | --- | --- |
 | [Scientific model](specs/science.md) | ENU and height conventions, information boundaries, GNSS, RTK, quality control |
+| [Original bilingual glossary](fixtures/original-bilingual-glossary/README.md) | 31 source terminology entries, definitions and usage notes; read-only reference |
 | [MMS requirements and roadmap](specs/mms.md) | Product scope, first mapping contract, sensor progression, scientific gates and PR boundaries |
 | [Fieldwork loop](specs/gameplay.md) | Safe zones, base installation, hazardous fieldwork, recovery |
 | [Mission progression](specs/progression.md) | Control training and MMS campaign sequencing |
