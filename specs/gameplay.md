@@ -76,6 +76,8 @@ The [original territory-score trace](../fixtures/original-territory-score/0.1.0/
 
 The [original zone membership fixture](../fixtures/original-territory-zones/0.1.0/catalog.json) preserves the thirteen original ENU rectangles, faction and region identifiers, inclusive edges, and region-filtered lookup. Hills and Serra overlap in source coordinates; the caller's authoritative region is required and must not be inferred from coordinates alone. These are original source rectangles, not port-map placement or encounter permission.
 
+The [original territory survey-context fixture](../fixtures/original-territory-survey-context/0.1.0/catalog.json) records the original named benchmark references and fictional synthetic GNSS coordinate-offset vectors for all thirteen zone IDs. Empty lists and zero vectors are intentional. These are source-reference data, not live disturbances: membership or faction identity alone does not establish a displaced benchmark, a bad position, or permission to survey. A correction or quality decision still needs actual independent evidence.
+
 This catalog does not place encounters or change any mission, territory, reward, or quality criterion. Calm City can suppress hostile interruptions without approving a product or replacing its independent checks. Keep contract-specific weather and survey rules as documented in [progression](progression.md).
 
 For the separate original city parking interaction, see [parking offer and cosmetic-only boundaries](original-parking-offers.md). This does not introduce a new encounter or change any original price.
