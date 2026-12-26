@@ -13,3 +13,11 @@ The coordinator keeps an eligible calm variant as spectacle only, without threat
 See [the prepared cases](../fixtures/urban-event-detours/0.1.0/cases.json) and the [original regression][test].
 
 [test]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Core.Tests/M6SerraPickupPairedLidarAndEventsTests.cs#L249-L298
+
+## Original record lifecycle
+
+A separate [ten-step record trace](../fixtures/original-city-event-lifecycle/0.1.0/trace.json) follows the same directed graph and the unchanged coordinator at [revision 1f7aa32][lifecycle]. It makes the temporal distinction explicit: Calm City changes an active event to spectacle-only without resetting its elapsed time, and disabling Calm City does **not** restore threat or stress for that already altered event. A newly accepted ordinary event can have hostile flags again. A rejected closure leaves the previously accepted event unchanged. At expiration elapsed time is capped at its duration, threat and stress are cleared, and the record retains its end reason even though its closures no longer count.
+
+The original pigeon event record carries a dimensionless clutter rate of 0.035; the other two kinds carry zero. Calm activation and expiration do not overwrite that stored field. The value is a reference record parameter, **not** a measured 3.5% error rate, additional sensor returns after an event ends, a live clutter simulation, or an acceptance threshold. The original F18 distinction between spectacle and scientific observation is preserved; the trace creates no real events or map changes.
+
+[lifecycle]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Traffic/AbsurdUrbanEventsCoordinator.cs
