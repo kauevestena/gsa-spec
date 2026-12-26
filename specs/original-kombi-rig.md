@@ -1,0 +1,14 @@
+# Original Kombi rig and detached corridor resource replay
+
+The original [Kombi coordinator][source] configures the fixed level-four Kombi with L4 LiDAR, tactical IMU, GNSS, onboard computer, storage and power, with wheel DMI and roof panorama by default. The standard eight mounts sum to **232 W and 23,380 g**, below the 650 W / 35,000 g rack budget. The [L4 profile][lidar] is 10 W, and L5 or secondary-antenna heading is not accepted by the Kombi platform even at player level 5. The [original test][test] explicitly witnesses L5 and dual-antenna denial. This is a configuration reference, not a purchase, unlock or change to the live equipment rules.
+
+The [prepared resource cases](../fixtures/original-kombi-rig/0.1.0/cases.json) use the [Kombi profile][platform] (16 m/s, 4,000 virtual units, 3,600 physical seconds). One virtual storage unit covers up to 1,000 returns, using ceiling division after accumulating returns since the previous unload. Each segment advances length times passes divided by requested speed; round its expected return count to the nearest integer with ties to even. Speed above 16 m/s plus the original tolerance fails **before** moving that segment. After moving, check storage overflow before autonomy; an unload adds its stop time before clearing accumulated returns. A stop crossing the autonomy limit does not clear storage.
+
+The prepared original 3.2 km tunnel plus two 1.2 km approaches at 12 m/s and the regression's supplied 8,000 returns/s consumes 3,734 units and 466.667 s in total. This supplied rate is an abstract resource input, **not the L4 nominal emitted-ray rate**. Two 3.6 km segments at 12 m/s with 12,000 returns/s exceed storage without an unload; a 45 s stop between them reduces peak pending units to 3,600 and total elapsed time to 645 s. These examples explain the finite resource model only. They do not define a new route, valid unload location, sensor density, control survey, or mission completion.
+
+**HIST-06 is unchanged.** The [original mission acceptance](progression.md#hist-06--the-tunnel--mission-acceptance-profile), core tunnel-specific vertical QC and actual 200 m survey lane remain as previously selected. This detached corridor planner's kilometer-scale cases are not another playable tunnel or a new acceptance rule.
+
+[source]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Mobility/KombiSurveyRigAndTunnelBudget.cs
+[test]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/tests/Gsa.Core.Tests/M5KombiDmiKalmanPpkAndLidarOctreeTests.cs
+[lidar]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Sensors/Lidar/LidarProfile.cs
+[platform]: https://github.com/kauevestena/gsa/blob/1f7aa32c804eb4b7e59c6071059f27b480e4560a/src/Gsa.Core/Mobility/PlatformProfile.cs
