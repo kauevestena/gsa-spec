@@ -124,7 +124,7 @@ The [original local album](blooper-album.md) keeps up to 30 prepared, privacy-ma
 
 The [original city-event reference](urban-event-detours.md) names the Trio Elétrico, street marathon and pigeon flock. A closure needs a valid directed detour and ends within two physical minutes. The prepared route and elapsed-time cases do not spawn events or change surveying.
 
-The [original erratic traffic reference](original-erratic-traffic.md) preserves contextual classification, warning cues, the checkpoint and replacement boundaries, without making a port’s traffic simulation playable or changing survey acceptance. The [original rack-impact reference](original-rack-impact.md) distinguishes closing speed, Δv, condition damage and a changed physical mount from native vehicle health and survey acceptance.
+The [original erratic traffic reference](original-erratic-traffic.md) preserves contextual classification, warning cues, the checkpoint and replacement boundaries, without making a port’s traffic simulation playable or changing survey acceptance. The [original rack-impact reference](original-rack-impact.md) distinguishes closing speed, Δv, condition damage and a changed physical mount from native vehicle health and survey acceptance. The [original safe-recovery reference](original-vehicle-recovery.md) documents the original custody, contract incident and safe Office mobility reset as separate outcomes.
 
 ### Fleet cosmetics
 
