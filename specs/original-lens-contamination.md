@@ -8,5 +8,7 @@ For example, four seconds at full rain intensity gives 0.32 obstruction. Moving 
 
 The returned cleaning boolean applies only to a cleaning step; rain and splatter have no such return value. These prepared traces do not generate or reconstruct images, change live lens quality, activate weather, amend the shared feature/overlap or privacy gates, or award progress. The original HIST-08 rain filter and shared mission weather rules remain independent.
 
+The actual city shutter composes a separate transient rain term from the current speed and weather with this persistent state; see [original city camera environment](original-city-camera-environment.md). This is not the same as calling the generic rain accumulator on every city frame.
+
 [source]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/src/Gsa.Core/Sensors/Camera/EnvironmentalCameraAndOverlap.cs
 [tests]: https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/tests/Gsa.Core.Tests/CameraEnvironmentOverlapAndRigsTests.cs
