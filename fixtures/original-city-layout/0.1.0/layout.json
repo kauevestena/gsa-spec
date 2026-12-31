@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "source_revision": "babe171a62490d7e338d924fbfa574ca68148340",
+  "scope": "original_authored_horizontal_reference_not_native_traversability",
+  "sources": [
+    "src/Gsa.Core/World/RegionalCityExpansion.cs",
+    "src/Gsa.Core/World/WesternNeighborhoods.cs",
+    "src/Gsa.Core/World/OldCenterMvpSectorStreaming.cs",
+    "src/Gsa.Core/Traffic/OldCenterTrafficNetwork.cs",
+    "src/Gsa.Engine/Visuals/GsaCityLandmarksBuilder.cs",
+    "src/Gsa.Engine/World/CityWesternNeighborhoods.cs",
+    "src/Gsa.Engine/World/SaoDatumCityPersistence.cs"
+  ],
+  "grid_origin_enu_m": [
+    500000,
+    7400000
+  ],
+  "sector_size_m": 100,
+  "reference_bounds_enu_m": [
+    498000,
+    7400000,
+    502000,
+    7402000
+  ],
+  "old_center_mvp_bounds_enu_m": [
+    500000,
+    7400000,
+    500500,
+    7400500
+  ],
+  "regions": [
+    {
+      "id": "old_center",
+      "label_key": "region.old_center.name",
+      "bounds_enu_m": [
+        500000,
+        7400000,
+        501000,
+        7401000
+      ]
+    },
+    {
+      "id": "port",
+      "label_key": "region.port.name",
+      "bounds_enu_m": [
+        500000,
+        7401000,
+        501000,
+        7402000
+      ]
+    },
+    {
+      "id": "waterfront",
+      "label_key": "region.waterfront.name",
+      "bounds_enu_m": [
+        501000,
+        7400000,
+        502000,
+        7401000
+      ]
+    },
+    {
+      "id": "serra",
+      "label_key": "region.serra.name",
+      "bounds_enu_m": [
+        501000,
+        7401000,
+        502000,
+        7402000
+      ]
+    }
+  ],
+  "western_districts": [
+    {
+      "label_key": "district.west.market",
+      "bounds_enu_m": [
+        498000,
+        7400000,
+        500000,
+        7401000
+      ]
+    },
+    {
+      "label_key": "district.west.freight",
+      "bounds_enu_m": [
+        498000,
+        7401000,
+        500000,
+        7402000
+      ]
+    }
+  ],
+  "western_landmarks": [
+    {
+      "label": "Market",
+      "position_enu_m": [
+        499272,
+        7400329,
+        100
+      ]
+    },
+    {
+      "label": "Freight depot",
+      "position_enu_m": [
+        498452,
+        7401525,
+        100
+      ]
+    }
+  ],
+  "old_center_landmarks": [
+    {
+      "label": "Central Park fountain",
+      "position_enu_m": [
+        500350,
+        7400410,
+        100
+      ]
+    },
+    {
+      "label": "City Hall visual origin",
+      "position_enu_m": [
+        500462,
+        7400505,
+        100
+      ]
+    }
+  ],
+  "old_center_avenue_reference_loop_enu_m": [
+    [
+      500120,
+      7400116,
+      100
+    ],
+    [
+      500240,
+      7400116,
+      100
+    ],
+    [
+      500360,
+      7400116,
+      100
+    ],
+    [
+      500480,
+      7400116,
+      100
+    ],
+    [
+      500480,
+      7400236,
+      100
+    ],
+    [
+      500480,
+      7400356,
+      100
+    ],
+    [
+      500360,
+      7400356,
+      100
+    ],
+    [
+      500240,
+      7400356,
+      100
+    ],
+    [
+      500120,
+      7400356,
+      100
+    ],
+    [
+      500120,
+      7400236,
+      100
+    ]
+  ],
+  "roads": [
+    {
+      "id": "east_n_120",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7400109.25,
+        501860.0,
+        7400122.75
+      ]
+    },
+    {
+      "id": "east_n_240",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7400229.25,
+        501860.0,
+        7400242.75
+      ]
+    },
+    {
+      "id": "east_n_360",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7400349.25,
+        501860.0,
+        7400362.75
+      ]
+    },
+    {
+      "id": "east_n_480",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7400469.25,
+        501860.0,
+        7400482.75
+      ]
+    },
+    {
+      "id": "east_n_600",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7400589.25,
+        501860.0,
+        7400602.75
+      ]
+    },
+    {
+      "id": "east_n_720",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7400709.25,
+        501860.0,
+        7400722.75
+      ]
+    },
+    {
+      "id": "east_n_840",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7400829.25,
+        501860.0,
+        7400842.75
+      ]
+    },
+    {
+      "id": "east_n_960",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7400949.25,
+        501860.0,
+        7400962.75
+      ]
+    },
+    {
+      "id": "east_n_1080",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7401069.25,
+        500960.0,
+        7401082.75
+      ]
+    },
+    {
+      "id": "east_n_1200",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7401189.25,
+        500960.0,
+        7401202.75
+      ]
+    },
+    {
+      "id": "east_n_1320",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7401309.25,
+        500960.0,
+        7401322.75
+      ]
+    },
+    {
+      "id": "east_n_1440",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7401429.25,
+        500960.0,
+        7401442.75
+      ]
+    },
+    {
+      "id": "east_n_1560",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7401549.25,
+        500960.0,
+        7401562.75
+      ]
+    },
+    {
+      "id": "east_n_1680",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7401669.25,
+        500960.0,
+        7401682.75
+      ]
+    },
+    {
+      "id": "east_n_1800",
+      "axis": "east",
+      "bounds_enu_m": [
+        500000.0,
+        7401789.25,
+        500960.0,
+        7401802.75
+      ]
+    },
+    {
+      "id": "east_e_0",
+      "axis": "north",
+      "bounds_enu_m": [
+        499993.25,
+        7400020.0,
+        500006.75,
+        7401780.0
+      ]
+    },
+    {
+      "id": "east_e_120",
+      "axis": "north",
+      "bounds_enu_m": [
+        500113.25,
+        7400020.0,
+        500126.75,
+        7401780.0
+      ]
+    },
+    {
+      "id": "east_e_240",
+      "axis": "north",
+      "bounds_enu_m": [
+        500233.25,
+        7400020.0,
+        500246.75,
+        7401780.0
+      ]
+    },
+    {
+      "id": "east_e_360",
+      "axis": "north",
+      "bounds_enu_m": [
+        500353.25,
+        7400020.0,
+        500366.75,
+        7401780.0
+      ]
+    },
+    {
+      "id": "east_e_480",
+      "axis": "north",
+      "bounds_enu_m": [
+        500473.25,
+        7400020.0,
+        500486.75,
+        7401780.0
+      ]
+    },
+    {
+      "id": "east_e_600",
+      "axis": "north",
+      "bounds_enu_m": [
+        500593.25,
+        7400020.0,
+        500606.75,
+        7401780.0
+      ]
+    },
+    {
+      "id": "east_e_720",
+      "axis": "north",
+      "bounds_enu_m": [
+        500713.25,
+        7400020.0,
+        500726.75,
+        7401780.0
+      ]
+    },
+    {
+      "id": "east_e_840",
+      "axis": "north",
+      "bounds_enu_m": [
+        500833.25,
+        7400020.0,
+        500846.75,
+        7401780.0
+      ]
+    },
+    {
+      "id": "east_e_960",
+      "axis": "north",
+      "bounds_enu_m": [
+        500953.25,
+        7400020.0,
+        500966.75,
+        7401780.0
+      ]
+    },
+    {
+      "id": "east_e_1080",
+      "axis": "north",
+      "bounds_enu_m": [
+        501073.25,
+        7400000.0,
+        501086.75,
+        7400980.0
+      ]
+    },
+    {
+      "id": "east_e_1200",
+      "axis": "north",
+      "bounds_enu_m": [
+        501193.25,
+        7400000.0,
+        501206.75,
+        7400980.0
+      ]
+    },
+    {
+      "id": "east_e_1320",
+      "axis": "north",
+      "bounds_enu_m": [
+        501313.25,
+        7400000.0,
+        501326.75,
+        7400980.0
+      ]
+    },
+    {
+      "id": "east_e_1440",
+      "axis": "north",
+      "bounds_enu_m": [
+        501433.25,
+        7400000.0,
+        501446.75,
+        7400980.0
+      ]
+    },
+    {
+      "id": "east_e_1560",
+      "axis": "north",
+      "bounds_enu_m": [
+        501553.25,
+        7400000.0,
+        501566.75,
+        7400980.0
+      ]
+    },
+    {
+      "id": "east_e_1680",
+      "axis": "north",
+      "bounds_enu_m": [
+        501673.25,
+        7400000.0,
+        501686.75,
+        7400980.0
+      ]
+    },
+    {
+      "id": "east_e_1800",
+      "axis": "north",
+      "bounds_enu_m": [
+        501793.25,
+        7400000.0,
+        501806.75,
+        7400980.0
+      ]
+    },
+    {
+      "id": "west_south_access",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7399982.25,
+        500000.0,
+        7399995.75
+      ]
+    },
+    {
+      "id": "west_n_116",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7400109.25,
+        500000.0,
+        7400122.75
+      ]
+    },
+    {
+      "id": "west_n_356",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7400349.25,
+        500000.0,
+        7400362.75
+      ]
+    },
+    {
+      "id": "west_n_596",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7400589.25,
+        500000.0,
+        7400602.75
+      ]
+    },
+    {
+      "id": "west_n_836",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7400829.25,
+        500000.0,
+        7400842.75
+      ]
+    },
+    {
+      "id": "west_n_1076",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7401069.25,
+        500000.0,
+        7401082.75
+      ]
+    },
+    {
+      "id": "west_n_1316",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7401309.25,
+        500000.0,
+        7401322.75
+      ]
+    },
+    {
+      "id": "west_n_1556",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7401549.25,
+        500000.0,
+        7401562.75
+      ]
+    },
+    {
+      "id": "west_n_1796",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7401789.25,
+        500000.0,
+        7401802.75
+      ]
+    },
+    {
+      "id": "west_n_1956",
+      "axis": "east",
+      "bounds_enu_m": [
+        498040.0,
+        7401949.25,
+        499960.0,
+        7401962.75
+      ]
+    },
+    {
+      "id": "west_e_40",
+      "axis": "north",
+      "bounds_enu_m": [
+        498033.25,
+        7399989.0,
+        498046.75,
+        7401956.0
+      ]
+    },
+    {
+      "id": "west_e_280",
+      "axis": "north",
+      "bounds_enu_m": [
+        498273.25,
+        7399989.0,
+        498286.75,
+        7401956.0
+      ]
+    },
+    {
+      "id": "west_e_520",
+      "axis": "north",
+      "bounds_enu_m": [
+        498513.25,
+        7399989.0,
+        498526.75,
+        7401956.0
+      ]
+    },
+    {
+      "id": "west_e_760",
+      "axis": "north",
+      "bounds_enu_m": [
+        498753.25,
+        7399989.0,
+        498766.75,
+        7401956.0
+      ]
+    },
+    {
+      "id": "west_e_1000",
+      "axis": "north",
+      "bounds_enu_m": [
+        498993.25,
+        7399989.0,
+        499006.75,
+        7401956.0
+      ]
+    },
+    {
+      "id": "west_e_1240",
+      "axis": "north",
+      "bounds_enu_m": [
+        499233.25,
+        7399989.0,
+        499246.75,
+        7401956.0
+      ]
+    },
+    {
+      "id": "west_e_1480",
+      "axis": "north",
+      "bounds_enu_m": [
+        499473.25,
+        7399989.0,
+        499486.75,
+        7401956.0
+      ]
+    },
+    {
+      "id": "west_e_1720",
+      "axis": "north",
+      "bounds_enu_m": [
+        499713.25,
+        7399989.0,
+        499726.75,
+        7401956.0
+      ]
+    },
+    {
+      "id": "west_e_1960",
+      "axis": "north",
+      "bounds_enu_m": [
+        499953.25,
+        7399989.0,
+        499966.75,
+        7401956.0
+      ]
+    }
+  ]
+}
