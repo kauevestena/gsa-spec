@@ -6,6 +6,8 @@
 
 This premise applies to campaign-facing material in both ports. It does not require a particular opening scene, engine map, starting ledger balance or training sequence. A standalone training slice can omit the introduction without replacing the campaign's identities. See the original [product vision](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/visao.md#objetivo), [Gimbalina requirement](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F03-mobilidade/spec.md#req-f03-02--galinha-estabilizadora) and [economy requirement](https://github.com/kauevestena/gsa/blob/bb4b6fc15fde66c893e6b1059a47b3425388e0f4/specs/features/F08-economia/spec.md#req-f08-01--livro-caixa).
 
+For the progressive full-city expansion approved on 31 December 2026, consult the [original expanded horizontal layout](original-city-layout.md). Its 8 km² gross ENU envelope is a reference, not evidence that an implementation has built traversable streets or completed all districts. Preserve original survey distances and distinguish shipped playable districts from reference geometry. The existing campaign and stand-alone training boundaries remain unchanged.
+
 ### Gimbalina and the early camera
 
 Gimbalina accompanies Elias on the early survey routes and helps stabilize the camera. Rest and corn help her settle; if she gets too startled, she retreats to safety. Elias can recover her unharmed and resume collecting without losing observations already recorded. This is part of the campaign portrayal, not a prerequisite for standalone training. The [original stress and recovery reference](gimbalina-recovery.md) supplies the timing and safe-return rules for prepared tests.
